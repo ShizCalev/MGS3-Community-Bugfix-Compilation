@@ -1,217 +1,379 @@
-filename,before_hash,ctxr_hash,mipmaps,origin_folder,opacity_stripped,upscaled,upscaler_version,upscaler_type,non_upscaled_version,ctxr3_converted,npot_resized,dxt5
-0000021b,34a53c4720639e87104f0f9067089263f26dc227,3da798ad6f4b4f32cb0709523a73083336105395,false,ps2 textures\HAS ALPHA\manual\bp_remade\no_mip_fixes\ui,false,false,0,none,5,true,false,false
-00031504,19292f38fa609f948b07c0f65a3e08d75b49baca,a7135abb0fa076070fe33b83bc27200d421b850b,false,ps2 textures\HAS ALPHA\manual\bp_remade\no_mip_fixes\ui,false,false,0,none,5,true,false,false
-00040da5,2efc059c6e640674f83591eefb3de03288fb45b3,ff165a5d014cb8a033de1d9fbf6756e3cbcf8171,false,ps2 textures\OPAQUE\manual\bp_remade\no_mip_fixes\ui,true,false,0,none,5,true,false,false
-00171f0b,22fe92273c0659def559fdb86353fe099b5bf908,f43f59c0022dcffeadf205fe27bd89e365ea580e,false,hires textures\ps2 textures\OPAQUE\no_mip_fixes\ui,true,false,0,none,5,true,false,false
-00171f0c,d325fb090aada1f992f44e2388db10c7306bd7d9,b02929d714f43c3cd68b992cf1c345ade5d981c2,false,hires textures\ps2 textures\OPAQUE\no_mip_fixes\ui,true,false,0,none,5,true,false,false
-0019115b,1252a6d5d8e347b8989bcf7dd59502c9f9c21193,3e31a6c6b0a6f41dad4ef80d0c3e782f700c4cd6,false,ps2 textures\HAS ALPHA\manual\bp_remade\no_mip_fixes\ui,false,false,0,none,5,true,false,false
-0033b530,29ed6eef958b66838100c59ddf3dea14a7e1bd7c,9aa2bd7b1fe343751f957581f36a95b49428d381,false,ps2 textures\HAS ALPHA\manual\bp_remade\no_mip_fixes\ui,false,false,0,none,5,true,false,false
-0039098b,90ad43d163eb2b996ce6839e20d3be17458e385f,c6599c8bc90116a7a91bbbd5ae7ae6b9bed29ec5,true,Self Remade\Finalized\Dont demaster\Duel\Dont Upscale,true,false,0,none,5,false,false,
-003a0253,3cec09b797ee033b43f7953101a5bdd47366be59,5541d27364abbed0cf3363b76e3c820dd404e812,false,ps2 textures\HAS ALPHA\manual\bp_remade\no_mip_fixes\ui,false,false,0,none,5,true,false,false
-003a098b,c4d393cbb3180ad2e765725f3f78fc1623a14445,d3ee2fb66617ed5b62bb97bf0d5d90bd6df55a2f,true,Self Remade\Finalized\Dont demaster\Duel\Dont Upscale,true,false,0,none,5,false,false,
-003b098b,726ebbd64c94d09a46d60451118e87ceb1373e3f,4f9dbaede33cb12632ec566e8db5d7d5d75b7b15,true,Self Remade\Finalized\Dont demaster\Duel\Dont Upscale,true,false,0,none,5,false,false,
-003c098b,7fa47e1ff48d9b7de0ada512c306f3ac91b5586c,2f55958085d8e551faaecaddda321f9a5f9517d9,true,Self Remade\Finalized\Dont demaster\Duel\Dont Upscale,true,false,0,none,5,false,false,
-003d098b,4b2b3e1101aa022bff561ce38753359ecae7620e,24cb271bdb1a291aa466cb4eea971127f59844b3,true,Self Remade\Finalized\Dont demaster\Duel\Dont Upscale,true,false,0,none,5,false,false,
-003e098b,d4b4253e3c54a24491ab2377a8c8f4a74e2ff081,9122258928b5ff5bf7c3154a1fcafa52359ba79d,true,Self Remade\Finalized\Dont demaster\Duel\Dont Upscale,true,false,0,none,5,false,false,
-003f098b,141c7607f38cca9eb81fd6edf63e9ac7e510c448,9da21d44cc7f89927ccb06cb0842d8227557eaa3,true,Self Remade\Finalized\Dont demaster\Duel\Dont Upscale,true,false,0,none,5,false,false,
-003f1510,4d9cfbcd9922be625507822671d4f5f72db55015,624adaea444cdfcb0b0d2dff046f29be55f3e49d,false,ps2 textures\HAS ALPHA\manual\bp_remade\no_mip_fixes\ui,false,false,0,none,5,true,false,false
-0040098b,d37eebb1359ae82e3df4a10919aae221a84d8c0d,8b043092924324fba1dbe36ebd14605d0db21db4,true,Self Remade\Finalized\Dont demaster\Duel\Dont Upscale,true,false,0,none,5,false,false,
-0041098b,5eeb1d4923128381afb4255d2a9f2074bdebbb87,817ed44e4556b9aca9fcba94124a656c10e91d5a,true,Self Remade\Finalized\Dont demaster\Duel\Dont Upscale,true,false,0,none,5,false,false,
-0043fb54,8dff424f445fcdb4d202393921713f6a33c3c84a,31a4f7141b312bcfda93dba35b35d1e2f1c88464,false,hires textures\ps2 textures\OPAQUE\no_mip_fixes\ui,true,false,0,none,5,true,false,false
-0043fb55,baab6ff999fd9f6fefbb12cf420c78a90322e0d2,cd9ce8d465d36322c8f563a1fe00fd9de67fe562,false,hires textures\ps2 textures\OPAQUE\no_mip_fixes\ui,true,false,0,none,5,true,false,false
-0043fb56,1f5b79006b696f0d6409558f502644fabe17ce52,44f3ad2ec1bb7a5c292cc888c0a497f35bc3abae,false,hires textures\ps2 textures\OPAQUE\no_mip_fixes\ui,true,false,0,none,5,true,false,false
-0043fb58,94eafa5a48236ee5763500ab804250f72a4c5397,2a06f30effbeed623c77e3b814b6d06ebc084ca3,false,hires textures\ps2 textures\OPAQUE\no_mip_fixes\ui,true,false,0,none,5,true,false,false
-004b19de,37eeb2140357bc8f63c8a39eab3fd72217b22672,af52f3f4704636e5411b2601635cf7bfd9a0e27d,true,Self Remade\Finalized\Dont demaster\Duel,false,false,0,none,5,false,false,
-004ca501,583913eda0444097fba8b672c986f27e06fc7706,d4745447d8454093a9771318bf1172c6eadce0d7,false,ps2 textures\HAS ALPHA\manual\bp_remade\no_mip_fixes\ui,false,false,0,none,5,true,false,false
-004f0fb2,a2708648ed54d73e72a820899c938b1741909033,2c8cc8578e455e64b80e56ff16697181d2810896,false,ps2 textures\OPAQUE\manual\bp_remade\no_mip_fixes\ui,true,false,0,none,5,true,false,false
-0053fb54,e784dbe47ccf244758ecf6b5cc66f2b972b88ba2,3cf9090ae91ead52fed676bef43de354a65607f5,false,hires textures\ps2 textures\OPAQUE\no_mip_fixes\ui,true,false,0,none,5,true,false,false
-0053fb55,bba4e3fe89f0f916042717b713621121f6c48768,6b381af09eb584a399b431cdcce2212160cd51a4,false,hires textures\ps2 textures\OPAQUE\no_mip_fixes\ui,true,false,0,none,5,true,false,false
-0053fb56,a6ed7a5d5be72975e97ad264158fc25834c72c6e,c346b71c9a7313ba99b2e6f60216a2d478c0fdc0,false,hires textures\ps2 textures\OPAQUE\no_mip_fixes\ui,true,false,0,none,5,true,false,false
-0053fb57,e72a8b27c60d639e4e3e4c52694d0a50397b7334,c70a28a3ce4b1ed3a7d9450010fff231b224f28a,false,hires textures\ps2 textures\OPAQUE\no_mip_fixes\ui,true,false,0,none,5,true,false,false
-0053fb58,68debaa508c92e6814caebe2641837fd0cb3a1e5,edc38bfc21acf77320d72192f7958bda4c71a3b3,false,hires textures\ps2 textures\OPAQUE\no_mip_fixes\ui,true,false,0,none,5,true,false,false
-0055000c,0d4dc9a2ec0c29f8a2f41a63be821765fa8c8410,2f888b3e9794e4441a450e675c6a134f4893ce60,true,Self Remade\Finalized\Dont demaster\Duel,false,false,0,none,5,false,false,
-0058098b,7b3b107d6bdb2a5e30e86c6e8ff2a29b9eb74413,97df8659b278d8e69745bccabcaaf8457562e1fd,true,Self Remade\Finalized\Dont demaster\Duel\Dont Upscale,true,false,0,none,5,false,false,
-0063fb54,9de0e58e54673890b53b3faa4f4a8eaea585f29c,28b570944157719d0e1a7c4553392a26efa40454,false,hires textures\ps2 textures\OPAQUE\no_mip_fixes\ui,true,false,0,none,5,true,false,false
-00701506,7cab468180723fd1567ebefac521cdacbaa0872d,19e9b8abb5f94e468b6126493d07de58f07af239,false,ps2 textures\HAS ALPHA\manual\bp_remade\no_mip_fixes\ui,false,false,0,none,5,true,false,false
-007e021f,ad55cf1b19c7d4203f2b5de9931a14227a686377,accf9cc7c46551fd6808004789ae385338b92244,false,ps2 textures\HAS ALPHA\manual\bp_remade\no_mip_fixes\ui,false,false,0,none,5,true,false,false
-008514ff,8eb9028cbc91a946d423f34d580cf960124ddd84,cda01d35e9ca3fa6c5af3058b642c5728d0bc7de,false,ps2 textures\HAS ALPHA\manual\bp_remade\no_mip_fixes\ui,false,false,0,none,5,true,false,false
-008d3d20,f4dbc6a5a2e95dd9b2e95a2def228d9388334fd3,003a9821da62f036597588ae40e542450df7f0b0,false,ps2 textures\HAS ALPHA\manual\bp_remade\no_mip_fixes\ui,false,false,0,none,5,true,false,false
-00aa70ec,856beee7b6ef5fa93cfffeb748c0c8a22871bdb7,9a61ca76b6adb8eb699b878695b2a0a5cee86da8,true,Self Remade\Finalized\Dont demaster\Duel,true,false,0,none,5,false,false,
-00ab70ec,8c1964ccbbcaa0ec23f329ad7fe23f88c464e2f9,fc619a09b628fe8608480604c0b7a3ccac6eba48,true,Self Remade\Finalized\Dont demaster\Duel,true,false,0,none,5,false,false,
-00ae2938,a69621f59f0f6d465530213590d184a569dc78a1,deb6038551dd8de940c528879b636711b1079aab,false,hires textures\ps2 textures\HAS ALPHA\no_mip_fixes\ui,false,false,0,none,5,true,false,false
-00b114a0,667f53b44d1206fcad6f9eec77572472303804c9,73cc12dd7aaefcdd5b7c71ebb6992cd8889e311e,true,hires textures\ps2 textures\HAS ALPHA,false,false,0,none,5,false,false,false
-00b98532,e67e4a7f48d90e17e1ad22b9d5f2eff1b35160bb,a2fe181e8f383b2c93a9c4250ff30d6d3b7aac40,false,ps2 textures\HAS ALPHA\manual\bp_remade\no_mip_fixes\ui,false,false,0,none,5,true,false,false
-00ba022b,46ca104adec23bb63b7f8cd2b6a55b4c70a51545,582a40b327356588671a40f19fd1e4040c00dd6e,false,ps2 textures\HAS ALPHA\manual\bp_remade\no_mip_fixes\ui,false,false,0,none,5,true,false,false
-00bca587,7c7ffdc32358d09d728e9c1d00445783dd923aa7,abf5ad44ed265736c865ad674e10c44c61e6c175,true,Self Remade\Finalized\Dont demaster\Duel,true,false,0,none,5,false,false,
-00bd89a1.img,e3e7d158b1fcdced39a56288e77905d5e7a3a0aa,4b250871dd81e4d49beaa4740698531e98e50478,false,ps2 textures\HAS ALPHA\manual\bp_remade\no_mip_fixes\ui,false,false,0,none,5,true,false,false
-00bda587,5f5346be61bab5f65181ed0a1929b484f76c38db,45fbc44ba42a7047205999b285b7d04d774f9aca,true,Self Remade\Finalized\Dont demaster\Duel,true,false,0,none,5,false,false,
-00bea587,ddadc4e58819756e016c75329cff71500a6a9926,5f7856a8c70ff416f99314d818f70ff8841543e3,true,Self Remade\Finalized\Dont demaster\Duel,true,false,0,none,5,false,false,
-00bf1537,58851f6943b5d966e59d08b6b2ffb921c145fdde,0e3d39f86483e5dcbdace04497847024b543f7f4,false,ps2 textures\HAS ALPHA\manual\bp_remade\no_mip_fixes\ui,false,false,0,none,5,true,false,false
-00bfa587,02c8b784bcf789364970de9568d4923423ef0344,ed766dfd973f81c56bf0b931d2c10ca375166ccc,true,Self Remade\Finalized\Dont demaster\Duel,true,false,0,none,5,false,false,
-00c0a587,5053626f42d368f1573e30277a13ff7ebed4330e,5c966c8f9c706220e4893403b99cd2c8e6835c85,true,Self Remade\Finalized\Dont demaster\Duel,true,false,0,none,5,false,false,
-00c1a587,1b7af1be8f01f14274711fdf31027d41192b1989,784e260a6c5a6f968f9fdc3357b817fd7105e1d5,true,Self Remade\Finalized\Dont demaster\Duel,true,false,0,none,5,false,false,
-00c2a587,db83469d36810c969112f8408a115a33050d6d5b,2b0ea00406c7303b3decb499328c9ba4ddd519de,true,Self Remade\Finalized\Dont demaster\Duel,true,false,0,none,5,false,false,
-00c3a587,04f0f1ce098f4ef7577f69e6357ac3742ac5b8e1,152a4aa8361c4e06d0e3429c66b5175d7cc8bcaa,true,Self Remade\Finalized\Dont demaster\Duel,true,false,0,none,5,false,false,
-00c4a587,5b045e013fd578e432ac2270251049d8929c0b8e,8359698ddd2d68ca81ad6cccc5e7a9f205b02065,true,Self Remade\Finalized\Dont demaster\Duel,true,false,0,none,5,false,false,
-00c615d8,7c9d2acb09e85f2becc9690bcb7faaf1cba8a47c,1207a13aa21e683eccd1c0e5935fbea697262827,false,ps2 textures\HAS ALPHA\manual\bp_remade\no_mip_fixes\ui,false,false,0,none,5,true,false,false
-00c8c0af,c6913a2c1358dac5fa78a05099b176a93250958e,b76ea09b5903b2ca23666a0e783aedec3566d218,false,ps2 textures\OPAQUE\manual\bp_remade\no_mip_fixes\ui,true,false,0,none,5,true,false,false
-00d2be51,479c26b5de11fc8a77e623ba1b3e7b9d69fb33cb,fa801076968844f9f66e96d79ed6daa2228e6325,false,ps2 textures\HAS ALPHA\manual\bp_remade\no_mip_fixes\ui,false,false,0,none,5,true,false,false
-00dba587,94bd8b309f9ae7573bd3e1379ac8b64b4846de26,883c3189514b375313f66757a26cfb1068aa39ca,true,Self Remade\Finalized\Dont demaster\Duel,true,false,0,none,5,false,false,
-00dbc0b4,5b4dd20c00f78990c1d3fb779a4236489e0427bb,7c80c4c82256f1696cc297dcd9ea5871d89afa99,false,ps2 textures\HAS ALPHA\manual\bp_remade\no_mip_fixes\ui,false,false,0,none,5,true,false,false
-00eb0221,82b5e2ea988a7e934e97f05ef2e134bcd1490e76,642216dc69d80a6b43e41737ef037368d9810c90,false,ps2 textures\HAS ALPHA\manual\bp_remade\no_mip_fixes\ui,false,false,0,none,5,true,false,false
-00f1c0b1,26fd502e6a96293a01c852f90f0935cb8d130273,ee3e55ead406bde00c42e6d1b9112192dc678cbe,false,ps2 textures\OPAQUE\manual\bp_remade\no_mip_fixes\ui,true,false,0,none,5,true,false,false
-book_inside00.bmp,8e2c4ee6887802004c263b30e88a6f85055afc75,bf64dd36dab7f14bd3953c5d4723c3938dee7c23,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-book_inside01.bmp,256199f9c5a092420c2f4af3e6a9515c7fc6b053,7b403ced4259114fa626ec8693a1e022255b98e5,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-bos_vr_arm_ovl_sub_alp.bmp,6b9c79ec1996f334e44405e78e84d26de6d84c9a,a4ff8703a651f14622fdd7bc382fa2885dd533ed,false,hires textures\mc textures\HAS ALPHA\bp_remade\no_mip_fixes,false,false,0,none,5,false,false,false
-bos_vr_dmo_hand_ovl_sub_alp.bmp,287d22a0d3478024fc4235d53d526d6a2d227026,73d7ffaba7976d3c0379d4d78423a2d29fb69217,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false,false
-end_item_case_def_sub_ovl_alp.bmp,4683c6270533046c6de98276edf7579eb9085277,6fed123bebef6393b46d4b3c509eab8eaf25601f,false,hires textures\mc textures\HAS ALPHA\bp_remade\no_mip_fixes,false,false,0,none,5,false,false,false
-end_item_hp_coad_sub_ovl_alp.bmp,7357c171d26e260817d844631badfafff5468953,0568cd04537329742d2d1dc27ca58524e44efaba,false,hires textures\mc textures\HAS ALPHA\bp_remade\no_mip_fixes,false,false,0,none,5,false,false,false
-end_item_hp_def_sub_ovl_alp.bmp,e62e101a3971264fadfe23846f32cfe5d23ce565,ad408c107e57e9a88243b68bdd2800eacfe7d764,false,hires textures\mc textures\HAS ALPHA\bp_remade\no_mip_fixes,false,false,0,none,5,false,false,false
-end_item_hp_mc_sub_ovl_alp.bmp,c91d549f3ca167178850376d99eec88ad83cf695,250d01c67c3ae5b8f2e98669d01cbab12a1a2db4,false,hires textures\mc textures\HAS ALPHA\bp_remade\no_mip_fixes,false,false,0,none,5,false,false,false
-end_item_hp_md_sub_ovl_alp.bmp,8433f71e363f5335212030ec59147cac72d2fd8e,0ab13c1bc3419e885c7df5d3ec4e4fc214567358,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false,false
-end_item_hp_me_sub_ovl_alp.bmp,d1754624105097e4384eb336707ca4ef02ff8ed0,084248ef277923d5108b8a6423459cf2b74ad75d,false,hires textures\mc textures\HAS ALPHA\bp_remade\no_mip_fixes,false,false,0,none,5,false,false,false
-end_mgs3_face_def_sub_ovl_alp.bmp,036c32e28249096634a9d7b2aa7b07dd0395ffea,d51663de71bc64d98541635f7a3204c16c178b21,false,hires textures\mc textures\HAS ALPHA\bp_remade\no_mip_fixes,false,false,0,none,5,false,false,false
-eve_cov_blood_ovl_alp.bmp,77c7a5080b85e2905909b2ac4511f5a4879bb599,b5ea48e8db47b82721d5b13b9f2db58b12e4e110,true,hires textures\ps2 textures\HAS ALPHA,false,false,0,none,5,false,false,false
-eve_cov_burn_ovl_alp.bmp,3b5b880b86374ac96411e5ddc70dd8caa05db575,d4c753157feb54998bdb3611d1e30938de7f51f6,true,hires textures\ps2 textures\HAS ALPHA,false,false,0,none,5,false,false,false
-eve_def_watch_sub_ovl_alp.bmp,acdddcf02d0cc348cd91ae7cc862b41082c2e522,dbc8306d8d8ea446867743fe5c5189e51a4b86e2,false,hires textures\ps2 textures\HAS ALPHA\no_mip_fixes,false,false,0,none,5,false,false,false
-eve_helm_ovl_sub_alp.bmp,083decc67df858c71444a88540a82800c630b31d,4f6f4287b6a3d37679d261c05620fb96af914e40,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false,false
-eve_item_glasses_ovl_alp.bmp,737a1b5da7b5f2049d8131a321e5733c0ea7340a,3af8c8923f1b8bb77e1aa98cb18ba60905e40a54,true,hires textures\ps2 textures\HAS ALPHA,false,false,0,none,5,false,false,false
-eve_item_sunglasses_sub_ovl_alp.bmp,911933e1bcd24d76f7b5dae2aa3ff7a9878c6268,f6402f8550b38bec5a7f87c1cd1b47215ee68a44,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false,false
-eve_tac_arm_m390.bmp,64714ef0b948a4642fc59be5abb1d0761619956a,e337699e1527e499649c4e69f47d9d8beb775d33,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-eve_tac_arm_m390_sub_ovl_alp.bmp,5279e52847e253f21c8f5a064a7ce98d5a337376,692d1abe35988f70a904c8a37cf58655c7203f5e,false,hires textures\ps2 textures\HAS ALPHA\no_mip_fixes,false,false,0,none,5,false,false,false
-eve_tac_body_m390.bmp,a46e6464c3f31d2c1a09fe507e656177bcd7df3b,b8a95a387d498e94f386d99adc128cea9a3aa110,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-eve_tac_body_m390_sub_ovl_alp.bmp,7fa3c4951fcb62042639f3f29337152980862478,1fda94c107c1105078f9e3b79a0699999183920a,false,hires textures\ps2 textures\HAS ALPHA\no_mip_fixes,false,false,0,none,5,false,false,false
-eve_tac_face_new.bmp,7bf4e39d56f502207e1f9de8de4b5ae464351e26,2fc2b6c7951fe465735508721790043af2ee0563,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-eve_tac_hand_new.bmp,4ed8440ca55aa55763a015eca2d8d19bf85a185f,2651de72377fcff7bf6512aafbda32800366e907,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-eve_tac_leg_ovl_alp_mod1120_emap.bmp,ae030c69272fdf7447b96c431e33dad9000775b6,8cc6ca8ed52737ecaa6d7fda83ebef0c23615130,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-eve_tac_leg_right_m390.bmp,69c91432c7220de5729410355f7a9bfdec71ede7,a5d02283ba817a548b1df8d292da5e1b9e7625ca,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-eve_tac_leg_sub_ovl_alp.bmp,6ff466e0066c9531854df4d6d7325f1a0d739ffd,ac943733ed2dded5c96e6a30d672bdb7a9b9b1d1,false,hires textures\ps2 textures\OPAQUE\same sha1\no_mip_fixes,true,false,0,none,5,false,false,false
-fea_face_ovl_sub_alp.bmp,811a57a7dbaa838f44d963231a5abe5de352c243,3d6747f79a7be583e672791b7da5a05cf1dac056,false,hires textures\mc textures\HAS ALPHA\bp_remade\no_mip_fixes,false,false,0,none,5,false,false,false
-fea_face_ovl_sub_alp.bmp_2e26a714816fa118cc2280e6861df0a0,85d7e5e301d1737da085075c3647c40a12c3a57b,d327f3b00e92e90aa0f97a735ab4a84017b84717,false,hires textures\ps2 textures\HAS ALPHA\no_mip_fixes,false,false,0,none,5,false,false,false
-fea_tongue_ovl_alp_mod1120_emap.bmp,97d645010fa6a8eefd0e54e6ebe0076d931138ac,32ed4d13d6635466f898b5fcec1e1c89d80b7ea5,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-fea_tongue_ovl_sub_alp.bmp,6b2f3f5e6a697148ca0f694729eabb43ba1b328a,ea3c270ae7a5f46bd35372c91b77f12086d59ed2,false,hires textures\mc textures\HAS ALPHA\bp_remade\no_mip_fixes,false,false,0,none,5,false,false,false
-fsh_mid_hi_ovl_sub_alp.bmp,be9e4ea08c4274536f4c490595dd2d3fddfcb943,16dfd2cd627f841fd3e0ffc05eab7c303bd2e934,false,hires textures\ps2 textures\HAS ALPHA\no_mip_fixes,false,false,0,none,5,false,false,false
-fsh_mid_kizu_ovl_sub_alp.bmp,de3ad38ad7ba66dc04a91e11d4deca31e6fbd6c7,83c12d710206d01f566df06e9edd6fd875524e43,false,hires textures\ps2 textures\HAS ALPHA\no_mip_fixes,false,false,0,none,5,false,false,false
-fur_damage_mask_ovl_sub_alp.bmp,dfeba70c76b9651339eea3265a698388ff47baa1,c54a1c55963e51e15b3208c7a67c0710ce67efe2,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false,false
-fur_damage_met_koge_sub_ovl_alp.bmp,4bd2685b18c7c1336ca0e65804a8de3043ba5398,23ffa431f70ad16455a3d1a048a95b8d9fb41cf7,false,hires textures\ps2 textures\HAS ALPHA\no_mip_fixes,false,false,0,none,5,false,false,false
-fur_damage_met_metal_ovl_sub_alp.bmp,0cdf932dca903811d2b679bc9375437b0623c2ef,ce269b0f6f72bd13f804f490b62dc9a776fe4066,false,hires textures\ps2 textures\HAS ALPHA\no_mip_fixes,false,false,0,none,5,false,false,false
-fur_def_body_ovl_sub_alp.bmp,a6b2e8163453365068c1822f1f6760e5e5ae232a,467eeccdcadfdf4370e25b48158367c187b25b0c,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false,false
-fur_def_hand_ovl_sub_alp.bmp,d7875f13210f0edeb7cc826fc295834cec159e90,12aa11a7a9331df89170945eb96a80a299a380ed,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false,false
-fur_def_met_ovl_sub_alp.bmp,65bf311e17a619f025319542c0bc497b8211d83c,7cdeb1ef8d307edcdbc89e83e51782aeb5d174a6,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false,false
-fur_grass_ovl_sub_alp.bmp,8775ee95693df1e0bb216d518598b9a8abbf70cd,9c0c20e626e56d3efcad9b886f64a55c258ec613,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false,false
-fur_jet_rock_ovl_alp.bmp,458daa8a93735cdce8f91329df5540723ff94fcf,dd291c918718b62de7b846753b4ef44ecefa4bc8,true,hires textures\ps2 textures\HAS ALPHA,false,false,0,none,5,false,false,false
-fur_nosle_ovl_sub_alp.bmp,14f36df692c66b5ed7f2f4e6fcd0e3c2dfb0c23e,ead641493d10b9be76f6e77a4c6c821bcb6d79f4,false,hires textures\ps2 textures\HAS ALPHA\no_mip_fixes,false,false,0,none,5,false,false,false
-fur_reduct_body_ovl_sub_alp.bmp,3d41d1c9e73822109cc7cef39221b663faa29853,8cd2d5b1736a0235e91130582f12776647d55a43,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false,false
-fur_tank_ovl_sub_alp.bmp,5d8c02e35a02ec98a273a7c62335a4a8f7a2c45a,2edc47846b1ee7b32c212e923288166707ab4978,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false,false
-fur_tank_ovl_sub_alp.bmp_e5ad86817a7f99e1a232b23b41b84303,434a7e904b07130f0d1f0eeb28ae14761a39bc74,c03388cfca807c7b8aabac14739ecf1089e9b211,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false,false
-fury_def_gun_ovl_sub_alp.bmp,65dee20a7e7ab976fb2960578e5df0e52fc60cff,2b8dfdf7f901541580f47d83ff8f20bc4bad1f73,false,hires textures\ps2 textures\HAS ALPHA\no_mip_fixes,false,false,0,none,5,false,false,false
-homo_picture_01.bmp,d6227ae17f0eec3f8312e5b38cc2bf36af342c11,d7355f0a9121515d22823f43863fab0b9e47025d,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-ivn_belt_sub_ovl_alp.bmp,4cd37c6da30a562b399f026f8c0628156ec73016,9eca7102eccc52998e6d2297c993d10f97a3b264,false,hires textures\ps2 textures\HAS ALPHA\no_mip_fixes,false,false,0,none,5,false,false,false
-ivn_briefs_sub_ovl_alp.bmp,c3bc2354683e583f06470f825ccaf0f62668bf6c,b5b4a0a3ff185734a773de330e7043b29fc690be,false,hires textures\ps2 textures\HAS ALPHA\no_mip_fixes,false,false,0,none,5,false,false,false
-ivn_eye_ovl_sub_alp.bmp,f2684dea52c8d800554df93e963b45483996f678,2286f6232299e4554dda342938db3fab76b52ffe,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false,false
-ivn_face_def_sub_ovl_alp.bmp,e1c3286fd2592ef1a461d54bb18b2aedd21fe8d7,dcf450d66e3c2f73d8568a1e45610095e46d5dee,false,hires textures\ps2 textures\HAS ALPHA\no_mip_fixes,false,false,0,none,5,false,false,false
-ivn_head_belt_sub_ovl_alp.bmp,4142034fb87117ae9732bc3725f92d16989edb8b,0eb6580f624df9d8d0283b251a2a78726ff4bb16,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false,false
-ivn_head_front_sub_ovl_alp.bmp,a9355439e77a099c40f125c37d4cc8aa4388b2cd,29ca2faf80655ed856e4fb4cb35bb7b8012c4abd,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false,false
-ivn_head_mark_sub_ovl_alp.bmp,8f2553e3dd0db5b52bf680ff0030b290cbc13b01,b6c73ac407e31f575e84091aa63d10c2d2ddad3b,false,hires textures\ps2 textures\HAS ALPHA\no_mip_fixes,false,false,0,none,5,false,false,false
-j01_1.bmp,83d46d806f67f1bfc8d071ce05288d642522f826,794b85ace976f091704847280578dbe2bc907012,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-j01_2.bmp,4a6010c820bc31faec85374fc425e08754c08191,25f946e1017e0488c15c408745c4a1b0e5e6bc6f,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-j01_3.bmp,fbeca1c2fe1558ea3c5ba56362a6f64997ae1316,89e066be5b7b4d7a0bfd0966b695bc51d9ea40a3,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-j01_4.bmp,2fa30cc29522371560b34922c374c8f57b8d73ad,13b301fcb2aaaa99a265bd2a1e5fac6dfd5b7fa1,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-j02_1.bmp,dde0e06d52cef2c1a9f48742b6a2520d8c9a6ca1,7367ddf07d0610d3039e702960b2f4ded92ccad5,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-j02_2.bmp,41acaa1041c531cc666ec0faed5d9a2fbc073bc4,1e6b159ed073849c1268fa673abce41d6a030773,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-j02_3.bmp,5cf7dfc6582026de346bb6feecc93a1d05c8fe3e,be153d15bdde1b7a7d954879cb5eedd07b918a6a,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-j02_4.bmp,a14b56f924d54f758fe119953a4e4978d9df4987,efff66e5e71e35baf2e98b843414007bb8bb2ab9,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-j03_1.bmp,51a2bf0071ac9db0806ddf6fe68afdc6ca8649a9,e4ead6fdfa932712b045045a542e9ee4e9fc8f8e,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-j03_2.bmp,12d0b526e07cdfd05913948132bf31f87f5430cf,65ea4e98627217d768f395599dcceb4c9c7cdd84,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-j03_3.bmp,611206ff840a6c4a50196d977caec7111629e94e,1e2f499c80ec74b9110c447d811087cd75163cbd,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-j03_4.bmp,75afdaeb60b1b04f4c6c96f3aad61b107795f281,3766d538f9f4036c383144f062a42a34fa57d090,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-j04_1.bmp,b72ab1448c745550c50cf9a18e201406150ea6be,92e88bb9fe78c8ba2ec23667905c75ecdd8dae4b,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-j04_2.bmp,c98860aeb94b24e001e36d891a98a6dacff11a6c,48cc75c16a2b4f28864df569cd285c6ca0a1e3d6,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-j04_3.bmp,3c9d66ce7ea23bdd33d7248e07d18d254d204e9d,2d36632da1107172444fc60e1c4d4101824c6142,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-j04_4.bmp,bf3ffe188a3a00f1d8047877d35cab7a404d2437,553dee60cc7b6d095c633d57c6b4881522464d04,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-j05_1.bmp,168d662e1faf85adb647319f3f35bc188ed545d9,ac7026db718b26555e0261f54cb041c4ab1e0424,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-j05_2.bmp,4abdfa6b87f8f2cbb2c6554b29b2c9dbebece676,d6ca3c71cc0e533fdf19cb5d96d7bf6b58e50abf,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-j05_3.bmp,28cf98aeef69de2290bdcf7de796324765b98807,6324cc69ce2003e47347135eab95d27efb1e2d48,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-j05_4.bmp,9459e5ed0c4762c32cd37d9df4064fb84239452f,1e3371e42ab0d0143e9853ff7b3601622b96080c,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-j06_1.bmp,2e23cff9cbe3279a1a978ce633e8980f28190929,cb8c591bc33156e060c8d127bda3b50462528993,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-j06_2.bmp,852bcbcf1003675e1d5c4ad967073c0eb1d65155,646a8d28d66993610acc345b0b0a2634be8ba4f2,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-j06_3.bmp,0879b4e1db97b4a4c9ad318e12e01f7f437466e1,e0bf8031333286cd3688791f6dd5493cffacaca0,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-j06_4.bmp,3cd6b8e340a4aa8484634c82a342a6cdcf398f83,08eaa32b14c56f1cff9683ae0b1f51bcad29ab48,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-j08s_1.bmp,e14928e0a2bdbdffff1c7eb2e537a4a58ca2d24d,7a3b997a8f04eb9c56fb49b9bd6007f9989ec3c2,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-j08s_2.bmp,1dd4892ffb8e06e9075de6bf5835e87f2d412be1,ec84dbedb731995bbfde864eb56575ef9ffe6fce,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-j08s_3.bmp,0d7ae59af50c3058e73297961c9f1986da4ab9d3,68fc56a43f35c67c945bdef7b24127401459286f,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-j08s_4.bmp,859ba743eaf717505e53081412677310b1feb889,b859753b69cba0807c09c14606a1277745427386,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-j09_1.bmp,3c5c848ae055d2a7a433b591783be806f7fc539b,beeda6f8b89f40455c3bebbeb6c035eb16b40b7c,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-j09_2.bmp,8a9dfb980a488c20fbaba80ec5d76c0ef7b30a04,3cddd8946ed325c8fa4ca396668ee06c5aea400a,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-j09_3.bmp,4757d6b7302ebcf378b9db27fb0c161162c37e17,306f8cddb02bb892639d88f357c2dc31d569958d,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-j09_4.bmp,be48b6da7624bd011f94b61cc314d1a13dbab626,77aa25923f945b988ccf0a69a57600553bb0cbce,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-j11_1.bmp,f95b17c01e9e0278467fe9384c9b93bd616320b0,fe87330bedf7a5b6595a0f0a213c9e8f087dab5d,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-j11_2.bmp,7bc3d5791f430f8cc20df73eaab5cde2951de7b4,b479b6f5168ccd220674daa05672d4af35c7f480,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-j11_3.bmp,b77b9a1e27eaa245a64fdd25cb7b395e09e52061,f6cb1e1a60532ff7c550fd6238253f67ca6fe2a1,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-j11_4.bmp,63d56957eccf88c56872e6e85acc2f679b03272d,860fe4e6b3fe42d4ae84b5121e6af9227eef7c0c,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-jonny_familiy_01.bmp,34949f2594d74c6d8915b18a2eeb95ede8e78e95,932fc75f1d11ab42ac43a958b38b62b3bd909f2e,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-oce_def_bull_cap.bmp,077bbc5bcb63ea20303098a6bf5bca376091444b,f62866ef684b201c0b1ddbd307098f7c7f7254cf,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-oce_def_bull_cap_ovl_sub_alp.bmp,c09820401d789ee833821d908f1156bab1c6cbfb,04aab4f859c18f2f74eda5868ea11010e5c0d752,false,hires textures\ps2 textures\HAS ALPHA\no_mip_fixes,false,false,0,none,5,false,false,false
-oce_def_eye_ovl_sub_alp.bmp,cc96338f8a476dccdab87e45829644198087f23a,afc034d7bc2f47e7b71c37cb44e24482fded572f,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false,false
-oce_def_matuge_alp_ovl.bmp,c9dc38632127e7846eddd8d0c7f65013e5ed695b,9de09c47f26124924535cb4c3fdaf061f26370d2,true,hires textures\ps2 textures\HAS ALPHA,false,false,0,none,5,false,false,false
-oce_def_tire_ovl_alp.bmp,0d1aa28672eec23f80202b2ddf1f4a7073a43d44,89748483cf2ce79b82ec840bb7da7624114f146f,true,hires textures\ps2 textures\HAS ALPHA,false,false,0,none,5,false,false,false
-pai_bridge_face_ovl_sub_alp.bmp,453740435ab9fc82962d90afd1040d50a351fbe9,e48016a6832c6f3c7b71f27f62195e05e5c11044,false,hires textures\mc textures\HAS ALPHA\bp_remade\no_mip_fixes,false,false,0,none,5,false,false,false
-pai_def_body_ovl_sub_alp.bmp,4eb46f203dce6182319d9e9cb03284bcc1441b6e,defbe6f9eeac4ca1d724e371821e460b7862177e,false,hires textures\ps2 textures\HAS ALPHA\no_mip_fixes,false,false,0,none,5,false,false,false
-pai_def_boots_ovl_sub_alp.bmp,f0b80408208d23f254547c64358fb22d358bd3ac,4b3160a8e05be63e0b789f6bc15d5bfee15217bb,false,hires textures\ps2 textures\HAS ALPHA\no_mip_fixes,false,false,0,none,5,false,false,false
-pai_def_bug_ovl_sub_alp.bmp,09ffb202f7e6ec22a0ed0f9d36ae83634debd1c3,cfa00f7ac321b0ba3f76d069b6c689fc77099116,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false,false
-pai_def_face_ovl_sub_alp.bmp,fb854dcf94f649403f07d7b1b924ee2577dc2107,2117365f59b2b054ac36c6c2bda9151781f5a30e,false,hires textures\mc textures\HAS ALPHA\bp_remade\no_mip_fixes,false,false,0,none,5,false,false,false
-pai_def_hand_hi_ovl_sub_alp.bmp,fe2669f7473098771ed0ed6ab2c3f1e5562c72e2,9264c987952b94cc6c928fc6d6c2552051f9baad,false,hires textures\ps2 textures\HAS ALPHA\no_mip_fixes,false,false,0,none,5,false,false,false
-pai_def_hand_low_ovl_sub_alp.bmp,826a19b543fcd001f1197bdc7ffbf986798036ea,b79e11a48bdff0d1105df4687a851549760fc2ec,false,hires textures\ps2 textures\HAS ALPHA\no_mip_fixes,false,false,0,none,5,false,false,false
-pai_def_mask_ovl_sub_alp.bmp,8b69df8c27cadf88590747daf423c0991ea13ba4,610f2f5db11fe53222f8b4db9a4929adbf19b371,false,hires textures\ps2 textures\HAS ALPHA\no_mip_fixes,false,false,0,none,5,false,false,false
-photo_gra_ota_0.bmp,1168a4c72f01e49b833b53cae51046bcb0c22e1d,2122c188bf808adf5d03a74e352c24c0fdcfdba9,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-poster_m00_alp_ovl.bmp,5f8a02b1ca8d283609c4299db71908335fb22524,8e8099ffb6cdbdb31a362765e17476ec2235480f,true,hires textures\ps2 textures\HAS ALPHA,false,false,0,none,5,false,false,false
-poster_omake00_alp_ovl.bmp,b73810bcde5abd050676fe55fad2384eed9e4cd9,0302dc6a9f3efbf68964cc49a3d7a225c262d02f,true,hires textures\ps2 textures\HAS ALPHA,false,false,0,none,5,false,false,false
-poster_omake00_alp_ovl.bmp_a3cc619ac656df83092e6eb5e5fc2a7a,5eff7cc4749a45b66185bca22d2bbf4631f1b557,6a06032bc20481da8c1ef65bd152cb577c63e113,true,hires textures\ps2 textures\HAS ALPHA,false,false,0,none,5,false,false,false
-poster_omake01_alp_ovl.bmp,421b20b5128cbbe93fb475a7a23c8a5d9ceb87af,cab4a6d40b152383bfdbd8ef8c062c083e00591e,true,hires textures\ps2 textures\HAS ALPHA,false,false,0,none,5,false,false,false
-poster_ru00_alp_ovl.bmp,df8aec7c568e67e555a4f27dc62a91555f752aa8,43ab063edd136262a23f5792edb2cb68057fc04f,true,hires textures\ps2 textures\HAS ALPHA,false,false,0,none,5,false,false,false
-poster_tirn00_alp_ovl.bmp,65b832777dab6bd4d0c3e344bd046f659bdab600,8b6e0dc3452d6ebda265633046e3e2910af743f7,true,hires textures\ps2 textures\HAS ALPHA,false,false,0,none,5,false,false,false
-poster_woman_a01_alp_ovl.bmp,1ae624e530fe1ec98fc60ef3e622a8ad8feadc4b,da769d26b5b81d4bf005fdde34fdeed514044e46,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-poster_woman_mod0001_alpx2_ovl.bmp,852ab794f66109d61b6ff4d64a38e8ca2d31a3fa,83ff7c82219a64b7130ecfe07263184876a771bf,true,hires textures\ps2 textures\HAS ALPHA,false,false,0,none,5,false,false,false
-raiden_01_alp_ovl.bmp,5a71a6ce71552d883893fb84b60e229833bfb5b0,4a4cdb8277f84d2333f39632ba2b4ab230bb920b,true,hires textures\ps2 textures\HAS ALPHA,false,false,0,none,5,false,false,false
-raiden_01_mod0001_alpx2_ovl.bmp,bcff9fc1a95cd8c37b3fbe002df9ebd495fc4a56,4b476e04e07225ab47d056bb0b0bac847f5f6dc5,true,hires textures\ps2 textures\HAS ALPHA,false,false,0,none,5,false,false,false
-s001a_enkei1_rep.bmp,6d0b111e913719e1480066c0d3350f52500dd3ec,6d0b111e913719e1480066c0d3350f52500dd3ec,true,Self Remade\Finalized\DXT5\BP Remade fixes\hqtex,false,false,0,none,5,false,false,false
-s044a_wallfont00_alp_ovl.bmp,1883c97473d858cdb12cb44c1ede2dea348bb7ca,49f78c2bd74d26cc07a870f271c87a048a8f06a4,true,hires textures\ps2 textures\HAS ALPHA,false,false,0,none,5,false,false,false
-s044a_wallfont01_alp_ovl.bmp,efb64fca9f4bc55381616066ae5658c395530de5,96080fde58613562f158fe5b68b64a954a669816,true,hires textures\ps2 textures\HAS ALPHA,false,false,0,none,5,false,false,false
-s052a_noon_stlight_kage_01_alp_ovl.bmp,c87dcf1dcf341eccf0f08a4ef736d599ec275e8b,409391477a6bce1fadcb22b1691beeb6b6e27040,true,hires textures\ps2 textures\HAS ALPHA,false,false,0,none,5,false,false,false
-s052a_noon_stlight_kage_02_alp_ovl.bmp,5b540ea8117273f0f8b2834cf56035e03e42c5ca,0faeabf57e73762f4444b0b26a4d67204bcdf863,true,hires textures\ps2 textures\HAS ALPHA,false,false,0,none,5,false,false,false
-s053a_pos_woman00_alp_ovl.bmp,459cc7bfadb1e37725189746d968dadc7736d4af,11a099cf934d01b4efabc97cf68ca1cf0ad0e552,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-s055a_pos_woman00_alp_ovl.bmp,1e3c98564060d3adcb6af8b994efcdbde20dce39,d523fd51fa1e1db947c10569dd494f7f72a3eb43,true,hires textures\ps2 textures\HAS ALPHA,false,false,0,none,5,false,false,false
-s101a_poster00.bmp,c824e438273b4f56a460265ab6d23857b96c4216,68fe9b00ad916950420ca27423494e2b19e33195,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-s131a_mog_stain_alp_ovl_01.bmp,1fda143c77ecf7440aec37de9a223519254d6a5e,c85b790e0ac9d1e31b585b485965b05c0c2d5091,true,ps2 textures\HAS ALPHA\mismatched sha1,false,false,0,none,5,false,false,false
-s221a_photo00_alp_ovl.bmp,486a45a054963737fe4f3f53d893036c59be91cc,a946ab323ddbf98032b481ece8ae12b5d79f005f,true,hires textures\ps2 textures\HAS ALPHA,false,false,0,none,5,false,false,false
-sna_face_cell_hi_sub_ovl_alp.bmp,aa23650c55d2b5e1a4850f68f71fd2daaea185ec,ed554c91ebf1a57b2402ffada00773f1c06bfd00,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false,false
-sna_item_saru.bmp,a6db606f4ffee5f8f4d5f79381978845244ab4a8,c221bcab09d977925b3322ae3b6ebda2bcd41ee3,true,hires textures\ps2 textures\OPAQUE\manual\mismatched sha1,true,false,0,none,5,false,false,false
-sna_item_saru_himo.bmp,7303ea31924722cd03934b8566f7d2ab209560f0,92d12c50bd88f1e6c9a890a595a167b70c831a50,true,hires textures\ps2 textures\OPAQUE\manual\mismatched sha1,true,false,0,none,5,false,false,false
-sok_coat_boots1_ovl_sub_alp.bmp,9f4b4cf60cb016923e37b57aa7f3490b054a1b09,5269898b862f8001a9794cb749c565ddf83e0aed,false,hires textures\mc textures\HAS ALPHA\bp_remade\no_mip_fixes,false,false,0,none,5,false,false,false
-sok_coat_boots2_ovl_sub_alp.bmp,57235eb2e9cb5489fe004e6cb5ca944c9a0644d2,f87fe74c814912fe811e31c84c438e5e34a12485,false,hires textures\mc textures\HAS ALPHA\bp_remade\no_mip_fixes,false,false,0,none,5,false,false,false
-sok_coat_eye_hi_ovl_sub_alp.bmp,57c54bfabd6241be818e7b12573dbc12696ce159,dc268daca9a63e0e357ae56799d5c846b397dc8a,false,hires textures\mc textures\HAS ALPHA\bp_remade\no_mip_fixes,false,false,0,none,5,false,false,false
-sokorof_family_01.bmp,9be0968c496ef33d4eb6095d69ce22e1ab9b823b,80ffe9cf63b33b8dc99d98c7e90078955f4479b4,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-sor_hand_def_sub_ovl_alp.bmp,6b7fcfce8f6354827749a17734aa653a71c43a01,ca6390bd6bae7faf7a0a636c7f69b70987510eb4,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false,false
-sor_item_glass_def_ovl_sub_alp.bmp,bce5060387a547b0cef574077ba169f4977ab67d,f1e1a753bdcfde5f9539c970ceeb8921b31979b3,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false,false
-sor_item_glass_jnt_sub_ovl_alp.bmp,3faaf42a2822502ddcd600a5ec66257a931124db,a282075bbc264ffd11acca68a8d584d97348e324,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false,false
-sor_item_glass_park_sub_ovl_alp.bmp,e1f17215ff3645f41bbdc697197c4280f5e4d53f,8515177415a42b54e4cff5639ce96c330ad0f12a,false,hires textures\ps2 textures\OPAQUE\same sha1\no_mip_fixes,true,false,0,none,5,false,false,false
-sor_item_glass_ref_sub_ovl_alp.bmp,80e3f7a3543e03466f8232ee95bf443c26e6633a,11adc5d182d044233e117d1e16c721b34cecb3c6,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false,false
-sor_mgs3_arm_park_smole_sub_ovl_alp.bmp,9214c9d54449d6bd16c24df2acb93fd888eea6ae,cc49138e9738d8ef8974635a8f09eb0ea83e5bc5,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false,false
-sor_mgs3_arm_park_sub_ovl_alp.bmp,7af2b01eb2f6edecf72b6a00f55f3d7cfc044f94,3a4b4778b1174639060a0d3a914087c21da75102,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false,false
-sor_mgs3_body_park_smole_sub_ovl_alp.bmp,2bd9741d79bb19b9bc00168b000626f91d6c414a,dc3a175d7de62f6d2c70d9b19799eb90d05f1002,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false,false
-sor_mgs3_body_park_sub_ovl_alp.bmp,eac1392afff012d24a9dccece7e4410b0fd29006,63acb5c9fd428a2809efd69912a923e247aaec74,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false,false
-sor_mgs3_eye_ovl_sub_alp.bmp,bf08b74429f095f39ccaa67cf0ba71f0dc3e6f56,7ef33ad6f1d3c27aa9d55bf1d708510503231e68,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false,false
-sor_mgs3_foot_goast_smole.bmp,368e567b313cfb1978a25eb4ec6b0a15f153612c,cacf1e4f7c604be561e7c0052b87217a7d3deaff,true,hires textures\mc textures\opaque\bp_remade,true,false,0,none,5,false,false,false
-sor_mgs3_gun_belt_fuck_sub_ovl_alp.bmp,f148463e40661097f94e9628fddcbdf7b2442d67,8ca434f4bb9a9f9cfa63b0e53295992c0c5629d3,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false,false
-sor_mgs3_gun_belt_left_deth.bmp,f323ca4b2f986fdcfcb4f1b8cb8999e2c2d9e589,66bf2e05369068cfd0ee910baf7edcc184537837,true,hires textures\mc textures\opaque\bp_remade,true,false,0,none,5,false,false,false
-sor_mgs3_head_park_smole_sub_ovl_alp.bmp,d98e74309e0e0269df2407e85e42718364be2221,92cd9ab702e4f89ce718465fb8439143b9d9f33e,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false,false
-sor_mgs3_head_park_sub_ovl_alp.bmp,b4d6548b2d50ab48e1715012ccc7266cc2cbfaa0,14cb113fd3183b29ecffda5607ca027aa61530d0,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false,false
-sub_maga.bmp,4117fc2821204f8a8b513f1a61f79a061b3a93d5,f91d3455d4f67ad8e21f445e3dc728d6964014ef,true,hires textures\ps2 textures\OPAQUE\mismatched sha1,true,false,0,none,5,false,false,false
-sub_maga_item.bmp,b49721f491a0a1f36d122e7bcc7fa2cc7c903579,29a963088cc83a4bc8efadc95c838c66361c6feb,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-thu_body_def_sub_ovl_alp.bmp,ab50d9ec852174c72b17c4183e827c49aad9e800,24d1d89c59275d21fc885f30027d00d8867047e3,false,hires textures\ps2 textures\HAS ALPHA\no_mip_fixes,false,false,0,none,5,false,false,false
-thu_coat_foot_sole_ovl_add_alp.bmp,d46bae78097bd425bdaadd40c57d5fe706aef6de,ea3fb4b3bb610eb18ce2c071722b519460a7be7f,true,hires textures\ps2 textures\HAS ALPHA,false,false,0,none,5,false,false,false
-thu_coat_toe_ovl_add_alp.bmp,b243d6f2a706b9d968c4c7474932411f5e271591,b788df5e651a1b07642f1ee32d08d869b5a88225,true,hires textures\ps2 textures\HAS ALPHA,false,false,0,none,5,false,false,false
-thu_mgs3_arm_cord_sub_ovl_alpx2.bmp,f16f66140d845b754fc575798ac660c97ae95a15,b880443ff0b7d1b80d7220de5a4faf66eb95a67d,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false,false
-thu_mgs3_face_hard_sub_ovl_alpx2.bmp,793781ce17aed0754ea74aba9395244f9b4fe621,55e3f223d9afcca706aa5ec812e091ffe4b19b02,false,hires textures\ps2 textures\HAS ALPHA\no_mip_fixes,false,false,0,none,5,false,false,false
-yk1.bmp,aceaeef25559c33a4b9a7c367e5af1b228b679f3,b7db61e2d5e1bc608756393b2a338c016a3cc6b7,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
-yk2.bmp,6699f246e5e4ec20614ffc2ea45ca21ab9738145,ad6753840a4b99490deb532b409cd5aced3362eb,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false,false
+filename,before_hash,ctxr_hash,mipmaps,origin_folder,opacity_stripped,upscaled,upscaler_version,upscaler_type,non_upscaled_version,ctxr3_converted,npot_resized
+0000021b,34a53c4720639e87104f0f9067089263f26dc227,3da798ad6f4b4f32cb0709523a73083336105395,false,ps2 textures\HAS ALPHA\manual\bp_remade\no_mip_fixes\ui,false,false,0,none,5,true,false
+00031504,19292f38fa609f948b07c0f65a3e08d75b49baca,a7135abb0fa076070fe33b83bc27200d421b850b,false,ps2 textures\HAS ALPHA\manual\bp_remade\no_mip_fixes\ui,false,false,0,none,5,true,false
+00040da5,2efc059c6e640674f83591eefb3de03288fb45b3,ff165a5d014cb8a033de1d9fbf6756e3cbcf8171,false,ps2 textures\OPAQUE\manual\bp_remade\no_mip_fixes\ui,true,false,0,none,5,true,false
+00171f0b,22fe92273c0659def559fdb86353fe099b5bf908,f43f59c0022dcffeadf205fe27bd89e365ea580e,false,hires textures\ps2 textures\OPAQUE\no_mip_fixes\ui,true,false,0,none,5,true,false
+00171f0c,d325fb090aada1f992f44e2388db10c7306bd7d9,b02929d714f43c3cd68b992cf1c345ade5d981c2,false,hires textures\ps2 textures\OPAQUE\no_mip_fixes\ui,true,false,0,none,5,true,false
+0019115b,1252a6d5d8e347b8989bcf7dd59502c9f9c21193,3e31a6c6b0a6f41dad4ef80d0c3e782f700c4cd6,false,ps2 textures\HAS ALPHA\manual\bp_remade\no_mip_fixes\ui,false,false,0,none,5,true,false
+0033b530,29ed6eef958b66838100c59ddf3dea14a7e1bd7c,9aa2bd7b1fe343751f957581f36a95b49428d381,false,ps2 textures\HAS ALPHA\manual\bp_remade\no_mip_fixes\ui,false,false,0,none,5,true,false
+003a0253,3cec09b797ee033b43f7953101a5bdd47366be59,5541d27364abbed0cf3363b76e3c820dd404e812,false,ps2 textures\HAS ALPHA\manual\bp_remade\no_mip_fixes\ui,false,false,0,none,5,true,false
+003f1510,4d9cfbcd9922be625507822671d4f5f72db55015,624adaea444cdfcb0b0d2dff046f29be55f3e49d,false,ps2 textures\HAS ALPHA\manual\bp_remade\no_mip_fixes\ui,false,false,0,none,5,true,false
+0043fb54,8dff424f445fcdb4d202393921713f6a33c3c84a,31a4f7141b312bcfda93dba35b35d1e2f1c88464,false,hires textures\ps2 textures\OPAQUE\no_mip_fixes\ui,true,false,0,none,5,true,false
+0043fb55,baab6ff999fd9f6fefbb12cf420c78a90322e0d2,cd9ce8d465d36322c8f563a1fe00fd9de67fe562,false,hires textures\ps2 textures\OPAQUE\no_mip_fixes\ui,true,false,0,none,5,true,false
+0043fb56,1f5b79006b696f0d6409558f502644fabe17ce52,44f3ad2ec1bb7a5c292cc888c0a497f35bc3abae,false,hires textures\ps2 textures\OPAQUE\no_mip_fixes\ui,true,false,0,none,5,true,false
+0043fb58,94eafa5a48236ee5763500ab804250f72a4c5397,2a06f30effbeed623c77e3b814b6d06ebc084ca3,false,hires textures\ps2 textures\OPAQUE\no_mip_fixes\ui,true,false,0,none,5,true,false
+004ca501,583913eda0444097fba8b672c986f27e06fc7706,d4745447d8454093a9771318bf1172c6eadce0d7,false,ps2 textures\HAS ALPHA\manual\bp_remade\no_mip_fixes\ui,false,false,0,none,5,true,false
+004f0fb2,a2708648ed54d73e72a820899c938b1741909033,2c8cc8578e455e64b80e56ff16697181d2810896,false,ps2 textures\OPAQUE\manual\bp_remade\no_mip_fixes\ui,true,false,0,none,5,true,false
+0053fb54,e784dbe47ccf244758ecf6b5cc66f2b972b88ba2,3cf9090ae91ead52fed676bef43de354a65607f5,false,hires textures\ps2 textures\OPAQUE\no_mip_fixes\ui,true,false,0,none,5,true,false
+0053fb55,bba4e3fe89f0f916042717b713621121f6c48768,6b381af09eb584a399b431cdcce2212160cd51a4,false,hires textures\ps2 textures\OPAQUE\no_mip_fixes\ui,true,false,0,none,5,true,false
+0053fb56,a6ed7a5d5be72975e97ad264158fc25834c72c6e,c346b71c9a7313ba99b2e6f60216a2d478c0fdc0,false,hires textures\ps2 textures\OPAQUE\no_mip_fixes\ui,true,false,0,none,5,true,false
+0053fb57,e72a8b27c60d639e4e3e4c52694d0a50397b7334,c70a28a3ce4b1ed3a7d9450010fff231b224f28a,false,hires textures\ps2 textures\OPAQUE\no_mip_fixes\ui,true,false,0,none,5,true,false
+0053fb58,68debaa508c92e6814caebe2641837fd0cb3a1e5,edc38bfc21acf77320d72192f7958bda4c71a3b3,false,hires textures\ps2 textures\OPAQUE\no_mip_fixes\ui,true,false,0,none,5,true,false
+0063fb54,9de0e58e54673890b53b3faa4f4a8eaea585f29c,28b570944157719d0e1a7c4553392a26efa40454,false,hires textures\ps2 textures\OPAQUE\no_mip_fixes\ui,true,false,0,none,5,true,false
+00701506,7cab468180723fd1567ebefac521cdacbaa0872d,19e9b8abb5f94e468b6126493d07de58f07af239,false,ps2 textures\HAS ALPHA\manual\bp_remade\no_mip_fixes\ui,false,false,0,none,5,true,false
+007e021f,ad55cf1b19c7d4203f2b5de9931a14227a686377,accf9cc7c46551fd6808004789ae385338b92244,false,ps2 textures\HAS ALPHA\manual\bp_remade\no_mip_fixes\ui,false,false,0,none,5,true,false
+008514ff,8eb9028cbc91a946d423f34d580cf960124ddd84,cda01d35e9ca3fa6c5af3058b642c5728d0bc7de,false,ps2 textures\HAS ALPHA\manual\bp_remade\no_mip_fixes\ui,false,false,0,none,5,true,false
+008d3d20,f4dbc6a5a2e95dd9b2e95a2def228d9388334fd3,003a9821da62f036597588ae40e542450df7f0b0,false,ps2 textures\HAS ALPHA\manual\bp_remade\no_mip_fixes\ui,false,false,0,none,5,true,false
+00ae2938,a69621f59f0f6d465530213590d184a569dc78a1,deb6038551dd8de940c528879b636711b1079aab,false,hires textures\ps2 textures\HAS ALPHA\no_mip_fixes\ui,false,false,0,none,5,true,false
+00b114a0,667f53b44d1206fcad6f9eec77572472303804c9,73cc12dd7aaefcdd5b7c71ebb6992cd8889e311e,true,hires textures\ps2 textures\HAS ALPHA,false,false,0,none,5,false,false
+00b98532,e67e4a7f48d90e17e1ad22b9d5f2eff1b35160bb,a2fe181e8f383b2c93a9c4250ff30d6d3b7aac40,false,ps2 textures\HAS ALPHA\manual\bp_remade\no_mip_fixes\ui,false,false,0,none,5,true,false
+00ba022b,46ca104adec23bb63b7f8cd2b6a55b4c70a51545,582a40b327356588671a40f19fd1e4040c00dd6e,false,ps2 textures\HAS ALPHA\manual\bp_remade\no_mip_fixes\ui,false,false,0,none,5,true,false
+00bd89a1.img,e3e7d158b1fcdced39a56288e77905d5e7a3a0aa,4b250871dd81e4d49beaa4740698531e98e50478,false,ps2 textures\HAS ALPHA\manual\bp_remade\no_mip_fixes\ui,false,false,0,none,5,true,false
+00bf1537,58851f6943b5d966e59d08b6b2ffb921c145fdde,0e3d39f86483e5dcbdace04497847024b543f7f4,false,ps2 textures\HAS ALPHA\manual\bp_remade\no_mip_fixes\ui,false,false,0,none,5,true,false
+00c615d8,7c9d2acb09e85f2becc9690bcb7faaf1cba8a47c,1207a13aa21e683eccd1c0e5935fbea697262827,false,ps2 textures\HAS ALPHA\manual\bp_remade\no_mip_fixes\ui,false,false,0,none,5,true,false
+00c8c0af,c6913a2c1358dac5fa78a05099b176a93250958e,b76ea09b5903b2ca23666a0e783aedec3566d218,false,ps2 textures\OPAQUE\manual\bp_remade\no_mip_fixes\ui,true,false,0,none,5,true,false
+00d2be51,479c26b5de11fc8a77e623ba1b3e7b9d69fb33cb,fa801076968844f9f66e96d79ed6daa2228e6325,false,ps2 textures\HAS ALPHA\manual\bp_remade\no_mip_fixes\ui,false,false,0,none,5,true,false
+00dbc0b4,5b4dd20c00f78990c1d3fb779a4236489e0427bb,7c80c4c82256f1696cc297dcd9ea5871d89afa99,false,ps2 textures\HAS ALPHA\manual\bp_remade\no_mip_fixes\ui,false,false,0,none,5,true,false
+00eb0221,82b5e2ea988a7e934e97f05ef2e134bcd1490e76,642216dc69d80a6b43e41737ef037368d9810c90,false,ps2 textures\HAS ALPHA\manual\bp_remade\no_mip_fixes\ui,false,false,0,none,5,true,false
+00f1c0b1,26fd502e6a96293a01c852f90f0935cb8d130273,ee3e55ead406bde00c42e6d1b9112192dc678cbe,false,ps2 textures\OPAQUE\manual\bp_remade\no_mip_fixes\ui,true,false,0,none,5,true,false
+book_inside00.bmp,8e2c4ee6887802004c263b30e88a6f85055afc75,bf64dd36dab7f14bd3953c5d4723c3938dee7c23,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+book_inside01.bmp,256199f9c5a092420c2f4af3e6a9515c7fc6b053,7b403ced4259114fa626ec8693a1e022255b98e5,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+bos_vr_arm_ovl_sub_alp.bmp,6b9c79ec1996f334e44405e78e84d26de6d84c9a,a4ff8703a651f14622fdd7bc382fa2885dd533ed,false,hires textures\mc textures\HAS ALPHA\bp_remade\no_mip_fixes,false,false,0,none,5,false,false
+bos_vr_dmo_hand_ovl_sub_alp.bmp,287d22a0d3478024fc4235d53d526d6a2d227026,73d7ffaba7976d3c0379d4d78423a2d29fb69217,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false
+chapter_img_01_alp_ovl,58a1ebf215f168347b3c91cbf94f7ea0f4fcb9ce,6e1544013f4653c294b35300845385102b230851,true,Self Remade\Finalized\Dont demaster\Existence\Dont Upscale,true,false,0,none,5,false,false
+chapter_img_02_alp_ovl,762ae85db04906dba8900959c80e69fe30796eaf,3e79fcac644c9a842a5daa6c8b7a9ff83a8c5a56,true,Self Remade\Finalized\Dont demaster\Existence\Dont Upscale,true,false,0,none,5,false,false
+chapter_img_03_alp_ovl,5976e1c7d39555b54c9246a539959e20c691fb97,fae412211af91d462b0f36224f1ac44e4738b2c2,true,Self Remade\Finalized\Dont demaster\Existence\Dont Upscale,true,false,0,none,5,false,false
+chapter_img_04_alp_ovl,d6927ffabad82dd9e6fa05546e5f8c13a4ca1341,675df011b74934f8fdb0eb47b8c89b1dd7514ef5,true,Self Remade\Finalized\Dont demaster\Existence\Dont Upscale,true,false,0,none,5,false,false
+chapter_img_05_alp_ovl,25fa8b2526bad198ebf23dcf4d9382569dbc8684,640e6916f75e612e12519033aa8cff80a48ddc6e,true,Self Remade\Finalized\Dont demaster\Existence\Dont Upscale,true,false,0,none,5,false,false
+chapter_img_06_alp_ovl,8a177f3e434617c95d9d2d144e3c953c9335f9fa,f3f5eab577c0554a46ac5407cd940bb1928899e2,true,Self Remade\Finalized\Dont demaster\Existence\Dont Upscale,true,false,0,none,5,false,false
+chapter_img_07_alp_ovl,707068e13391fca3886642062c4a61ab58f26720,c3e1380da6c9f0c8bc8e2191a31c2ce882ed2e5a,true,Self Remade\Finalized\Dont demaster\Existence\Dont Upscale,true,false,0,none,5,false,false
+chapter_img_08_alp_ovl,557d767cac0deebb46d8a1b01067e509c7ad5e0e,7358e850e9e135a1e8be3e53cd8182a7ab6b3dfc,true,Self Remade\Finalized\Dont demaster\Existence\Dont Upscale,true,false,0,none,5,false,false
+disk3_disk_alp_ovl,29998387d8d23ccb78a0ae6b7e0f32c3e0cff024,ab4ff57370d8b9dcbdcf76a10a0e6b7a99efdc85,true,Self Remade\Finalized\Dont demaster\Existence\Dont Upscale,false,false,0,none,5,false,false
+disk3_logo_alp_ovl,ccc0ed61c7a010fe849eb45273fbdb26213295dd,00b9f0978abcc9cb465fcba670170b63fe5a88f5,true,Self Remade\Finalized\Dont demaster\Existence\Dont Upscale,false,false,0,none,5,false,false
+disk3_right_alp_ovl,aa3309414703703c80331c139bc1b0a6afe72d57,490e67214198fc1df7f4f9b0dd52943d6da35a2c,true,Self Remade\Finalized\Dont demaster\Existence\Dont Upscale,false,false,0,none,5,false,false
+dm_photo_st_01_alp_ovl,90ad43d163eb2b996ce6839e20d3be17458e385f,c6599c8bc90116a7a91bbbd5ae7ae6b9bed29ec5,true,Self Remade\Finalized\Dont demaster\Duel\Dont Upscale,true,false,0,none,5,false,false
+dm_photo_st_02_alp_ovl,c4d393cbb3180ad2e765725f3f78fc1623a14445,d3ee2fb66617ed5b62bb97bf0d5d90bd6df55a2f,true,Self Remade\Finalized\Dont demaster\Duel\Dont Upscale,true,false,0,none,5,false,false
+dm_photo_st_03_alp_ovl,726ebbd64c94d09a46d60451118e87ceb1373e3f,4f9dbaede33cb12632ec566e8db5d7d5d75b7b15,true,Self Remade\Finalized\Dont demaster\Duel\Dont Upscale,true,false,0,none,5,false,false
+dm_photo_st_04_alp_ovl,7fa47e1ff48d9b7de0ada512c306f3ac91b5586c,2f55958085d8e551faaecaddda321f9a5f9517d9,true,Self Remade\Finalized\Dont demaster\Duel\Dont Upscale,true,false,0,none,5,false,false
+dm_photo_st_05_alp_ovl,4b2b3e1101aa022bff561ce38753359ecae7620e,24cb271bdb1a291aa466cb4eea971127f59844b3,true,Self Remade\Finalized\Dont demaster\Duel\Dont Upscale,true,false,0,none,5,false,false
+dm_photo_st_06_alp_ovl,d4b4253e3c54a24491ab2377a8c8f4a74e2ff081,9122258928b5ff5bf7c3154a1fcafa52359ba79d,true,Self Remade\Finalized\Dont demaster\Duel\Dont Upscale,true,false,0,none,5,false,false
+dm_photo_st_07_alp_ovl,141c7607f38cca9eb81fd6edf63e9ac7e510c448,9da21d44cc7f89927ccb06cb0842d8227557eaa3,true,Self Remade\Finalized\Dont demaster\Duel\Dont Upscale,true,false,0,none,5,false,false
+dm_photo_st_08_alp_ovl,d37eebb1359ae82e3df4a10919aae221a84d8c0d,8b043092924324fba1dbe36ebd14605d0db21db4,true,Self Remade\Finalized\Dont demaster\Duel\Dont Upscale,true,false,0,none,5,false,false
+dm_photo_st_09_alp_ovl,5eeb1d4923128381afb4255d2a9f2074bdebbb87,817ed44e4556b9aca9fcba94124a656c10e91d5a,true,Self Remade\Finalized\Dont demaster\Duel\Dont Upscale,true,false,0,none,5,false,false
+dm_photo_st_10_alp_ovl,7b3b107d6bdb2a5e30e86c6e8ff2a29b9eb74413,97df8659b278d8e69745bccabcaaf8457562e1fd,true,Self Remade\Finalized\Dont demaster\Duel\Dont Upscale,true,false,0,none,5,false,false
+duel_load_ready,37eeb2140357bc8f63c8a39eab3fd72217b22672,af52f3f4704636e5411b2601635cf7bfd9a0e27d,true,Self Remade\Finalized\Dont demaster\Duel,false,false,0,none,5,false,false
+duel_menu_emblem,0d4dc9a2ec0c29f8a2f41a63be821765fa8c8410,2f888b3e9794e4441a450e675c6a134f4893ce60,true,Self Remade\Finalized\Dont demaster\Duel,false,false,0,none,5,false,false
+end_item_case_def_sub_ovl_alp.bmp,4683c6270533046c6de98276edf7579eb9085277,6fed123bebef6393b46d4b3c509eab8eaf25601f,false,hires textures\mc textures\HAS ALPHA\bp_remade\no_mip_fixes,false,false,0,none,5,false,false
+end_item_hp_coad_sub_ovl_alp.bmp,7357c171d26e260817d844631badfafff5468953,0568cd04537329742d2d1dc27ca58524e44efaba,false,hires textures\mc textures\HAS ALPHA\bp_remade\no_mip_fixes,false,false,0,none,5,false,false
+end_item_hp_def_sub_ovl_alp.bmp,e62e101a3971264fadfe23846f32cfe5d23ce565,ad408c107e57e9a88243b68bdd2800eacfe7d764,false,hires textures\mc textures\HAS ALPHA\bp_remade\no_mip_fixes,false,false,0,none,5,false,false
+end_item_hp_mc_sub_ovl_alp.bmp,c91d549f3ca167178850376d99eec88ad83cf695,250d01c67c3ae5b8f2e98669d01cbab12a1a2db4,false,hires textures\mc textures\HAS ALPHA\bp_remade\no_mip_fixes,false,false,0,none,5,false,false
+end_item_hp_md_sub_ovl_alp.bmp,8433f71e363f5335212030ec59147cac72d2fd8e,0ab13c1bc3419e885c7df5d3ec4e4fc214567358,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false
+end_item_hp_me_sub_ovl_alp.bmp,d1754624105097e4384eb336707ca4ef02ff8ed0,084248ef277923d5108b8a6423459cf2b74ad75d,false,hires textures\mc textures\HAS ALPHA\bp_remade\no_mip_fixes,false,false,0,none,5,false,false
+end_mgs3_face_def_sub_ovl_alp.bmp,036c32e28249096634a9d7b2aa7b07dd0395ffea,d51663de71bc64d98541635f7a3204c16c178b21,false,hires textures\mc textures\HAS ALPHA\bp_remade\no_mip_fixes,false,false,0,none,5,false,false
+eve_cov_blood_ovl_alp.bmp,77c7a5080b85e2905909b2ac4511f5a4879bb599,b5ea48e8db47b82721d5b13b9f2db58b12e4e110,true,hires textures\ps2 textures\HAS ALPHA,false,false,0,none,5,false,false
+eve_cov_burn_ovl_alp.bmp,3b5b880b86374ac96411e5ddc70dd8caa05db575,d4c753157feb54998bdb3611d1e30938de7f51f6,true,hires textures\ps2 textures\HAS ALPHA,false,false,0,none,5,false,false
+eve_def_watch_sub_ovl_alp.bmp,acdddcf02d0cc348cd91ae7cc862b41082c2e522,dbc8306d8d8ea446867743fe5c5189e51a4b86e2,false,hires textures\ps2 textures\HAS ALPHA\no_mip_fixes,false,false,0,none,5,false,false
+eve_helm_ovl_sub_alp.bmp,083decc67df858c71444a88540a82800c630b31d,4f6f4287b6a3d37679d261c05620fb96af914e40,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false
+eve_item_glasses_ovl_alp.bmp,737a1b5da7b5f2049d8131a321e5733c0ea7340a,3af8c8923f1b8bb77e1aa98cb18ba60905e40a54,true,hires textures\ps2 textures\HAS ALPHA,false,false,0,none,5,false,false
+eve_item_sunglasses_sub_ovl_alp.bmp,911933e1bcd24d76f7b5dae2aa3ff7a9878c6268,f6402f8550b38bec5a7f87c1cd1b47215ee68a44,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false
+eve_tac_arm_m390.bmp,64714ef0b948a4642fc59be5abb1d0761619956a,e337699e1527e499649c4e69f47d9d8beb775d33,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+eve_tac_arm_m390_sub_ovl_alp.bmp,5279e52847e253f21c8f5a064a7ce98d5a337376,692d1abe35988f70a904c8a37cf58655c7203f5e,false,hires textures\ps2 textures\HAS ALPHA\no_mip_fixes,false,false,0,none,5,false,false
+eve_tac_body_m390.bmp,a46e6464c3f31d2c1a09fe507e656177bcd7df3b,b8a95a387d498e94f386d99adc128cea9a3aa110,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+eve_tac_body_m390_sub_ovl_alp.bmp,7fa3c4951fcb62042639f3f29337152980862478,1fda94c107c1105078f9e3b79a0699999183920a,false,hires textures\ps2 textures\HAS ALPHA\no_mip_fixes,false,false,0,none,5,false,false
+eve_tac_face_new.bmp,7bf4e39d56f502207e1f9de8de4b5ae464351e26,2fc2b6c7951fe465735508721790043af2ee0563,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+eve_tac_hand_new.bmp,4ed8440ca55aa55763a015eca2d8d19bf85a185f,2651de72377fcff7bf6512aafbda32800366e907,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+eve_tac_leg_ovl_alp_mod1120_emap.bmp,ae030c69272fdf7447b96c431e33dad9000775b6,8cc6ca8ed52737ecaa6d7fda83ebef0c23615130,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+eve_tac_leg_right_m390.bmp,69c91432c7220de5729410355f7a9bfdec71ede7,a5d02283ba817a548b1df8d292da5e1b9e7625ca,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+eve_tac_leg_sub_ovl_alp.bmp,6ff466e0066c9531854df4d6d7325f1a0d739ffd,ac943733ed2dded5c96e6a30d672bdb7a9b9b1d1,false,hires textures\ps2 textures\OPAQUE\same sha1\no_mip_fixes,true,false,0,none,5,false,false
+existence_2a2761_17872c,615d763676b7889328b1141eb397d137acb9b2c9,e628ecd27b1b1328dd53cdc3474cfbc1727c1712,true,Self Remade\Finalized\Dont demaster\Existence\Dont Upscale,true,false,0,none,5,false,false
+existence_2a2761_4f11be,10f1cb6326f899a57cb670c0e55e22b54d0b9926,8a99cdabd15ac6c1407d5a58cb4854a3b9c67a38,true,Self Remade\Finalized\Dont demaster\Existence\Dont Upscale,false,false,0,none,5,false,false
+existence_2a2761_53c115,b8b909e0599cbfb0664838d213ff517432697eb0,bde362a3efdb79a8decd0c773c8f6efd61ac34c2,true,Self Remade\Finalized\Dont demaster\Existence\Dont Upscale,false,false,0,none,5,false,false
+existence_2a2761_e69a0f,4fad9595b1fd476120baf0f2ffbf638bac532dd3,3e8d7b8afafa2a6fdd85a9373e65aaca781f3a7d,true,Self Remade\Finalized\Dont demaster\Existence\Dont Upscale,false,false,0,none,5,false,false
+existence_33fb40_53c115,b8b909e0599cbfb0664838d213ff517432697eb0,bde362a3efdb79a8decd0c773c8f6efd61ac34c2,true,Self Remade\Finalized\Dont demaster\Existence\Dont Upscale,false,false,0,none,5,false,false
+existence_33fb40_9b1720,2da14b79b3d31a8944b3fc10b5a54b38a8de9ede,6b7d2ca8fd29b40a8ea594093af85c01bc7b48c4,true,Self Remade\Finalized\Dont demaster\Existence\Dont Upscale,true,false,0,none,5,false,false
+existence_33fb40_fd2f53,0d7763157b968371b63c5a6e348633950cd1bca9,397d636c873fb3eeabd51753b1976f392561565e,true,Self Remade\Finalized\Dont demaster\Existence\Dont Upscale,true,false,0,none,5,false,false
+existence_b6b5d8_5737d5,6949166c7601d5e924e914b480a5cae637b31e07,b166ea274c91715ad0f54c3e65faea25dc0f3470,true,Self Remade\Finalized\Dont demaster\Existence\Dont Upscale,true,false,0,none,5,false,false
+existence_b6b5d8_b6209a,09542d9acabaca84504adbf3c5c866762e345e5d,8deaaee60f26464ee3e1a1d9fa778801e2a1253e,true,Self Remade\Finalized\Dont demaster\Existence\Dont Upscale,true,false,0,none,5,false,false
+existence_c26358_7ea0be,ec05cd70c65705aa0de366dbbdaf4f6276036459,99f4700e7d15bb96cfff74b58f643061a5f7bdb5,true,Self Remade\Finalized\Dont demaster\Existence\Dont Upscale,false,false,0,none,5,false,false
+existence_c26358_86233f,43c9fde5fac56b67656ba0cf76a4cefdb32bcfda,189ee66610e3080dcd3d28dda3a159088298a61c,true,Self Remade\Finalized\Dont demaster\Existence\Dont Upscale,false,false,0,none,5,false,false
+existence_c26358_87233f,d79decbb5ded2ae54831d491cb699b890ad889a5,3be49686ae845b353e7eae388cb2c8eeeb0dbf91,true,Self Remade\Finalized\Dont demaster\Existence\Dont Upscale,false,false,0,none,5,false,false
+existence_c26358_88233f,647f552367974bcbd1e087a0499d3aece3334f38,0bd020c24e68dd9e340392514f59bf3019bc3a6c,true,Self Remade\Finalized\Dont demaster\Existence\Dont Upscale,false,false,0,none,5,false,false
+existence_c26358_89233f,ff8b7d8c07a2857293e5cb8c0c75b36fa82e8edc,e86c1664b3040c627bde18a2107884f593f64598,true,Self Remade\Finalized\Dont demaster\Existence\Dont Upscale,false,false,0,none,5,false,false
+existence_c26358_8a233f,00eaa49b0766446b5e7f8a0acc81b90041a3adab,0d5db0625fb1b5cf31ae73d233c8f89acb8334bb,true,Self Remade\Finalized\Dont demaster\Existence\Dont Upscale,false,false,0,none,5,false,false
+existence_c26358_8b233f,5a45e38a4d6609eb9589e6acfe18641a501ab9d7,d81bcbd1344a18afc7460c5fa1730336c3f20e5f,true,Self Remade\Finalized\Dont demaster\Existence\Dont Upscale,false,false,0,none,5,false,false
+existence_c26358_8c233f,cf2c91b8933486287b5d928112c142a18fce1290,accb504250dfa36ae252bebcb858f924937b68c0,true,Self Remade\Finalized\Dont demaster\Existence\Dont Upscale,false,false,0,none,5,false,false
+existence_c26358_8d233f,9ebd539e4059fc2079454477d81085301f2b8812,6488d9e0c844a4715bf46e46d9ce37b5a366e5ec,true,Self Remade\Finalized\Dont demaster\Existence\Dont Upscale,false,false,0,none,5,false,false
+existence_c26358_8e233f,c4bb72a77b01573063586efc05a87cca3b223cda,be54c1061bbdb2fe444dc538012511761d37b18a,true,Self Remade\Finalized\Dont demaster\Existence\Dont Upscale,false,false,0,none,5,false,false
+existence_c26358_a5233f,0eb4e848409837e9da5470b832e78ee0d9e4f457,11578148efcddd85f4bb8bc14d4a6c9444bf6781,true,Self Remade\Finalized\Dont demaster\Existence\Dont Upscale,false,false,0,none,5,false,false
+existence_c26358_bea099,fe3947cb13121e13a85068f198941ea39bb5131f,246b0b18b013d5b8503031ec664972494424a741,true,Self Remade\Finalized\Dont demaster\Existence\Dont Upscale,false,false,0,none,5,false,false
+existence_c26358_c79f1c,a3eb17289184ee7b18eea92ff6308bf1672ce84d,e69a8132972ff4b1d3b1b4a266930fc37945da4b,true,Self Remade\Finalized\Dont demaster\Existence\Dont Upscale,false,false,0,none,5,false,false
+existence_c26358_df9ada,366c4f8ef28e5b59028bfd9aff70ad72254ba695,418044c73597d9b169884308ffb87f56951c5ea0,true,Self Remade\Finalized\Dont demaster\Existence\Dont Upscale,false,false,0,none,5,false,false
+existence_c26358_f22e68,343a58c25d043305da6aa41b271868f1626082e7,b9de1cb2767e617960e855e159b4c9032aba10a6,true,Self Remade\Finalized\Dont demaster\Existence\Dont Upscale,false,false,0,none,5,false,false
+fea_face_ovl_sub_alp.bmp,811a57a7dbaa838f44d963231a5abe5de352c243,3d6747f79a7be583e672791b7da5a05cf1dac056,false,hires textures\mc textures\HAS ALPHA\bp_remade\no_mip_fixes,false,false,0,none,5,false,false
+fea_face_ovl_sub_alp.bmp_2e26a714816fa118cc2280e6861df0a0,85d7e5e301d1737da085075c3647c40a12c3a57b,d327f3b00e92e90aa0f97a735ab4a84017b84717,false,hires textures\ps2 textures\HAS ALPHA\no_mip_fixes,false,false,0,none,5,false,false
+fea_tongue_ovl_alp_mod1120_emap.bmp,97d645010fa6a8eefd0e54e6ebe0076d931138ac,32ed4d13d6635466f898b5fcec1e1c89d80b7ea5,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+fea_tongue_ovl_sub_alp.bmp,6b2f3f5e6a697148ca0f694729eabb43ba1b328a,ea3c270ae7a5f46bd35372c91b77f12086d59ed2,false,hires textures\mc textures\HAS ALPHA\bp_remade\no_mip_fixes,false,false,0,none,5,false,false
+flare_b1_msk,f893afc4d0bd61e58c6bba08c802101cd38a979d,ceadc12c564a2ee4c725817edf512e573fcf6f48,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+flare_r1_msk,10c66d41ff01f139a65e9eef0358ddd058e78e16,ee97e9a90b72a710e73c70f583cee72261bcd840,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+fsh_mid_hi_ovl_sub_alp.bmp,be9e4ea08c4274536f4c490595dd2d3fddfcb943,16dfd2cd627f841fd3e0ffc05eab7c303bd2e934,false,hires textures\ps2 textures\HAS ALPHA\no_mip_fixes,false,false,0,none,5,false,false
+fsh_mid_kizu_ovl_sub_alp.bmp,de3ad38ad7ba66dc04a91e11d4deca31e6fbd6c7,83c12d710206d01f566df06e9edd6fd875524e43,false,hires textures\ps2 textures\HAS ALPHA\no_mip_fixes,false,false,0,none,5,false,false
+fur_damage_mask_ovl_sub_alp.bmp,dfeba70c76b9651339eea3265a698388ff47baa1,c54a1c55963e51e15b3208c7a67c0710ce67efe2,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false
+fur_damage_met_koge_sub_ovl_alp.bmp,4bd2685b18c7c1336ca0e65804a8de3043ba5398,23ffa431f70ad16455a3d1a048a95b8d9fb41cf7,false,hires textures\ps2 textures\HAS ALPHA\no_mip_fixes,false,false,0,none,5,false,false
+fur_damage_met_metal_ovl_sub_alp.bmp,0cdf932dca903811d2b679bc9375437b0623c2ef,ce269b0f6f72bd13f804f490b62dc9a776fe4066,false,hires textures\ps2 textures\HAS ALPHA\no_mip_fixes,false,false,0,none,5,false,false
+fur_def_body_ovl_sub_alp.bmp,a6b2e8163453365068c1822f1f6760e5e5ae232a,467eeccdcadfdf4370e25b48158367c187b25b0c,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false
+fur_def_hand_ovl_sub_alp.bmp,d7875f13210f0edeb7cc826fc295834cec159e90,12aa11a7a9331df89170945eb96a80a299a380ed,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false
+fur_def_met_ovl_sub_alp.bmp,65bf311e17a619f025319542c0bc497b8211d83c,7cdeb1ef8d307edcdbc89e83e51782aeb5d174a6,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false
+fur_grass_ovl_sub_alp.bmp,8775ee95693df1e0bb216d518598b9a8abbf70cd,9c0c20e626e56d3efcad9b886f64a55c258ec613,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false
+fur_jet_rock_ovl_alp.bmp,458daa8a93735cdce8f91329df5540723ff94fcf,dd291c918718b62de7b846753b4ef44ecefa4bc8,true,hires textures\ps2 textures\HAS ALPHA,false,false,0,none,5,false,false
+fur_nosle_ovl_sub_alp.bmp,14f36df692c66b5ed7f2f4e6fcd0e3c2dfb0c23e,ead641493d10b9be76f6e77a4c6c821bcb6d79f4,false,hires textures\ps2 textures\HAS ALPHA\no_mip_fixes,false,false,0,none,5,false,false
+fur_reduct_body_ovl_sub_alp.bmp,3d41d1c9e73822109cc7cef39221b663faa29853,8cd2d5b1736a0235e91130582f12776647d55a43,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false
+fur_tank_ovl_sub_alp.bmp,5d8c02e35a02ec98a273a7c62335a4a8f7a2c45a,2edc47846b1ee7b32c212e923288166707ab4978,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false
+fur_tank_ovl_sub_alp.bmp_e5ad86817a7f99e1a232b23b41b84303,434a7e904b07130f0d1f0eeb28ae14761a39bc74,c03388cfca807c7b8aabac14739ecf1089e9b211,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false
+fury_def_gun_ovl_sub_alp.bmp,65dee20a7e7ab976fb2960578e5df0e52fc60cff,2b8dfdf7f901541580f47d83ff8f20bc4bad1f73,false,hires textures\ps2 textures\HAS ALPHA\no_mip_fixes,false,false,0,none,5,false,false
+homo_picture_01.bmp,d6227ae17f0eec3f8312e5b38cc2bf36af342c11,d7355f0a9121515d22823f43863fab0b9e47025d,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+icon_wep_easygun_alp_ovl.img,9923d55690af91b580261082fe61fecec0ef15fc,e4161955228e6abfb64e1ece0100291a40b475b6,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey\Dont Upscale,false,false,0,none,5,false,false
+ivn_belt_sub_ovl_alp.bmp,4cd37c6da30a562b399f026f8c0628156ec73016,9eca7102eccc52998e6d2297c993d10f97a3b264,false,hires textures\ps2 textures\HAS ALPHA\no_mip_fixes,false,false,0,none,5,false,false
+ivn_briefs_sub_ovl_alp.bmp,c3bc2354683e583f06470f825ccaf0f62668bf6c,b5b4a0a3ff185734a773de330e7043b29fc690be,false,hires textures\ps2 textures\HAS ALPHA\no_mip_fixes,false,false,0,none,5,false,false
+ivn_eye_ovl_sub_alp.bmp,f2684dea52c8d800554df93e963b45483996f678,2286f6232299e4554dda342938db3fab76b52ffe,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false
+ivn_face_def_sub_ovl_alp.bmp,e1c3286fd2592ef1a461d54bb18b2aedd21fe8d7,dcf450d66e3c2f73d8568a1e45610095e46d5dee,false,hires textures\ps2 textures\HAS ALPHA\no_mip_fixes,false,false,0,none,5,false,false
+ivn_head_belt_sub_ovl_alp.bmp,4142034fb87117ae9732bc3725f92d16989edb8b,0eb6580f624df9d8d0283b251a2a78726ff4bb16,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false
+ivn_head_front_sub_ovl_alp.bmp,a9355439e77a099c40f125c37d4cc8aa4388b2cd,29ca2faf80655ed856e4fb4cb35bb7b8012c4abd,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false
+ivn_head_mark_sub_ovl_alp.bmp,8f2553e3dd0db5b52bf680ff0030b290cbc13b01,b6c73ac407e31f575e84091aa63d10c2d2ddad3b,false,hires textures\ps2 textures\HAS ALPHA\no_mip_fixes,false,false,0,none,5,false,false
+j01_1.bmp,83d46d806f67f1bfc8d071ce05288d642522f826,794b85ace976f091704847280578dbe2bc907012,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+j01_2.bmp,4a6010c820bc31faec85374fc425e08754c08191,25f946e1017e0488c15c408745c4a1b0e5e6bc6f,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+j01_3.bmp,fbeca1c2fe1558ea3c5ba56362a6f64997ae1316,89e066be5b7b4d7a0bfd0966b695bc51d9ea40a3,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+j01_4.bmp,2fa30cc29522371560b34922c374c8f57b8d73ad,13b301fcb2aaaa99a265bd2a1e5fac6dfd5b7fa1,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+j02_1.bmp,dde0e06d52cef2c1a9f48742b6a2520d8c9a6ca1,7367ddf07d0610d3039e702960b2f4ded92ccad5,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+j02_2.bmp,41acaa1041c531cc666ec0faed5d9a2fbc073bc4,1e6b159ed073849c1268fa673abce41d6a030773,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+j02_3.bmp,5cf7dfc6582026de346bb6feecc93a1d05c8fe3e,be153d15bdde1b7a7d954879cb5eedd07b918a6a,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+j02_4.bmp,a14b56f924d54f758fe119953a4e4978d9df4987,efff66e5e71e35baf2e98b843414007bb8bb2ab9,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+j03_1.bmp,51a2bf0071ac9db0806ddf6fe68afdc6ca8649a9,e4ead6fdfa932712b045045a542e9ee4e9fc8f8e,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+j03_2.bmp,12d0b526e07cdfd05913948132bf31f87f5430cf,65ea4e98627217d768f395599dcceb4c9c7cdd84,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+j03_3.bmp,611206ff840a6c4a50196d977caec7111629e94e,1e2f499c80ec74b9110c447d811087cd75163cbd,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+j03_4.bmp,75afdaeb60b1b04f4c6c96f3aad61b107795f281,3766d538f9f4036c383144f062a42a34fa57d090,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+j04_1.bmp,b72ab1448c745550c50cf9a18e201406150ea6be,92e88bb9fe78c8ba2ec23667905c75ecdd8dae4b,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+j04_2.bmp,c98860aeb94b24e001e36d891a98a6dacff11a6c,48cc75c16a2b4f28864df569cd285c6ca0a1e3d6,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+j04_3.bmp,3c9d66ce7ea23bdd33d7248e07d18d254d204e9d,2d36632da1107172444fc60e1c4d4101824c6142,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+j04_4.bmp,bf3ffe188a3a00f1d8047877d35cab7a404d2437,553dee60cc7b6d095c633d57c6b4881522464d04,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+j05_1.bmp,168d662e1faf85adb647319f3f35bc188ed545d9,ac7026db718b26555e0261f54cb041c4ab1e0424,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+j05_2.bmp,4abdfa6b87f8f2cbb2c6554b29b2c9dbebece676,d6ca3c71cc0e533fdf19cb5d96d7bf6b58e50abf,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+j05_3.bmp,28cf98aeef69de2290bdcf7de796324765b98807,6324cc69ce2003e47347135eab95d27efb1e2d48,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+j05_4.bmp,9459e5ed0c4762c32cd37d9df4064fb84239452f,1e3371e42ab0d0143e9853ff7b3601622b96080c,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+j06_1.bmp,2e23cff9cbe3279a1a978ce633e8980f28190929,cb8c591bc33156e060c8d127bda3b50462528993,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+j06_2.bmp,852bcbcf1003675e1d5c4ad967073c0eb1d65155,646a8d28d66993610acc345b0b0a2634be8ba4f2,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+j06_3.bmp,0879b4e1db97b4a4c9ad318e12e01f7f437466e1,e0bf8031333286cd3688791f6dd5493cffacaca0,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+j06_4.bmp,3cd6b8e340a4aa8484634c82a342a6cdcf398f83,08eaa32b14c56f1cff9683ae0b1f51bcad29ab48,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+j08s_1.bmp,e14928e0a2bdbdffff1c7eb2e537a4a58ca2d24d,7a3b997a8f04eb9c56fb49b9bd6007f9989ec3c2,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+j08s_2.bmp,1dd4892ffb8e06e9075de6bf5835e87f2d412be1,ec84dbedb731995bbfde864eb56575ef9ffe6fce,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+j08s_3.bmp,0d7ae59af50c3058e73297961c9f1986da4ab9d3,68fc56a43f35c67c945bdef7b24127401459286f,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+j08s_4.bmp,859ba743eaf717505e53081412677310b1feb889,b859753b69cba0807c09c14606a1277745427386,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+j09_1.bmp,3c5c848ae055d2a7a433b591783be806f7fc539b,beeda6f8b89f40455c3bebbeb6c035eb16b40b7c,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+j09_2.bmp,8a9dfb980a488c20fbaba80ec5d76c0ef7b30a04,3cddd8946ed325c8fa4ca396668ee06c5aea400a,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+j09_3.bmp,4757d6b7302ebcf378b9db27fb0c161162c37e17,306f8cddb02bb892639d88f357c2dc31d569958d,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+j09_4.bmp,be48b6da7624bd011f94b61cc314d1a13dbab626,77aa25923f945b988ccf0a69a57600553bb0cbce,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+j11_1.bmp,f95b17c01e9e0278467fe9384c9b93bd616320b0,fe87330bedf7a5b6595a0f0a213c9e8f087dab5d,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+j11_2.bmp,7bc3d5791f430f8cc20df73eaab5cde2951de7b4,b479b6f5168ccd220674daa05672d4af35c7f480,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+j11_3.bmp,b77b9a1e27eaa245a64fdd25cb7b395e09e52061,f6cb1e1a60532ff7c550fd6238253f67ca6fe2a1,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+j11_4.bmp,63d56957eccf88c56872e6e85acc2f679b03272d,860fe4e6b3fe42d4ae84b5121e6af9227eef7c0c,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+jonny_familiy_01.bmp,34949f2594d74c6d8915b18a2eeb95ede8e78e95,932fc75f1d11ab42ac43a958b38b62b3bd909f2e,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+load_img_01_alp_ovl,7c7ffdc32358d09d728e9c1d00445783dd923aa7,abf5ad44ed265736c865ad674e10c44c61e6c175,true,Self Remade\Finalized\Dont demaster\Duel,true,false,0,none,5,false,false
+load_img_02_alp_ovl,5f5346be61bab5f65181ed0a1929b484f76c38db,45fbc44ba42a7047205999b285b7d04d774f9aca,true,Self Remade\Finalized\Dont demaster\Duel,true,false,0,none,5,false,false
+load_img_03_alp_ovl,ddadc4e58819756e016c75329cff71500a6a9926,5f7856a8c70ff416f99314d818f70ff8841543e3,true,Self Remade\Finalized\Dont demaster\Duel,true,false,0,none,5,false,false
+load_img_04_alp_ovl,02c8b784bcf789364970de9568d4923423ef0344,ed766dfd973f81c56bf0b931d2c10ca375166ccc,true,Self Remade\Finalized\Dont demaster\Duel,true,false,0,none,5,false,false
+load_img_05_alp_ovl,5053626f42d368f1573e30277a13ff7ebed4330e,5c966c8f9c706220e4893403b99cd2c8e6835c85,true,Self Remade\Finalized\Dont demaster\Duel,true,false,0,none,5,false,false
+load_img_06_alp_ovl,1b7af1be8f01f14274711fdf31027d41192b1989,784e260a6c5a6f968f9fdc3357b817fd7105e1d5,true,Self Remade\Finalized\Dont demaster\Duel,true,false,0,none,5,false,false
+load_img_07_alp_ovl,db83469d36810c969112f8408a115a33050d6d5b,2b0ea00406c7303b3decb499328c9ba4ddd519de,true,Self Remade\Finalized\Dont demaster\Duel,true,false,0,none,5,false,false
+load_img_08_alp_ovl,04f0f1ce098f4ef7577f69e6357ac3742ac5b8e1,152a4aa8361c4e06d0e3429c66b5175d7cc8bcaa,true,Self Remade\Finalized\Dont demaster\Duel,true,false,0,none,5,false,false
+load_img_09_alp_ovl,5b045e013fd578e432ac2270251049d8929c0b8e,8359698ddd2d68ca81ad6cccc5e7a9f205b02065,true,Self Remade\Finalized\Dont demaster\Duel,true,false,0,none,5,false,false
+load_img_10_alp_ovl,94bd8b309f9ae7573bd3e1379ac8b64b4846de26,883c3189514b375313f66757a26cfb1068aa39ca,true,Self Remade\Finalized\Dont demaster\Duel,true,false,0,none,5,false,false
+load_img_sna1_alp_ovl,856beee7b6ef5fa93cfffeb748c0c8a22871bdb7,9a61ca76b6adb8eb699b878695b2a0a5cee86da8,true,Self Remade\Finalized\Dont demaster\Duel,true,false,0,none,5,false,false
+load_img_sna2_alp_ovl,8c1964ccbbcaa0ec23f329ad7fe23f88c464e2f9,fc619a09b628fe8608480604c0b7a3ccac6eba48,true,Self Remade\Finalized\Dont demaster\Duel,true,false,0,none,5,false,false
+oce_def_bull_cap.bmp,077bbc5bcb63ea20303098a6bf5bca376091444b,f62866ef684b201c0b1ddbd307098f7c7f7254cf,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+oce_def_bull_cap_ovl_sub_alp.bmp,c09820401d789ee833821d908f1156bab1c6cbfb,04aab4f859c18f2f74eda5868ea11010e5c0d752,false,hires textures\ps2 textures\HAS ALPHA\no_mip_fixes,false,false,0,none,5,false,false
+oce_def_eye_ovl_sub_alp.bmp,cc96338f8a476dccdab87e45829644198087f23a,afc034d7bc2f47e7b71c37cb44e24482fded572f,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false
+oce_def_matuge_alp_ovl.bmp,c9dc38632127e7846eddd8d0c7f65013e5ed695b,9de09c47f26124924535cb4c3fdaf061f26370d2,true,hires textures\ps2 textures\HAS ALPHA,false,false,0,none,5,false,false
+oce_def_tire_ovl_alp.bmp,0d1aa28672eec23f80202b2ddf1f4a7073a43d44,89748483cf2ce79b82ec840bb7da7624114f146f,true,hires textures\ps2 textures\HAS ALPHA,false,false,0,none,5,false,false
+pai_bridge_face_ovl_sub_alp.bmp,453740435ab9fc82962d90afd1040d50a351fbe9,e48016a6832c6f3c7b71f27f62195e05e5c11044,false,hires textures\mc textures\HAS ALPHA\bp_remade\no_mip_fixes,false,false,0,none,5,false,false
+pai_def_body_ovl_sub_alp.bmp,4eb46f203dce6182319d9e9cb03284bcc1441b6e,defbe6f9eeac4ca1d724e371821e460b7862177e,false,hires textures\ps2 textures\HAS ALPHA\no_mip_fixes,false,false,0,none,5,false,false
+pai_def_boots_ovl_sub_alp.bmp,f0b80408208d23f254547c64358fb22d358bd3ac,4b3160a8e05be63e0b789f6bc15d5bfee15217bb,false,hires textures\ps2 textures\HAS ALPHA\no_mip_fixes,false,false,0,none,5,false,false
+pai_def_bug_ovl_sub_alp.bmp,09ffb202f7e6ec22a0ed0f9d36ae83634debd1c3,cfa00f7ac321b0ba3f76d069b6c689fc77099116,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false
+pai_def_face_ovl_sub_alp.bmp,fb854dcf94f649403f07d7b1b924ee2577dc2107,2117365f59b2b054ac36c6c2bda9151781f5a30e,false,hires textures\mc textures\HAS ALPHA\bp_remade\no_mip_fixes,false,false,0,none,5,false,false
+pai_def_hand_hi_ovl_sub_alp.bmp,fe2669f7473098771ed0ed6ab2c3f1e5562c72e2,9264c987952b94cc6c928fc6d6c2552051f9baad,false,hires textures\ps2 textures\HAS ALPHA\no_mip_fixes,false,false,0,none,5,false,false
+pai_def_hand_low_ovl_sub_alp.bmp,826a19b543fcd001f1197bdc7ffbf986798036ea,b79e11a48bdff0d1105df4687a851549760fc2ec,false,hires textures\ps2 textures\HAS ALPHA\no_mip_fixes,false,false,0,none,5,false,false
+pai_def_mask_ovl_sub_alp.bmp,8b69df8c27cadf88590747daf423c0991ea13ba4,610f2f5db11fe53222f8b4db9a4929adbf19b371,false,hires textures\ps2 textures\HAS ALPHA\no_mip_fixes,false,false,0,none,5,false,false
+photo_gra_ota_0.bmp,1168a4c72f01e49b833b53cae51046bcb0c22e1d,2122c188bf808adf5d03a74e352c24c0fdcfdba9,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+poster_m00_alp_ovl.bmp,5f8a02b1ca8d283609c4299db71908335fb22524,8e8099ffb6cdbdb31a362765e17476ec2235480f,true,hires textures\ps2 textures\HAS ALPHA,false,false,0,none,5,false,false
+poster_omake00_alp_ovl.bmp,b73810bcde5abd050676fe55fad2384eed9e4cd9,0302dc6a9f3efbf68964cc49a3d7a225c262d02f,true,hires textures\ps2 textures\HAS ALPHA,false,false,0,none,5,false,false
+poster_omake00_alp_ovl.bmp_a3cc619ac656df83092e6eb5e5fc2a7a,5eff7cc4749a45b66185bca22d2bbf4631f1b557,6a06032bc20481da8c1ef65bd152cb577c63e113,true,hires textures\ps2 textures\HAS ALPHA,false,false,0,none,5,false,false
+poster_omake01_alp_ovl.bmp,421b20b5128cbbe93fb475a7a23c8a5d9ceb87af,cab4a6d40b152383bfdbd8ef8c062c083e00591e,true,hires textures\ps2 textures\HAS ALPHA,false,false,0,none,5,false,false
+poster_ru00_alp_ovl.bmp,df8aec7c568e67e555a4f27dc62a91555f752aa8,43ab063edd136262a23f5792edb2cb68057fc04f,true,hires textures\ps2 textures\HAS ALPHA,false,false,0,none,5,false,false
+poster_tirn00_alp_ovl.bmp,65b832777dab6bd4d0c3e344bd046f659bdab600,8b6e0dc3452d6ebda265633046e3e2910af743f7,true,hires textures\ps2 textures\HAS ALPHA,false,false,0,none,5,false,false
+poster_woman_a01_alp_ovl.bmp,1ae624e530fe1ec98fc60ef3e622a8ad8feadc4b,da769d26b5b81d4bf005fdde34fdeed514044e46,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+poster_woman_mod0001_alpx2_ovl.bmp,852ab794f66109d61b6ff4d64a38e8ca2d31a3fa,83ff7c82219a64b7130ecfe07263184876a771bf,true,hires textures\ps2 textures\HAS ALPHA,false,false,0,none,5,false,false
+ps_eye_toji,650cf33598ab8fa612d450fd58165e4d569782f3,77075939e4e8e503f233d1ba829b5a127ce03c2d,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,false,0,none,5,false,false
+ps_eyel,942f816c59d5d72306f2483cc9dc39bf94174dad,aa10b76a674c380b9ed19e6204ddfe08c1732105,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,false,0,none,5,false,false
+ps_eyer,942f816c59d5d72306f2483cc9dc39bf94174dad,aa10b76a674c380b9ed19e6204ddfe08c1732105,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,false,0,none,5,false,false
+ps_ke,444287f0b6f00255743c2467026077037eeda553,1db00211a977571b8ed3b9b0700df290d015cd32,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,false,0,none,5,false,false
+ps_mouth,c251001e4e5e51967aced34bb0b7ad8ff5e771c5,c7e0845a425eff3898a89deb881c5c9270397c62,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,false,0,none,5,false,false
+ps_te,9189ec250b6e816726856feefcc0d0d68d634a3a,07d6a3f0fb95ad00774880f4482b458e0ba134e3,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,false,0,none,5,false,false
+raiden_01_alp_ovl.bmp,5a71a6ce71552d883893fb84b60e229833bfb5b0,4a4cdb8277f84d2333f39632ba2b4ab230bb920b,true,hires textures\ps2 textures\HAS ALPHA,false,false,0,none,5,false,false
+raiden_01_mod0001_alpx2_ovl.bmp,bcff9fc1a95cd8c37b3fbe002df9ebd495fc4a56,4b476e04e07225ab47d056bb0b0bac847f5f6dc5,true,hires textures\ps2 textures\HAS ALPHA,false,false,0,none,5,false,false
+rcm_l_msk,fd4a3607fbbfde05d4bf66a44fdfe0f62bfd8dc6,4638f0bf4aa1c06ae9b33e3f8be1eb4853436be6,true,Self Remade\Finalized\Dont demaster\Existence\Dont Upscale,false,false,0,none,5,false,false
+rendermap,fa9fe84e4bdad2603c443edf6114e070e6a46109,f2ae832a3eac30464fbe3fe293f4bc8005b85126,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,false,0,none,5,false,false
+s001a_enkei1_rep.bmp,6d0b111e913719e1480066c0d3350f52500dd3ec,6d0b111e913719e1480066c0d3350f52500dd3ec,true,Self Remade\Finalized\DXT5\BP Remade fixes\hqtex,false,false,0,none,5,false,false
+s001a_komorebi3_alpx2_ovl_rep_mod1001,ff82bcd6ebdd679e8baa018e139481e31a1ef7fb,68d1e5dec275fa89bd4c7465d071f18e68e3f3f8,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+s001a_tree_komorebi_alpx2_mod1001_ovl_rep,c43b46e5ac9c22f646af610f1d7b14f3d8df7ca2,2cd644acc8859fc5ff253e7485ad14a61b4f427b,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+s044a_wallfont00_alp_ovl.bmp,1883c97473d858cdb12cb44c1ede2dea348bb7ca,49f78c2bd74d26cc07a870f271c87a048a8f06a4,true,hires textures\ps2 textures\HAS ALPHA,false,false,0,none,5,false,false
+s044a_wallfont01_alp_ovl.bmp,efb64fca9f4bc55381616066ae5658c395530de5,96080fde58613562f158fe5b68b64a954a669816,true,hires textures\ps2 textures\HAS ALPHA,false,false,0,none,5,false,false
+s052a_noon_stlight_kage_01_alp_ovl.bmp,c87dcf1dcf341eccf0f08a4ef736d599ec275e8b,409391477a6bce1fadcb22b1691beeb6b6e27040,true,hires textures\ps2 textures\HAS ALPHA,false,false,0,none,5,false,false
+s052a_noon_stlight_kage_02_alp_ovl.bmp,5b540ea8117273f0f8b2834cf56035e03e42c5ca,0faeabf57e73762f4444b0b26a4d67204bcdf863,true,hires textures\ps2 textures\HAS ALPHA,false,false,0,none,5,false,false
+s053a_pos_woman00_alp_ovl.bmp,459cc7bfadb1e37725189746d968dadc7736d4af,11a099cf934d01b4efabc97cf68ca1cf0ad0e552,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+s053a_pos_woman00_mod0001_alpx2_ovl,6036e1bc2ff3e80afa8716bc0819e9d7356e720a,1095965e42836527b75253ed76a9898a05b71cd4,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+s053a_wall_tile00_mod0001_alpx2_ovl,19feb47aa78d3ad1a32728d0826b5560285caf86,dad9b8b3d8d664013205e83453470c1f79747c70,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+s055a_pos_woman00_alp_ovl.bmp,1e3c98564060d3adcb6af8b994efcdbde20dce39,d523fd51fa1e1db947c10569dd494f7f72a3eb43,true,hires textures\ps2 textures\HAS ALPHA,false,false,0,none,5,false,false
+s101a_poster00.bmp,c824e438273b4f56a460265ab6d23857b96c4216,68fe9b00ad916950420ca27423494e2b19e33195,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+s131a_mog_stain_alp_ovl_01.bmp,1fda143c77ecf7440aec37de9a223519254d6a5e,c85b790e0ac9d1e31b585b485965b05c0c2d5091,true,ps2 textures\HAS ALPHA\mismatched sha1,false,false,0,none,5,false,false
+s221a_photo00_alp_ovl.bmp,486a45a054963737fe4f3f53d893036c59be91cc,a946ab323ddbf98032b481ece8ae12b5d79f005f,true,hires textures\ps2 textures\HAS ALPHA,false,false,0,none,5,false,false
+saru_board_00,0f1223c190b73b3dfaa059cb883847744522801f,efe2a8c35c3ac6a8281c537e7f0a363610573bcc,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,false,0,none,5,false,false
+saru_board_00_e,64c2958cf26e4a18361241f9003c1b9993b44123,1f73c5c4f2a86583a264eb35e3be71b5cf0ec50f,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,false,0,none,5,false,false
+saru_board_00a,0bbef325585df12215e7e44d1a358d48445ec282,506c62be4c6333a5e448d37b9a51cba742d22fd9,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,false,0,none,5,false,false
+saru_board_00b,71deb9633dc87746b4088b0aa7e88b6cb9262a7c,d76194f57238fd98a4f44e769abc484d63418320,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,false,0,none,5,false,false
+saru_board_00c,78e5efc26d70fb8cf41580c1598091c798e17e5e,2cf0a18456705fa210410b750e160b15c6415f58,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,false,0,none,5,false,false
+saru_circle01_alp,dc34ec0741fc89fc3abe6b71906c26998b0f22ae,dc61f53bab72c7686ed28cf7d3869461b0869cb3,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+saru_fragment01_alp,cc4b7e5e8bb4582ada1b96f3ca3f4061a2b2c5d7,87d741f4688dd8304ac43727d1c7749a6b5956c7,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+saru_impact01_alp,0a96fa79ecd50f7e6e6033e9b0c0d919b08f765c,245f4a4c00cb348ec4f1c407a6d37bd2f7b443c2,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+saru_m001a_1ca6ea,cde2a90820cd093331e0de7b7667ca79974524bf,7121b4f6ceaf4bc09a764ec981da441341e6d42c,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+saru_m001a_1d06ea,6748a93297df5b2f35afe7feaf802f4929027429,b468028a1d0f1ad2a5c0c5ecba5f7a749ed72b6e,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+saru_m001a_233bfa,bd197d093fe62a452310a276437e7bff1b6fca2f,47b3aff5e6f491e4dee7c84f19bba365dbf27777,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,false,0,none,5,false,false
+saru_m001a_393476,cbd04e386d018d2c7d7b0b614b3b60a842d0e735,b380ba8cd9eb2f6f135423139b8758f9e54845b8,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+saru_m001a_39a070,6b75d93e1ab9855aa5a6b463c41ec2218638cdb0,4bab14edb2e66b4629e20e63fa4748df3bae5746,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+saru_m001a_503477,66e4c06be1ac052871d7d0b3466079457fa449b4,c5be2beae849b539839612fe8f9b9201c60db794,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+saru_m001a_5353eb,a58b77c062dfccace9b644cabece1e513a46be33,5b4d2b16dd8bc8b4281fa767b647da35d558e54f,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+saru_m001a_5882e9,288825713ce70d5bef66bef0859d1ccaba2df2b7,a622db17799fcb16f5a6423dc3c83795f2e78dd1,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,false,0,none,5,false,false
+saru_m001a_5ca681,24505b936f924fe02201e3b63272b5d6238f6e28,2b0d82de2472bc29af78beaf033348f194389dcf,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+saru_m001a_7ef673,953520e21b5d942b7eb68a1c12ee17658e694147,c2b16ec1ace18eace71b3f9b501c00b7de08dd0f,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,false,0,none,5,false,false
+saru_m001a_80d64f,0a9b8d57617fa56047aa8ccfc7ec952969e4d2af,670af348e5316f75664de36b34824e24223e1384,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,false,0,none,5,false,false
+saru_m001a_b55d7c,59cf2011b09a16223ef7d6dcf20e76d8506a1c49,455d928fe76cf4daa43f64237ad68f87d3df8e6c,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+saru_m001a_cc44e3,28a6035d736f0c8e46bcb26be79b2147220d5be7,409c8bb57860bbcb5ada88c4618bd1c2694054b5,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+saru_m004a_008438,fc9cb52c58a9b5d728f0b98dc2385560160190f0,36d0835b125be0493243a5a65800aa227c5e21ea,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,false,0,none,5,false,false
+saru_m004a_ce675e,f1e34b8a40454fb17219c2e1aaca8348ba58abd0,73b4a38becced177b25fe9c7f4e3f048d81ee7fc,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+saru_m006a_15844b,f9f01ad0ce39ba229bf2b325a93d6ab808f9d92b,a0b92b3afa84cd2525c03fd8ece7f87c7859d46e,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,false,0,none,5,false,false
+saru_m022a_267e69,87a8df69ab1cfa29bed75700e0e6c32463d1517c,8797365ec4a64675e6ef0c310a5bbc1c97b11093,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,false,0,none,5,false,false
+saru_m022a_2955f4,bf837e322df56b5c257da083696ac1a2398d007a,a7851b2e6a1fef04a59c374def667edb1fdfb0d9,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,false,0,none,5,false,false
+saru_m022a_598fe1,d095c83001bd44708e593158b04180cbb55c6244,bc59b5756933e61bd855810ca4671ce3dd25af78,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+saru_m022a_814130,5ba6177ce9cb599433aa86e527a53a67b11e2c81,d9e12240cd30d4e602fa03aa101e894233259a87,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,false,0,none,5,false,false
+saru_m022a_a8f4f8,e125de04897c953754e39ccc5301b238e9654d3f,b98a8c0e829e07190687ba880ffbbc89841ba14f,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,false,0,none,5,false,false
+saru_m121a_291762,40f3c9d9ece1d79fc372d73a6760a0041cc4c1dd,64fdd7f75f25806318c9a7b274df089f0de8a38f,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,false,0,none,5,false,false
+saru_m121a_3a0ab4,afca17bf0f260872cc3f645c43b412d360c69069,b5177f4b51a92f9a044f05c592416f1e4a664388,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+saru_m121a_8148b9,33e3b0333817112a7dd3aced4daa13a83a55156a,ded8b9da11b79a4376523f6994ba621c7459d38c,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,false,0,none,5,false,false
+saru_m121a_95aee4,8ef2fdf88a13312b3bb1f15a2d6f37207caa9c00,65dd1eb889b9d302080f8e506b86be0899ce375e,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+saru_m121a_b6e84c,b347dca7fcbd2499ebe3065af2a50398b105236e,e4210c49145506b72f08965dce2aff94fcaee3eb,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,false,0,none,5,false,false
+saru_m121a_eaf2c4,72d0f8d20857ef6df35c53a5dc67b8ced1bc7fc3,b01b1b74c504b82c677b4810073756e5d9c3f1b0,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,false,0,none,5,false,false
+saru_m121a_ff7273,ccd983c0f8c84f1315c9aaf53733913fa12c18ed,429af24d6222fbd4b44e8253f87868db2ca985ac,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+saru_menu_00804717,da50c3aead904284d98e9fc45a37d32e5cd338f4,8bc513a9deea5cfe3abdad75903680f4e5750db1,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey\Dont Upscale,false,false,0,none,5,false,false
+saru_menu_00c582e1,3ce7d4d12d10cc37cb4cbbe5a2f0f3d5e62d3e72,8da75e77ee24194f57a76f9ca5f148613090f8f8,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey\Dont Upscale,false,false,0,none,5,false,false
+saru_shaker_round,8ae3f279e10c71290890b34a02b39dedc5e502d3,67f22244c8e12b29725dff025f3e8317836e2712,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,false,0,none,5,false,false
+saru_star01_alp,d54c58f96ef4cf692837e76824a4a14ba415be46,b367cd48533eea68b93ed1e08e063458cdda6539,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+secret_4433a1,25306cc7698dc56c1a3f4581dd30e357a6d09edc,0e3c71b08f2327bf557e29d4ecc58d3215f3973c,true,Self Remade\Finalized\Dont demaster\Secret Theater,false,false,0,none,5,false,false
+secret_fd37dc,926437a318b1c4f9702d6d8e70cdf7716c05f310,84f8712712eb1564a9220f588b46e0bec691b3d6,true,Self Remade\Finalized\Dont demaster\Secret Theater,false,false,0,none,5,false,false
+secret_subsistence_intro,d8d41ad30b2fba488c3c78ff17cefcea4c631dcd,6a002b95df2bc921a771750a45fe529c93dd63f9,true,Self Remade\Finalized\Dont demaster\Secret Theater\Dont Upscale,true,false,0,none,5,false,false
+shago_drill,74b8f71478e2b31f79019ede67b951386de14846,bed84348f91c791ec285813f4c2bdb891c3e6878,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,false,0,none,5,false,false
+shago_leg_engine,6b414ef0838a4b1a7b1c4344897397c31acc4d2f,024a48e35b59558e8170a7b43ae2e20e5f7c7e68,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,false,0,none,5,false,false
+shago_leg_struc,2c14207e7fd38f2a0b06f9586873b22b21771363,af220e33209914ccc4a60a8a6ac07937ba53ddf0,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,false,0,none,5,false,false
+sm_count_1_alp_ovl,09067ac9dfc248df5e0af6562f54eb035a427278,b13a4fa94392fe8fe5e2237fa40ab80725531204,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+sm_count_2_alp_ovl,f5ccbcba62a124ba0d1ea356c13f510bcd9307b8,89b1fa1b3818404688dc4fe3fe7756211ddd4939,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+sm_count_3_alp_ovl,b278845194b4022c18eb7ac052deddd43baea45f,019a06b1b60e08cf5d47b5d453b3c0e4b2e060fb,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+sm_count_go_alp_ovl,bee991a4060e0ec2f0be6950a329445a89a8d350,a53a5edf4ac90aa0a5ef87dbe57fb2a22d3ffc61,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+sm_image_stage01_alp_ovl,841195fcc7e95a9aaed378b8b792c766d7806c9e,c20214098efcccc967dd9c99be7f692db35c9809,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey\Dont Upscale,true,false,0,none,5,false,false
+sm_image_stage02_alp_ovl,0a6f12b7428009840e52fd631db23a884b759896,b47ee3bd271753701d3e94534fa6f02ce8b2ddbe,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey\Dont Upscale,true,false,0,none,5,false,false
+sm_image_stage03_alp_ovl,b9c8a6cf0369fe904c0874559f85e0ab84d91f5e,9e0c6371d7015ed40f63c57be7a9be9126ef4e0c,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey\Dont Upscale,true,false,0,none,5,false,false
+sm_image_stage04_alp_ovl,6758c298e745075f92c97a16011945ceee2554d7,0e931f420a31c2ecefccf5391cbe7d753ad172ee,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey\Dont Upscale,true,false,0,none,5,false,false
+sm_image_stage05_alp_ovl,fbb52a36301660fd4c6870d10f25039ce67585f2,26d963df9525c6b513bfa57e8b6733fa629d672a,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey\Dont Upscale,true,false,0,none,5,false,false
+sm_image_stage06_alp_ovl,eb391e64ee57e9c1e53cff112608e0100c687b9a,3f78173c27d42e14b0b08b9ef624b919a399646d,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey\Dont Upscale,true,false,0,none,5,false,false
+sm_image_stage07_alp_ovl,aecb35496623454ee95b0a6a5f380fc00cfa2b04,ab96b04a33891c385b14caea8eda84d3bb35fbb2,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey\Dont Upscale,true,false,0,none,5,false,false
+sm_item_camera_sub_alp_ovl,cf54e7fcaececb220d736e5bf6f9ad0ecd80d308,893f44334bae6712ccec975a355112755fb19938,false,Self Remade\Finalized\Dont demaster\Snake vs Monkey\Dont Upscale,false,false,0,none,5,true,false
+sm_item_ezg_sub_alp_ovl,093791870e501565427e51a1032c215ee630f383,010a03157e16de7cc6662c3fd84dddf57283444f,false,Self Remade\Finalized\Dont demaster\Snake vs Monkey\Dont Upscale,false,false,0,none,5,true,false
+sm_item_mic_sub_alp_ovl,da9bb1624102b9a7881ef2d0f0508b1ac5b350e9,158fcf0b75b94630c13023db2e05f9271d1559bb,false,Self Remade\Finalized\Dont demaster\Snake vs Monkey\Dont Upscale,false,false,0,none,5,true,false
+sm_item_scp_sub_alp_ovl,07dc654087be4e72938b3d53c243e05ce1f394ff,8871003f3dcaf54c7239d8e0c460e108d0228cf9,false,Self Remade\Finalized\Dont demaster\Snake vs Monkey\Dont Upscale,false,false,0,none,5,true,false
+sm_item_sonar_sub_alp_ovl,eb694dadb8c3ad587cbd41c666ee9cb5a174da4e,da71cae88a807656a0a087b65ae4d7e3e75b3688,false,Self Remade\Finalized\Dont demaster\Snake vs Monkey\Dont Upscale,false,false,0,none,5,true,false
+sm_item_stn_sub_alp_ovl,9f73066ea2d2e210114be96dea254a783574c04b,b3f89e27052b3fe9aff52c7a68b492023682bf32,false,Self Remade\Finalized\Dont demaster\Snake vs Monkey\Dont Upscale,false,false,0,none,5,true,false
+sm_item_tgl_sub_alp_ovl,c9b93c663808b167df8c831fa7a0ab6337eb6819,1eb003b3ba571890bae6d11284a060047ba8425f,false,Self Remade\Finalized\Dont demaster\Snake vs Monkey\Dont Upscale,false,false,0,none,5,true,false
+sna_face_cell_hi_sub_ovl_alp.bmp,aa23650c55d2b5e1a4850f68f71fd2daaea185ec,ed554c91ebf1a57b2402ffada00773f1c06bfd00,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false
+sna_item_saru.bmp,a6db606f4ffee5f8f4d5f79381978845244ab4a8,c221bcab09d977925b3322ae3b6ebda2bcd41ee3,true,hires textures\ps2 textures\OPAQUE\manual\mismatched sha1,true,false,0,none,5,false,false
+sna_item_saru_himo.bmp,7303ea31924722cd03934b8566f7d2ab209560f0,92d12c50bd88f1e6c9a890a595a167b70c831a50,true,hires textures\ps2 textures\OPAQUE\manual\mismatched sha1,true,false,0,none,5,false,false
+sok_coat_boots1_ovl_sub_alp.bmp,9f4b4cf60cb016923e37b57aa7f3490b054a1b09,5269898b862f8001a9794cb749c565ddf83e0aed,false,hires textures\mc textures\HAS ALPHA\bp_remade\no_mip_fixes,false,false,0,none,5,false,false
+sok_coat_boots2_ovl_sub_alp.bmp,57235eb2e9cb5489fe004e6cb5ca944c9a0644d2,f87fe74c814912fe811e31c84c438e5e34a12485,false,hires textures\mc textures\HAS ALPHA\bp_remade\no_mip_fixes,false,false,0,none,5,false,false
+sok_coat_eye_hi_ovl_sub_alp.bmp,57c54bfabd6241be818e7b12573dbc12696ce159,dc268daca9a63e0e357ae56799d5c846b397dc8a,false,hires textures\mc textures\HAS ALPHA\bp_remade\no_mip_fixes,false,false,0,none,5,false,false
+sokorof_family_01.bmp,9be0968c496ef33d4eb6095d69ce22e1ab9b823b,80ffe9cf63b33b8dc99d98c7e90078955f4479b4,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+sor_hand_def_sub_ovl_alp.bmp,6b7fcfce8f6354827749a17734aa653a71c43a01,ca6390bd6bae7faf7a0a636c7f69b70987510eb4,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false
+sor_item_glass_def_ovl_sub_alp.bmp,bce5060387a547b0cef574077ba169f4977ab67d,f1e1a753bdcfde5f9539c970ceeb8921b31979b3,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false
+sor_item_glass_jnt_sub_ovl_alp.bmp,3faaf42a2822502ddcd600a5ec66257a931124db,a282075bbc264ffd11acca68a8d584d97348e324,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false
+sor_item_glass_park_sub_ovl_alp.bmp,e1f17215ff3645f41bbdc697197c4280f5e4d53f,8515177415a42b54e4cff5639ce96c330ad0f12a,false,hires textures\ps2 textures\OPAQUE\same sha1\no_mip_fixes,true,false,0,none,5,false,false
+sor_item_glass_ref_sub_ovl_alp.bmp,80e3f7a3543e03466f8232ee95bf443c26e6633a,11adc5d182d044233e117d1e16c721b34cecb3c6,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false
+sor_mgs3_arm_park_smole_sub_ovl_alp.bmp,9214c9d54449d6bd16c24df2acb93fd888eea6ae,cc49138e9738d8ef8974635a8f09eb0ea83e5bc5,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false
+sor_mgs3_arm_park_sub_ovl_alp.bmp,7af2b01eb2f6edecf72b6a00f55f3d7cfc044f94,3a4b4778b1174639060a0d3a914087c21da75102,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false
+sor_mgs3_body_park_smole_sub_ovl_alp.bmp,2bd9741d79bb19b9bc00168b000626f91d6c414a,dc3a175d7de62f6d2c70d9b19799eb90d05f1002,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false
+sor_mgs3_body_park_sub_ovl_alp.bmp,eac1392afff012d24a9dccece7e4410b0fd29006,63acb5c9fd428a2809efd69912a923e247aaec74,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false
+sor_mgs3_eye_ovl_sub_alp.bmp,bf08b74429f095f39ccaa67cf0ba71f0dc3e6f56,7ef33ad6f1d3c27aa9d55bf1d708510503231e68,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false
+sor_mgs3_foot_goast_smole.bmp,368e567b313cfb1978a25eb4ec6b0a15f153612c,cacf1e4f7c604be561e7c0052b87217a7d3deaff,true,hires textures\mc textures\opaque\bp_remade,true,false,0,none,5,false,false
+sor_mgs3_gun_belt_fuck_sub_ovl_alp.bmp,f148463e40661097f94e9628fddcbdf7b2442d67,8ca434f4bb9a9f9cfa63b0e53295992c0c5629d3,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false
+sor_mgs3_gun_belt_left_deth.bmp,f323ca4b2f986fdcfcb4f1b8cb8999e2c2d9e589,66bf2e05369068cfd0ee910baf7edcc184537837,true,hires textures\mc textures\opaque\bp_remade,true,false,0,none,5,false,false
+sor_mgs3_head_park_smole_sub_ovl_alp.bmp,d98e74309e0e0269df2407e85e42718364be2221,92cd9ab702e4f89ce718465fb8439143b9d9f33e,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false
+sor_mgs3_head_park_sub_ovl_alp.bmp,b4d6548b2d50ab48e1715012ccc7266cc2cbfaa0,14cb113fd3183b29ecffda5607ca027aa61530d0,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false
+sru_branch,0685b3ef4cf0a9bb697a54958b435224341263ea,7874a855be7a6a3d3006aec248e666de1375fd22,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,false,0,none,5,false,false
+sru_cup,1bfff5c429151c7ebb4a69d26ed7a5a9ad5a19ce,85644dd44afaa0cc6030c8c62611556e57042eb6,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,false,0,none,5,false,false
+sru_loupe,6213264d09d31e8bd37f4325470c738e0c35f213,66425408099dae4d1376f87f180d28dc972d459f,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,false,0,none,5,false,false
+sru_met_def,58a83be3d3e288c810fad4532cd01679a384311d,9fd7f5cf6737e4ae3f8291a21389b2598bf916c8,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,false,0,none,5,false,false
+sru_nabebuta,fec03b4f074a07755aafd2789105e63185129f98,7e3f7fcc2961d6671f8b52c92f6beadeffd1d2a8,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,false,0,none,5,false,false
+sru_pants_choco,9cd1b45d6148f0d2168e3bd195dd53e3720f3a15,c847c51ce6e1661b78eea9a85f97f2aa073e0eef,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,false,0,none,5,false,false
+sru_pants_def,c2a74fb130285a0323ac5ffd26c12fb81c533633,b1ba91a1c28a971459c4928f10e7e69afbe13180,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,false,0,none,5,false,false
+sru_pants_fire,c38ca39dbc924b246277f959dc7b62f738bf23d0,37467e5350004790a34599e5268b6e3c7bcaa4c7,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,false,0,none,5,false,false
+sru_pants_leaf,b66f9865ce429ccd683bac5983f16b55909bed13,8a3de6983f432d44039cbb30dae875a95c833dbc,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,false,0,none,5,false,false
+sru_pants_snow,257aa4d6e488a15ea800587d263b0c4f6de5ba02,bf554fba6484a87b9bf81792818cc67800e273cc,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,false,0,none,5,false,false
+sru_pants_tiger,12fe111de46e162873b72fddded6f6d14bc94142,71d646272f802eba2dd7ba6e9586005ffb267257,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,false,0,none,5,false,false
+sru_pants_water,226be05bd6dec73a0efa3aa696b59a9ffcc3adaa,041060814b13887b21970181b8d6aac7baf795e7,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,false,0,none,5,false,false
+sru_straw,479f949f727d0744933c5ad4cb7978d491bf0300,a1a448e9fba5cb720bce7c04280787369e6a186c,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,false,0,none,5,false,false
+stname_saru01_alp_ovl.img,3b423a565e9a8ce15e71c38944c699895a3691cc,63707f20665d89e5ef1b8157fcdd7daa2656b17c,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+stname_saru01_f_alp_ovl.img,c78d5b6186d07078e499a85e49b95b3d9f88dacf,1f6bcde4d2036de14302d82002bcc4d071c39447,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+stname_saru01_g_alp_ovl.img,b5ae796591ef8607c33771b118e5ed05ab7afadb,a6aad4623c6c9e9f88ebc0a4143fa3f225c7de9d,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+stname_saru01_i_alp_ovl.img,b0a342db378695de06bf12ea838c6137c029e81c,859e397f1da5261e0c49672556fff542fbea7598,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+stname_saru01_s_alp_ovl.img,e85df8d84b922480b9e92aa1dc5ce00b17e5e8ea,9debb1f9018946813868bea01d620292aefa74c3,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+stname_saru02_alp_ovl.img,ec4ad69f2f6a70251fbc6abeaf461ac8e95bd2f9,bb51c2611407705db8ba21313c6b595e1fc59492,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+stname_saru02_f_alp_ovl.img,ba1d8e65e41784ce22651ed7a36098455aad5d04,c6b7e2f644bb159abb245a0ad7d08d9a617f7a3e,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+stname_saru02_g_alp_ovl.img,3959cbf359b75fc59699b3199413b1ad215143e3,52549b2ece628b5769707ca2967480a2fc01f703,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+stname_saru02_i_alp_ovl.img,80f3856ee1c69205217a8595a6d2ae9694577da6,03d2dd77e1bd3deb6ffce0491ce726b13f894ef7,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+stname_saru02_s_alp_ovl.img,c07efedd5eacd0414826405e8fd9b7ff6066889a,87dae9adec310d780c2919839f9872abc80b8989,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+stname_saru03_alp_ovl.img,fd824c650296a6cd9fcf41bbb1979c8bd36f499b,448e146349173255fe9f9214ebb2cebc12713744,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+stname_saru03_f_alp_ovl.img,cdc1f3ca9e305585e21de9e61af156c42c02e7aa,c5d231df173913e5bad2f0247591212cc95f3d2d,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+stname_saru03_g_alp_ovl.img,2fde5e96a6611b1aebbfcfff301d52544d343a04,07044c7659ba218e384591f60ed258ec194bf39d,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+stname_saru03_i_alp_ovl.img,681c9d535e758d30f6af8e2c99f19623fe6a101e,1c38c629b6f5b40cc89c51c2ec4afa284614fdf2,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+stname_saru03_s_alp_ovl.img,fe8fcecce8a29ca41d402c77c5c9f524a20ac795,028ffb418178123c96675c4ca13cf78f12d5cc6d,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+stname_saru04_alp_ovl.img,609377b25b296253d0c4f637439a3002afde6d9a,e7225eac7a5433c1d14dfb95e5ee01a9b759917f,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+stname_saru04_f_alp_ovl.img,05347a7b4c683b77c07c786c6673bb145b748f37,75de3deb9f84c77e4b9670d7deff6c67b7625d05,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+stname_saru04_g_alp_ovl.img,22a02360818d88aaa05ec581d463e0759b48f9a7,93786cd65c189615c187ae87daab9d7c4ff45143,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+stname_saru04_i_alp_ovl.img,4661b6d2b21bfed0378af70ad03d34c7b02775e2,048a916a382c0fcd45315f0f862bbad0b1e3b7d7,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+stname_saru04_s_alp_ovl.img,3e682710c7afa026dedbf6078ff47e82ef157761,92efefe8842ebf1cc1ab354ff8865f3108edd3d0,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+stname_saru05_alp_ovl.img,de850acbb8691299c4fd7f191a939d6715115733,bc011a336efc6c610bcac876082d1e3658f07719,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+stname_saru05_f_alp_ovl.img,2077937384cd74123e3cabb58530bcd7dcf8fac1,b55cdd5f25546d94ee605259d01afdf7b48292cb,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+stname_saru05_g_alp_ovl.img,efce444cdb3634b433889d73036a1ce41fc1b454,a61804ddb8c07c5d110133765d4316d05ee0c60c,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+stname_saru05_i_alp_ovl.img,6f46d5c7043512927d66f90c0a7e645d682c8392,8a78550be60fba3f0ee2e4fc15164dfb6708c478,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+stname_saru05_s_alp_ovl.img,1efe7a08118f01b4c170e9c66994997cd0694aac,07c48b35fcad6708329f7e19a60a3f2d3d6e4fdd,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+stname_saru06_alp_ovl.img,5f9404f4b9d0021ae72f89e5499c47d8fd70148a,3be9297e3e9da058878c3d1e6b07ef009deab57c,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+stname_saru06_f_alp_ovl.img,598a1b207527e6c4a05b3d5abbb6b9f1c14b0cac,0c15aaef2cc23e7cb8889c5c143ca6c1b5c437bb,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+stname_saru06_g_alp_ovl.img,8279503a30ed51c27d149a6db6d40266ce52d4a0,ee2c66a3acdc80b890ef82f1134881f4af020755,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+stname_saru06_i_alp_ovl.img,aa249dd823c7d4bed87ffe6d44a347333395bf28,7dfb6b74d73f491de68948e4b6862093dd17100f,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+stname_saru06_s_alp_ovl.img,2066615bb8ff20e5c291282142a8672b918946d4,7ead950fb9f983fcad98184905cd38ebff224b44,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+stname_saru07_alp_ovl.img,1c30251b62a51d808058316f9ba93a8c2961d7d5,0e0365da620b19fe771f7c49a5789dac34dbcacd,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+stname_saru07_f_alp_ovl.img,78af4e9864bfa0089173c48f9e155950c3b44ed2,4751552bdd98f6072fa42fa679e75171a2ae4b34,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+stname_saru07_g_alp_ovl.img,21e002b0bbb3c8c86fa0544e8799e3eccb2d5a43,1076b12e827b97c948ca07c73838bc243aea7ed6,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+stname_saru07_i_alp_ovl.img,0d8fbfdd1234ee377b7da9526fe1c00269dcc42f,083f4fc7cc721bd2e566f387b191cb522f45aa28,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+stname_saru07_s_alp_ovl.img,6c69b0c9e56ddb3e320353efee17cd97f2fdfa89,ac8aff947850721a1ea826f3b5cc6460cf72eb81,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,false,0,none,5,false,false
+sub_maga.bmp,4117fc2821204f8a8b513f1a61f79a061b3a93d5,f91d3455d4f67ad8e21f445e3dc728d6964014ef,true,hires textures\ps2 textures\OPAQUE\mismatched sha1,true,false,0,none,5,false,false
+sub_maga_item.bmp,b49721f491a0a1f36d122e7bcc7fa2cc7c903579,29a963088cc83a4bc8efadc95c838c66361c6feb,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+thu_body_def_sub_ovl_alp.bmp,ab50d9ec852174c72b17c4183e827c49aad9e800,24d1d89c59275d21fc885f30027d00d8867047e3,false,hires textures\ps2 textures\HAS ALPHA\no_mip_fixes,false,false,0,none,5,false,false
+thu_coat_foot_sole_ovl_add_alp.bmp,d46bae78097bd425bdaadd40c57d5fe706aef6de,ea3fb4b3bb610eb18ce2c071722b519460a7be7f,true,hires textures\ps2 textures\HAS ALPHA,false,false,0,none,5,false,false
+thu_coat_toe_ovl_add_alp.bmp,b243d6f2a706b9d968c4c7474932411f5e271591,b788df5e651a1b07642f1ee32d08d869b5a88225,true,hires textures\ps2 textures\HAS ALPHA,false,false,0,none,5,false,false
+thu_mgs3_arm_cord_sub_ovl_alpx2.bmp,f16f66140d845b754fc575798ac660c97ae95a15,b880443ff0b7d1b80d7220de5a4faf66eb95a67d,false,hires textures\ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,false,0,none,5,false,false
+thu_mgs3_face_hard_sub_ovl_alpx2.bmp,793781ce17aed0754ea74aba9395244f9b4fe621,55e3f223d9afcca706aa5ec812e091ffe4b19b02,false,hires textures\ps2 textures\HAS ALPHA\no_mip_fixes,false,false,0,none,5,false,false
+yk1.bmp,aceaeef25559c33a4b9a7c367e5af1b228b679f3,b7db61e2d5e1bc608756393b2a338c016a3cc6b7,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false
+yk2.bmp,6699f246e5e4ec20614ffc2ea45ca21ab9738145,ad6753840a4b99490deb532b409cd5aced3362eb,true,hires textures\ps2 textures\OPAQUE,true,false,0,none,5,false,false

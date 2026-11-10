@@ -14,7 +14,7 @@ assets/tri/us/memcard_0_stage_net.tri,us/stage/mk_menu/cache/00bae01c.tri,cache/
 assets/tri/us/get_new_items_pal_0_slot_gets-normal.tri,us/stage/mk_menu/cache/001579de.tri,cache/001579de.tri
 assets/tri/us/003ec511_stage_title.tri,us/stage/mk_menu/cache/003ec511.tri,cache/003ec511.tri
 assets/tri/us/002bfd02_stage_ending.tri,us/stage/mk_menu/cache/002bfd02.tri,cache/002bfd02.tri
-assets/tri/us/duel_pause_0_stage_mk_menu.tri,us/stage/mk_menu/cache/009a68ba.tri,cache/009a68ba.tri
+assets/tri/us/duel_pause_0.tri,us/stage/mk_menu/cache/009a68ba.tri,cache/009a68ba.tri
 assets/tri/us/duel_menu_0.tri,us/stage/mk_menu/cache/00915a4f.tri,cache/00915a4f.tri
 assets/tri/us/duel_load_0.tri,us/stage/mk_menu/cache/002a964e.tri,cache/002a964e.tri
 assets/var/fr/0062196b_stage_title.var,fr/stage/mk_menu/cache/0062196b.var,cache/0062196b.var
@@ -49,3 +49,10 @@ assets/la2/us/duel_menu.la2,us/stage/mk_menu/cache/008fe453.la2,cache/008fe453.l
 assets/la2/us/duel_pause.la2,us/stage/mk_menu/cache/002aa697.la2,cache/002aa697.la2
 assets/la2/us/duel_load.la2,us/stage/mk_menu/cache/008f8aa2.la2,cache/008f8aa2.la2
 assets/gcx/sp/scenerio_stage_mk_menu.gcx,fr/stage/mk_menu/cache/00180720.gcx,cache/00180720.gcx
+assets/img/sp/stname_saru01_s_alp_ovl.img,sp/stage/mk_menu/cache/001176df.img,cache/001176df.img
+assets/img/sp/stname_saru02_s_alp_ovl.img,sp/stage/mk_menu/cache/001176e3.img,cache/001176e3.img
+assets/img/sp/stname_saru03_s_alp_ovl.img,sp/stage/mk_menu/cache/001176e7.img,cache/001176e7.img
+assets/img/sp/stname_saru04_s_alp_ovl.img,sp/stage/mk_menu/cache/001176eb.img,cache/001176eb.img
+assets/img/sp/stname_saru05_s_alp_ovl.img,sp/stage/mk_menu/cache/001176ef.img,cache/001176ef.img
+assets/img/sp/stname_saru06_s_alp_ovl.img,sp/stage/mk_menu/cache/001176f3.img,cache/001176f3.img
+assets/img/sp/stname_saru07_s_alp_ovl.img,sp/stage/mk_menu/cache/001176f7.img,cache/001176f7.img

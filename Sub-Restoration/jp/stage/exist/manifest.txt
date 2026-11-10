@@ -1,0 +1,7 @@
+assets/tri/us/menu_disk3_us_0.tri,us/stage/exist/cache/002a2761.tri,cache/002a2761.tri
+assets/tri/us/existence_33fb40.tri,us/stage/exist/cache/0033fb40.tri,cache/0033fb40.tri
+assets/tri/us/cachetrans_stage_exist.tri,us/stage/exist/cache/003ec511.tri,cache/003ec511.tri
+assets/tri/us/tgs2005_logos_0.tri,us/stage/exist/cache/00b6b5d8.tri,cache/00b6b5d8.tri
+assets/tri/us/existence_c26358.tri,us/stage/exist/cache/00c26358.tri,cache/00c26358.tri
+assets/la2/us/menu_disk3_us.la2,us/stage/exist/cache/00d44a86.la2,cache/00d44a86.la2
+assets/gcx/jp/scenerio_stage_exist.gcx,jp/stage/exist/cache/00180720.gcx,cache/00180720.gcx
