@@ -16,24 +16,24 @@ def log(message):
         print(message)
 
 PS2_SOURCE_ROOT = Path(
-    r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\ps2 textures"
+    r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\ps2 textures"
 )
 MC_SOURCE_ROOT = Path(
-    r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\mc textures"
+    r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\mc textures"
 )
 
 PS2_TARGET_ROOT = Path(
-    r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\hires textures\ps2 textures"
+    r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\hires textures\ps2 textures"
 )
 MC_TARGET_ROOT = Path(
-    r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\hires textures\mc textures"
+    r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\hires textures\mc textures"
 )
 
 FILENAME_LIST_PATH = Path(
-    r"C:\Development\Git\MGS3-PS2-Textures\Tri-Dumped\Master Collection\Metadata\mgs3_hires_same_as_standard_textures.txt"
+    r"F:\Mod_Dev\MGS3\MGS3-PS2-Textures\Tri-Dumped\Master Collection\Metadata\mgs3_hires_same_as_standard_textures.txt"
 )
 
-FOLLOWUP_SCRIPT = r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\ps2 textures\0012 - update demaster and ui repos.py"
+FOLLOWUP_SCRIPT = r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\ps2 textures\0012 - update demaster and ui repos.py"
 
 MAX_WORKERS = max(4, os.cpu_count() or 4)
 HASH_CHUNK_SIZE = 8 * 1024 * 1024

@@ -7,7 +7,7 @@ from PIL import Image
 
 
 SOURCE_DIR = Path(
-    r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Self Remade\Finalized\Dont demaster\UI\ctrltype_ps2\_win"
+    r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Self Remade\Finalized\Dont demaster\UI\ctrltype_ps2\_win"
 )
 COMPARE_ROOT = Path(
     r"D:\MG Textures\MGS3\Base Textures\textures\flatlist\ovr_stm\ctrltype_ps4\_win"

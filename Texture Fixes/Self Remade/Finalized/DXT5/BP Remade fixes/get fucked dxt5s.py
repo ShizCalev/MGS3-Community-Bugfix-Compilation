@@ -12,7 +12,7 @@ from PIL import Image
 
 
 STEMS_FILE = Path(
-    r"C:\Development\Git\MGS3-PS2-Textures\Tri-Dumped\Master Collection\Metadata\mgs3_mc_dxt5_stems_with_128_alpha.txt"
+    r"F:\Mod_Dev\MGS3\MGS3-PS2-Textures\Tri-Dumped\Master Collection\Metadata\mgs3_mc_dxt5_stems_with_128_alpha.txt"
 )
 
 STANDARD_SOURCE_DIR = Path(
@@ -23,10 +23,10 @@ HQTEX_SOURCE_DIR = Path(
 )
 
 STANDARD_OUTPUT_DIR = Path(
-    r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Self Remade\Finalized\DXT5\Base Fixes\standard"
+    r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Self Remade\Finalized\DXT5\Base Fixes\standard"
 )
 HQTEX_OUTPUT_DIR = Path(
-    r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Self Remade\Finalized\DXT5\Base Fixes\hqtex"
+    r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Self Remade\Finalized\DXT5\Base Fixes\hqtex"
 )
 
 PNG_EXT = ".png"

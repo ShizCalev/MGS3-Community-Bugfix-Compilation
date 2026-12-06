@@ -5,7 +5,7 @@ from collections import defaultdict
 from pathlib import Path
 
 
-CSV_PATH = Path(r"C:\Development\Git\MGS3-PS2-Textures\Tri-Dumped\Master Collection\Working\mgs3_texture_strcode_mappings.csv")
+CSV_PATH = Path(r"F:\Mod_Dev\MGS3\MGS3-PS2-Textures\Tri-Dumped\Master Collection\Working\mgs3_texture_strcode_mappings.csv")
 
 CANCEL_INPUTS = {
     "",

@@ -6,10 +6,10 @@ from pathlib import Path
 
 
 CSV_A = Path(
-    r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\SDT Fixes\better_audio_scripts\_csv_sha1s.csv"
+    r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\SDT Fixes\better_audio_scripts\_csv_sha1s.csv"
 )
 CSV_B = Path(
-    r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\SDT Fixes\original_subtitles\_csv_sha1s.csv"
+    r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\SDT Fixes\original_subtitles\_csv_sha1s.csv"
 )
 
 ROOT_A = CSV_A.parent

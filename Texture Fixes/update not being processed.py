@@ -8,14 +8,14 @@ from pathlib import Path
 # CONFIG
 # ==========================================================
 ROOT_DIRS = [
-    Path(r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\hires textures\mc textures"),
-    Path(r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\hires textures\ps2 textures"),
+    Path(r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\hires textures\mc textures"),
+    Path(r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\hires textures\ps2 textures"),
 
-    Path(r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\mc textures"),
-    Path(r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\ps2 textures"),
+    Path(r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\mc textures"),
+    Path(r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\ps2 textures"),
     
-    Path(r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Self Remade\Finalized"),
-    Path(r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Self Remade\Finalized - HighRes"),
+    Path(r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Self Remade\Finalized"),
+    Path(r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Self Remade\Finalized - HighRes"),
 ]
 
 TARGET_FILENAME = "folders to process.txt"

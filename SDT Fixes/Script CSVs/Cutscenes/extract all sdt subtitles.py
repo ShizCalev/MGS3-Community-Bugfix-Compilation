@@ -9,11 +9,11 @@ from pathlib import Path
 
 
 SCRIPT = Path(
-    r"C:\Development\Git\Afevis-MGS2-Bugfix-Compilation\external\SDT-Tools\0000.SDT_extractor.py"
+    r"F:\Mod_Dev\MGS2\Afevis-MGS2-Bugfix-Compilation\external\SDT-Tools\0000.SDT_extractor.py"
 )
 SOURCE_ROOT = Path(r"G:\Steam\steamapps\common\MGS3")
 THREADS = os.cpu_count() or 8
-DEST_ROOT = Path(r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\SDT Fixes\Script CSVs\Cutscenes")
+DEST_ROOT = Path(r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\SDT Fixes\Script CSVs\Cutscenes")
 SHA1_CSV = DEST_ROOT / "_csv_sha1s.csv"
 SHA1_BUFFER_SIZE = 8 * 1024 * 1024
 

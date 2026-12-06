@@ -5,7 +5,7 @@ if defined CI (
     goto :EOF
 )
 
-set "SRC=C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\ASI Mod\x64\Release\MGS3-Community-Bugfix-Compilation.asi"
+set "SRC=F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\ASI Mod\x64\Release\MGS3-Community-Bugfix-Compilation.asi"
 set "VORTEX_MODS=C:\Vortex\metalgearsolid3mc\mods"
 set "FOUND=0"
 

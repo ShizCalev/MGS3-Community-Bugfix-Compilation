@@ -20,81 +20,81 @@ GROUPS = [
     {
         "name": r"hqtex - \ovr_stm\ovr_eu\_win",
         "folders": [
-            ("staging",    r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Staging\hqtex\flatlist\ovr_stm\ovr_eu\_win"),
-            ("staging_2x", r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Staging - 2x Upscaled\hqtex\flatlist\ovr_stm\ovr_eu\_win"),
-            ("staging_4x", r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Staging - 4x Upscaled\hqtex\flatlist\ovr_stm\ovr_eu\_win"),
+            ("staging",    r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Staging\hqtex\flatlist\ovr_stm\ovr_eu\_win"),
+            ("staging_2x", r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Staging - 2x Upscaled\hqtex\flatlist\ovr_stm\ovr_eu\_win"),
+            ("staging_4x", r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Staging - 4x Upscaled\hqtex\flatlist\ovr_stm\ovr_eu\_win"),
         ],
     },
     {
         "name": r"hqtex - \ovr_stm\ovr_us\_win",
         "folders": [
-            ("staging",    r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Staging\hqtex\flatlist\ovr_stm\ovr_us\_win"),
-            ("staging_2x", r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Staging - 2x Upscaled\hqtex\flatlist\ovr_stm\ovr_us\_win"),
-            ("staging_4x", r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Staging - 4x Upscaled\hqtex\flatlist\ovr_stm\ovr_us\_win"),
+            ("staging",    r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Staging\hqtex\flatlist\ovr_stm\ovr_us\_win"),
+            ("staging_2x", r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Staging - 2x Upscaled\hqtex\flatlist\ovr_stm\ovr_us\_win"),
+            ("staging_4x", r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Staging - 4x Upscaled\hqtex\flatlist\ovr_stm\ovr_us\_win"),
         ],
     },
     {
         "name": r"hqtex - \ovr_stm\ovr_jp\_win",
         "folders": [
-            ("staging",    r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Staging\hqtex\flatlist\ovr_stm\ovr_jp\_win"),
-            ("staging_2x", r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Staging - 2x Upscaled\hqtex\flatlist\ovr_stm\ovr_jp\_win"),
-            ("staging_4x", r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Staging - 4x Upscaled\hqtex\flatlist\ovr_stm\ovr_jp\_win"),
+            ("staging",    r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Staging\hqtex\flatlist\ovr_stm\ovr_jp\_win"),
+            ("staging_2x", r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Staging - 2x Upscaled\hqtex\flatlist\ovr_stm\ovr_jp\_win"),
+            ("staging_4x", r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Staging - 4x Upscaled\hqtex\flatlist\ovr_stm\ovr_jp\_win"),
         ],
     },
     {
         "name": r"standard - ovr_stm\ovr_eu\_win",
         "folders": [
-            ("staging",    r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Staging\textures\flatlist\ovr_stm\ovr_eu\_win"),
-            ("staging_2x", r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Staging - 2x Upscaled\textures\flatlist\ovr_stm\ovr_eu\_win"),
-            ("staging_4x", r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Staging - 4x Upscaled\textures\flatlist\ovr_stm\ovr_eu\_win"),
+            ("staging",    r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Staging\textures\flatlist\ovr_stm\ovr_eu\_win"),
+            ("staging_2x", r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Staging - 2x Upscaled\textures\flatlist\ovr_stm\ovr_eu\_win"),
+            ("staging_4x", r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Staging - 4x Upscaled\textures\flatlist\ovr_stm\ovr_eu\_win"),
         ],
     },
     {
         "name": r"standard - ovr_stm\ovr_us\_win",
         "folders": [
-            ("staging",    r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Staging\textures\flatlist\ovr_stm\ovr_us\_win"),
-            ("staging_2x", r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Staging - 2x Upscaled\textures\flatlist\ovr_stm\ovr_us\_win"),
-            ("staging_4x", r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Staging - 4x Upscaled\textures\flatlist\ovr_stm\ovr_us\_win"),
+            ("staging",    r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Staging\textures\flatlist\ovr_stm\ovr_us\_win"),
+            ("staging_2x", r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Staging - 2x Upscaled\textures\flatlist\ovr_stm\ovr_us\_win"),
+            ("staging_4x", r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Staging - 4x Upscaled\textures\flatlist\ovr_stm\ovr_us\_win"),
         ],
     },
     {
         "name": r"standard - ovr_stm\ovr_jp\_win",
         "folders": [
-            ("staging",    r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Staging\textures\flatlist\ovr_stm\ovr_jp\_win"),
-            ("staging_2x", r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Staging - 2x Upscaled\textures\flatlist\ovr_stm\ovr_jp\_win"),
-            ("staging_4x", r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Staging - 4x Upscaled\textures\flatlist\ovr_stm\ovr_jp\_win"),
+            ("staging",    r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Staging\textures\flatlist\ovr_stm\ovr_jp\_win"),
+            ("staging_2x", r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Staging - 2x Upscaled\textures\flatlist\ovr_stm\ovr_jp\_win"),
+            ("staging_4x", r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Staging - 4x Upscaled\textures\flatlist\ovr_stm\ovr_jp\_win"),
         ],
     },
     {
         "name": r"upscaled - base",
         "folders": [
-            ("staging_2x", r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Staging - 2x Upscaled\textures\flatlist\ovr_stm\_win"),
-            ("staging_4x", r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Staging - 4x Upscaled\textures\flatlist\ovr_stm\_win"),
+            ("staging_2x", r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Staging - 2x Upscaled\textures\flatlist\ovr_stm\_win"),
+            ("staging_4x", r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Staging - 4x Upscaled\textures\flatlist\ovr_stm\_win"),
         ],
     },
     {
         "name": r"upscaled - hqtex",
         "folders": [
-            ("staging_2x", r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Staging - 2x Upscaled\hqtex\flatlist\ovr_stm\_win"),
-            ("staging_4x", r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Staging - 4x Upscaled\hqtex\flatlist\ovr_stm\_win"),
+            ("staging_2x", r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Staging - 2x Upscaled\hqtex\flatlist\ovr_stm\_win"),
+            ("staging_4x", r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Staging - 4x Upscaled\hqtex\flatlist\ovr_stm\_win"),
         ],
     },
     {
         "name": r"standard - hqtex",
         "folders": [
-            ("staging", r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Staging\hqtex\flatlist\_win"),
+            ("staging", r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Staging\hqtex\flatlist\_win"),
         ],
     },
     {
         "name": r"standard - base",
         "folders": [
-            ("staging", r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Staging\textures\flatlist\_win"),
+            ("staging", r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Staging\textures\flatlist\_win"),
         ],
     },
 ]
 
 OUTPUT_CSV = "smallest_common_stem_per_group.csv"
-TEXTURE_FIXES_ROOT = r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\Texture Fixes"
+TEXTURE_FIXES_ROOT = r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes"
 
 # Variant folder names immediately under TEXTURE_FIXES_ROOT
 STAGING_VARIANTS = {"Staging", "Staging - 2x Upscaled", "Staging - 4x Upscaled"}

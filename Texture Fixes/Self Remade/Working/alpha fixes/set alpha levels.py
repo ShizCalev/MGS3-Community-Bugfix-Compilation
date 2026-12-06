@@ -9,7 +9,7 @@ from PIL import Image
 
 
 SOURCE_DIR = Path(
-    r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Self Remade\Working\alpha fixes"
+    r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Self Remade\Working\alpha fixes"
 )
 
 MAX_WORKERS = os.cpu_count() or 8

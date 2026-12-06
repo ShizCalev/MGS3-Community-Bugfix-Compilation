@@ -35,8 +35,8 @@ SKIP_SDT_PATHS = {
     "cb_no_response.sdt",
 }
 
-OUTPUT_ROOT = Path(r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\SDT Fixes\Script CSVs\Radio Calls")
-#OUTPUT_ROOT = Path(r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\SDT Fixes\Script CSVs\Delta Radio Calls")
+OUTPUT_ROOT = Path(r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\SDT Fixes\Script CSVs\Radio Calls")
+#OUTPUT_ROOT = Path(r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\SDT Fixes\Script CSVs\Delta Radio Calls")
 PATTERN = binascii.unhexlify("0000000018000000")
 MAX_WORKERS = (os.cpu_count() * 2)
 SKIP_DIR_NAMES = {"demo", "bgm", "bgm_2", "movie", "vox", "vox_2"}

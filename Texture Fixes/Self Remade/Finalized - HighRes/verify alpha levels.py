@@ -9,7 +9,7 @@ from typing import List, Optional, Set, Tuple
 
 from PIL import Image
 
-VERIFY_ALPHA_SCRIPT = Path(r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Self Remade\Finalized\verify alpha levels.py")
+VERIFY_ALPHA_SCRIPT = Path(r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Self Remade\Finalized\verify alpha levels.py")
 
 
 # ==========================================================

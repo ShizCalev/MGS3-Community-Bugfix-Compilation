@@ -5,19 +5,19 @@ from pathlib import Path
 
 
 DELTA_ROOT = Path(
-    r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\SDT Fixes\Script CSVs\Delta Radio Calls"
+    r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\SDT Fixes\Script CSVs\Delta Radio Calls"
 )
 SP_ROOT = Path(
-    r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\SDT Fixes\Script CSVs\Radio Calls\sp\codec\_bp"
+    r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\SDT Fixes\Script CSVs\Radio Calls\sp\codec\_bp"
 )
 ISOLATED_ROOT = Path(
-    r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\SDT Fixes\Script CSVs\Delta Diff\Isolated"
+    r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\SDT Fixes\Script CSVs\Delta Diff\Isolated"
 )
 FR_ROOT = Path(
-    r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\SDT Fixes\Script CSVs\Radio Calls\fr\codec\_bp"
+    r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\SDT Fixes\Script CSVs\Radio Calls\fr\codec\_bp"
 )
 MC_TO_DELTA_DIFF_ROOT = Path(
-    r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\SDT Fixes\Script CSVs\Delta Diff\MC to Delta Diff"
+    r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\SDT Fixes\Script CSVs\Delta Diff\MC to Delta Diff"
 )
 
 

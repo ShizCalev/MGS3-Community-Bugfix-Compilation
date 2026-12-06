@@ -13,7 +13,7 @@ SCRIPT_DIR = Path(__file__).resolve().parent
 SHA1_CSV = SCRIPT_DIR / "_csv_sha1s.csv"
 
 GAME_ROOT = Path(r"G:\Steam\steamapps\common\MGS3")
-OUTPUT_ROOT = Path(r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\SDT Fixes\Fixed Codec")
+OUTPUT_ROOT = Path(r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\SDT Fixes\Fixed Codec")
 OUTPUT_MANIFEST = OUTPUT_ROOT / "_fixed_codec_sha1s.csv"
 
 MAX_WORKERS = max(4, os.cpu_count() or 4)
