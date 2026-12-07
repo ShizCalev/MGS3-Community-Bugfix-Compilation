@@ -5,7 +5,7 @@
   "strings": {
     "version": 3,
     "type": "mgs2-stringdb-dif",
-    "sourceFile": "C:\\Development\\Git\\Afevis-MGS3-Bugfix-Compilation\\Dumped Strings\\StringDB.xml",
+    "sourceFile": "F:\\Mod_Dev\\MGS3\\Afevis-MGS3-Bugfix-Compilation\\Dumped Strings\\StringDB.xml",
     "generatedAt": "2026-10-19T07:32:50.525581900Z",
     "changes": [
       {
@@ -115,7 +115,7 @@
   "overrides": {
     "version": 3,
     "type": "mgs2-string-overrides-dif",
-    "sourceFile": "C:\\Development\\Git\\Afevis-MGS3-Bugfix-Compilation\\Dumped Strings\\StringRemapDB.xml",
+    "sourceFile": "F:\\Mod_Dev\\MGS3\\Afevis-MGS3-Bugfix-Compilation\\Dumped Strings\\StringRemapDB.xml",
     "generatedAt": "2026-10-19T07:32:51.127446800Z",
     "changes": [],
     "disabled": []
