@@ -34,13 +34,17 @@ F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Self Remade\Finaliz
 
 
 F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Self Remade\Finalized\Dont demaster\Duel
-F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Self Remade\Finalized\Dont demaster\Duel\Dont Upscale
 
 F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Self Remade\Finalized\Dont demaster\Secret Theater
 F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Self Remade\Finalized\Dont demaster\Secret Theater\Dont Upscale
 
 F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Self Remade\Finalized\Dont demaster\Existence
+F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Self Remade\Finalized\Dont demaster\Existence\UI
 F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Self Remade\Finalized\Dont demaster\Existence\Dont Upscale
 
 F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Self Remade\Finalized\Dont demaster\Snake vs Monkey
 F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Self Remade\Finalized\Dont demaster\Snake vs Monkey\Dont Upscale
+F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Self Remade\Finalized\Dont demaster\Snake vs Monkey\UI
+F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Self Remade\Finalized\Dont demaster\Snake vs Monkey\UI\Dont Upscale
+
+F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Self Remade\Finalized\Dont demaster\DLC Camouflage

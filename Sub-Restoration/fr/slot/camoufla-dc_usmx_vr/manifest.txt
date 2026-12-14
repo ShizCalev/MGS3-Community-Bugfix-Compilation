@@ -1,0 +1,4 @@
+assets/tri/us/sna_def~slot_camoufla-dc_usmx_vr.tri,us/slot/camoufla-dc_usmx_vr/cache/00413aa8.tri,cache/00413aa8.tri
+assets/cvd/fr/sna_def_slot_camoufla-normal_vr.cvd,fr/slot/camoufla-dc_usmx_vr/cache/00413aa8.cvd,cache/00413aa8.cvd
+assets/mdl/us/sna_def_slot_camoufla-animal_vr.mdl,us/slot/camoufla-dc_usmx_vr/cache/00413aa8.mdl,cache/00413aa8.mdl
+assets/mdl/us/sna_def_dmo_slot_camoufla-animal_vr.mdl,us/slot/camoufla-dc_usmx_vr/cache/00b531b9.mdl,cache/00b531b9.mdl

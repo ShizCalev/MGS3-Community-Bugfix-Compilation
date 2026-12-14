@@ -27,3 +27,5 @@ F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\hires textures\mc t
 
 
 F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Self Remade\Finalized\Dont demaster\Secret Theater
+F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Self Remade\Finalized\Dont demaster\Snake vs Monkey
+F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Self Remade\Finalized\Dont demaster\DLC Camouflage

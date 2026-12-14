@@ -3228,6 +3228,11 @@ pre_suits.bmp,a3fa64d049d7353b55c1c512ef96d550dca8192b,0f84b8b76d6532448abb08c2b
 pre_suits_add_ovl_alp.bmp,565b88435ca4e86edfde0d254e91ba14515fb0c8,3887f0e849fabcb4b7ac777a498e5733e1b18aac,true,ps2 textures\HAS ALPHA,false,true,5,remarci_4x,false,0,false,false
 pre_tai.bmp,5ea8becbee808aabe9e331d7defe6f93ccb43437,45150d68918b30758ca4f711e9d0a0a8c679c362,true,mc textures\opaque\bp_remade,true,true,5,remarci_4x,false,0,false,false
 pre_teeth.bmp,b7338bd82ac288d903f5608761312a06ca7689c8,f45253b89ab10ff1400ed317fa0787f6f636ff7b,true,mc textures\opaque\bp_remade,true,true,5,remarci_4x,false,0,false,false
+ps_eye_toji,650cf33598ab8fa612d450fd58165e4d569782f3,027842eed970795a24656ab251e2e347ccf12988,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,true,5,remarci_4x,false,0,false,
+ps_eyel,942f816c59d5d72306f2483cc9dc39bf94174dad,2fcbb4b121429f6621e0cae6fa2bad7298b0a5fc,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,true,5,remarci_4x,false,0,false,
+ps_eyer,942f816c59d5d72306f2483cc9dc39bf94174dad,2fcbb4b121429f6621e0cae6fa2bad7298b0a5fc,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,true,5,remarci_4x,false,0,false,
+ps_ke,444287f0b6f00255743c2467026077037eeda553,7513c45ccef1134adf0094bfb5f1a2347b405b69,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,true,5,remarci_4x,false,0,false,
+ps_te,9189ec250b6e816726856feefcc0d0d68d634a3a,5b5416730fc30ddfd172d3252ba3a078e36134d4,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,true,5,remarci_4x,false,0,false,
 pulag.bmp,08d46fac775fb695576af34a54ecc62b692d9a84,132af16dab489a17d192f328417d59faa21fe916,true,ps2 textures\OPAQUE,true,true,5,remarci_4x,false,0,false,false
 pulag.bmp_7e078eb6468dce7cd1887dd8fa84a9d5,2c056d408f7b4106e287331e0d8ce6dc31a2bc08,d48954a7ac457dc26962b9b6a6f70edf1e58b342,true,ps2 textures\OPAQUE,true,true,5,remarci_4x,false,0,false,false
 r_forku01.bmp,72c68bef49349bd1343178654f7ea3e206984d61,12da75f1730169ce82c4dee82f10e5f3bad09274,true,ps2 textures\OPAQUE,true,true,5,remarci_4x,false,0,false,false
@@ -3593,10 +3598,12 @@ s001a_enkei1_rep.bmp,a4f7f1dc7133de0924d6e68ffe0f35df823938a7,a4f7f1dc7133de0924
 s001a_flr_moss02_alp_ovl.bmp,a00e5728188711c3cf1c616cef11cb5099bb78b7,d0470f1fcd42c106b69b2ca3065f5c7a3726bbca,true,ps2 textures\HAS ALPHA\same sha1,false,true,5,remarci_4x,false,0,false,false
 s001a_fog_add_alp_ovl_rep.bmp,6fb74241a023f0b9fa83cc9eef6cef7589d53467,0de7ef852e746a561f82891d4cba89581bebb115,true,ps2 textures\HAS ALPHA\same sha1,false,true,5,remarci_4x,false,0,false,false
 s001a_happa05_alp_ovl_mip8000.bmp,a2e8b093089f50e7ccb59a6556c9d34afeafa45d,a2e8b093089f50e7ccb59a6556c9d34afeafa45d,true,Self Remade\Finalized\DXT5\MC Upscaled\4x,false,false,0,none,false,5,false,false
+s001a_komorebi3_alpx2_ovl_rep_mod1001,ff82bcd6ebdd679e8baa018e139481e31a1ef7fb,ac63adcdc1757653638d821e3546310a0dceede8,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,true,5,remarci_4x,false,0,false,
 s001a_komorebi3_alpx2_ovl_rep_mod1001.bmp,39a993299488a8baa452c59ecf5260e07c2bdaed,fb6b8508fb95586500c397e9d9ccaf6b1ae956ba,true,ps2 textures\HAS ALPHA\same sha1,false,true,5,remarci_4x,false,0,false,false
 s001a_soil01_eld_ne_alp_ovl_rep.bmp,a6643277ae84c1c973a0c36e97af563584a5b0bb,0a638ce1d23c47b4dcd06e905c0706530f9e0906,true,mc textures\opaque\bp_remade,true,true,5,remarci_4x,false,0,false,false
 s001a_soil01_rep_mip8000.bmp,d6b60cc8fcfd417104d24be8fe5bd2b763f575ea,d6b60cc8fcfd417104d24be8fe5bd2b763f575ea,true,Self Remade\Finalized\DXT5\MC Upscaled\4x,false,false,0,none,false,5,false,false
 s001a_tree_komorebi_add_alp_ovl_rep.bmp,2aa87015de72eb0e2fb88bc68966676d424090ff,8adcb15d7886e524b96a3086aee509143f879547,true,ps2 textures\HAS ALPHA\same sha1,false,true,5,remarci_4x,false,0,false,false
+s001a_tree_komorebi_alpx2_mod1001_ovl_rep,c43b46e5ac9c22f646af610f1d7b14f3d8df7ca2,12852ae9840863cb49a99e9ad32c940b40cd1430,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,true,5,remarci_4x,false,0,false,
 s001a_tree_komorebi_alpx2_mod1001_ovl_rep.bmp,b998450fcb21e8a67894ea7de4ec040ce91d22be,80bd0a7eda29cd06cf7914aef7367195bf4f4698,true,ps2 textures\HAS ALPHA\same sha1,false,true,5,remarci_4x,false,0,false,false
 s001a_wall01_rep_mip8000.bmp,355e5b0920c47715098237e2eeb62ffbb62e1f00,4a41ba3c60b995860e00525809bd5b6bfcc83d8e,true,mc textures\opaque\bp_remade,true,true,5,remarci_4x,false,0,false,false
 s001a_wall_edge01_alp_ovl_rep.bmp,7e0c16eb9275353ab0343f9c4d3a9c4f4da5cb00,bc71fe7d0814721ffe8e81379d0a814ce9d065a7,true,mc textures\has alpha\bp_remade,false,true,5,remarci_4x,false,0,false,false
@@ -4240,6 +4247,7 @@ s053a_picture04.bmp,8be5d50cbaa2a509a253cda30102f6a09538bbc6,73747f0ee1fea461b75
 s053a_plant_a00_alp_ovl.bmp,df5a348a40aa07e321f30251ddc2b934d75cf7fe,e4b381e3cdd1fbebe5038258ee8fa46c2bfd077b,true,ps2 textures\HAS ALPHA,false,true,5,remarci_4x,false,0,false,false
 s053a_plant_c00_alp_ovl.bmp,e73dde902f92af2aed1c4863bd8633336e989145,64fa50b1216b73a04fd5d19814f485accd3a377f,true,ps2 textures\HAS ALPHA\same sha1,false,true,5,remarci_4x,false,0,false,false
 s053a_pos_woman00_alp_ovl.bmp,459cc7bfadb1e37725189746d968dadc7736d4af,f14a43e9edccb044e55966580e4acbfe5b06ffdc,true,ps2 textures\OPAQUE,true,true,5,remarci_4x,false,0,false,false
+s053a_pos_woman00_mod0001_alpx2_ovl,6036e1bc2ff3e80afa8716bc0819e9d7356e720a,676ca171561b50a1e727cee2a597436ee1dbe44d,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,true,5,remarci_4x,false,0,false,
 s053a_pos_woman00_mod0001_alpx2_ovl.bmp,30df5299233e9eaeaebcd2f46dd71599ba42bdf1,a200166068d6be652745a2f77d7131d8f0e78de0,true,ps2 textures\HAS ALPHA,false,true,5,remarci_4x,false,0,false,false
 s053a_roof_a00_rep.bmp,9deb04d054814f24e4e7f14b5e4379270ea722db,2cd5b6e0c11a4a96af86b7a9d577f5158f96f883,true,ps2 textures\OPAQUE\same sha1,true,true,5,remarci_4x,false,0,false,false
 s053a_roof_a00_rep.bmp_2b6afd504399af22f867bd8a5c4a3305,b4b4c7b5fdd4c6a858f199ff3aadc3d721e27e00,af9b554413336e840dc281e9d0dcd2775861dcdb,true,ps2 textures\OPAQUE\same sha1,true,true,5,remarci_4x,false,0,false,false
@@ -4281,6 +4289,7 @@ s053a_wall_c00.bmp_0668734cfb9a4a38b23005f9552ea786,b288753006006a19bd057c741fe3
 s053a_wall_c01.bmp,431fc044067040a74ffae60337960368dd90cab9,1f667031d00aafe901fe485cf04ba302de8619c1,true,mc textures\opaque\bp_remade,true,true,5,remarci_4x,false,0,false,false
 s053a_wall_c01.bmp_85284ac5194fed123ec0026245c2772c,c3e68fb2eed7d6a2db2a6e60014a24ea2e958663,2f311115ea04532d1689f72cabea5046dcc7facf,true,ps2 textures\OPAQUE\same sha1,true,true,5,remarci_4x,false,0,false,false
 s053a_wall_tile00.bmp,727369aff04ba015ed2eee15b6490ff24f77b851,da7a9489d7d8f3808847ce725de8ad61c99d06a9,true,mc textures\opaque\bp_remade,true,true,5,remarci_4x,false,0,false,false
+s053a_wall_tile00_mod0001_alpx2_ovl,19feb47aa78d3ad1a32728d0826b5560285caf86,b5c3684258e2cf275cb041827dc84fdf793bd1da,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,true,5,remarci_4x,false,0,false,
 s053a_wall_tile00_mod0001_alpx2_ovl.bmp,0d208513909e94d2c08802fb1b0a607c4712adde,5954b099b8213852ee545bb5b5ad184ab490e634,true,ps2 textures\HAS ALPHA,false,true,5,remarci_4x,false,0,false,false
 s053a_wall_tile01.bmp,6e68e3da72b2a554552fee80675ba60f56bb1611,f1da0d53db5579a48d590286a969bb14615f1c34,true,mc textures\opaque\bp_remade,true,true,5,remarci_4x,false,0,false,false
 s053a_walllightb00_add_alp_ovl.bmp,d74f0ad2d02ab2003ea164f7d0e84f5c29e111f5,55fc01c78e28c7469f1dd794455902f226c69028,true,ps2 textures\HAS ALPHA,false,true,5,remarci_4x,false,0,false,false
@@ -6700,6 +6709,33 @@ sadoru.bmp,3d48d6316fdbbf04727ad7b3bcc55146e2d068bd,366eaa0b6397eba3617a628ad36d
 sadoru.bmp_49138d4fc9e433949cc93695a5c4f1ff,189c4d9f2864c036e53d68d295eb69732ce0bc6a,f7545d6f7451e4713dacfcb633ebf9821a64ac1d,true,ps2 textures\OPAQUE\same sha1,true,true,5,remarci_4x,false,0,false,false
 sadorudw.bmp,28485706698e4d1bd7ec4b594a4068c4d94451f1,40f66d1865c9eb2946ad4fdf91ef86bf85d6e38b,true,ps2 textures\OPAQUE,true,true,5,remarci_4x,false,0,false,false
 sadorudw.bmp_5c579297d2e3752a812eec329957daad,ad7aa467374f1d98b7d35b2283c41f2b877c6a20,adf167934424298862ba7e25b71770b244e6daa0,true,ps2 textures\OPAQUE,true,true,5,remarci_4x,false,0,false,false
+saru_board_00,0f1223c190b73b3dfaa059cb883847744522801f,623c0eb9417ab01447dd6b2a6a3e3194e7ea9857,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,true,5,remarci_4x,false,0,false,
+saru_board_00_e,64c2958cf26e4a18361241f9003c1b9993b44123,79782fd80975f17126b7af9cdf7a071db77f5aed,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,true,5,remarci_4x,false,0,false,
+saru_board_00a,0bbef325585df12215e7e44d1a358d48445ec282,70f52d55de68e890854a0c71ea8cb7249628d5fd,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,true,5,remarci_4x,false,0,false,
+saru_board_00b,71deb9633dc87746b4088b0aa7e88b6cb9262a7c,df2f06ee7b47973b58dba087a4b881761933c7d1,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,true,5,remarci_4x,false,0,false,
+saru_board_00c,78e5efc26d70fb8cf41580c1598091c798e17e5e,c1a9b541dfde9b06915567f9bf82863aa7302fc9,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,true,5,remarci_4x,false,0,false,
+saru_circle01_alp,dc34ec0741fc89fc3abe6b71906c26998b0f22ae,bebd384399602f9b0b9624f9b5245b0ab50bfa7e,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,true,5,remarci_4x,false,0,false,
+saru_fragment01_alp,cc4b7e5e8bb4582ada1b96f3ca3f4061a2b2c5d7,dc5a8cf998af58469f5d5ebacc140fc6f1323d51,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,true,5,remarci_4x,false,0,false,
+saru_impact01_alp,0a96fa79ecd50f7e6e6033e9b0c0d919b08f765c,70f72cf217509bf0bdceefb8a04cb1bf79a6d3ad,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,true,5,remarci_4x,false,0,false,
+saru_m001a_5353eb,a58b77c062dfccace9b644cabece1e513a46be33,f8ef0f531b7795f1a72db18a47542ff8c1156e8f,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,true,5,remarci_4x,false,0,false,
+saru_m001a_5882e9,288825713ce70d5bef66bef0859d1ccaba2df2b7,7ec52c7362ce7361d4226eb0e77625af47e366df,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,true,5,remarci_4x,false,0,false,
+saru_m001a_7ef673,953520e21b5d942b7eb68a1c12ee17658e694147,39fa2385f0dfd6681538f8bbb10394c84d7a89f1,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,true,5,remarci_4x,false,0,false,
+saru_m001a_80d64f,0a9b8d57617fa56047aa8ccfc7ec952969e4d2af,6a3c1291b857f46447f2d73022026e9fbbd0ef96,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,true,5,remarci_4x,false,0,false,
+saru_m001a_b55d7c,59cf2011b09a16223ef7d6dcf20e76d8506a1c49,2aeff7d3b061c01cac16d912349949930d654a2c,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,true,5,remarci_4x,false,0,false,
+saru_m004a_008438,fc9cb52c58a9b5d728f0b98dc2385560160190f0,1a6fa5489a6310596b43ae375b67bdd539238fe9,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,true,5,remarci_4x,false,0,false,
+saru_m006a_15844b,f9f01ad0ce39ba229bf2b325a93d6ab808f9d92b,34f0e56adb6528d85a91819ff359c1028cdb7c1b,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,true,5,remarci_4x,false,0,false,
+saru_m022a_267e69,87a8df69ab1cfa29bed75700e0e6c32463d1517c,fd2efd9f16594c9630ec0713afbe0c942cca57f4,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,true,5,remarci_4x,false,0,false,
+saru_m022a_2955f4,bf837e322df56b5c257da083696ac1a2398d007a,787622617261e4642231792cd4b258b4e51926ff,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,true,5,remarci_4x,false,0,false,
+saru_m022a_814130,5ba6177ce9cb599433aa86e527a53a67b11e2c81,dbf41c8d01b8c93d2e81ed376e71bb36df8717ec,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,true,5,remarci_4x,false,0,false,
+saru_m022a_a8f4f8,e125de04897c953754e39ccc5301b238e9654d3f,9252aa37ae8a57b36f5dfcbe37a3fc5e180e4bf6,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,true,5,remarci_4x,false,0,false,
+saru_m121a_291762,40f3c9d9ece1d79fc372d73a6760a0041cc4c1dd,e8c21069b91aa1d1fe6927768d2356ce82e831a8,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,true,5,remarci_4x,false,0,false,
+saru_m121a_3a0ab4,afca17bf0f260872cc3f645c43b412d360c69069,cb0ba7ef96f0be139dca14774c9b4f9a3dd99b71,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,true,5,remarci_4x,false,0,false,
+saru_m121a_8148b9,33e3b0333817112a7dd3aced4daa13a83a55156a,9d967ccc67992152a2186ea6b6ff9d4516e52e98,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,true,5,remarci_4x,false,0,false,
+saru_m121a_95aee4,8ef2fdf88a13312b3bb1f15a2d6f37207caa9c00,162827380af344ed1bc526958310aee6a3ba09b7,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,true,5,remarci_4x,false,0,false,
+saru_m121a_b6e84c,b347dca7fcbd2499ebe3065af2a50398b105236e,72315a6ada989a95bf344245f2517500884525e2,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,true,5,remarci_4x,false,0,false,
+saru_m121a_eaf2c4,72d0f8d20857ef6df35c53a5dc67b8ced1bc7fc3,6808db1b8a747d4a27722d9acf806190ba00cd03,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,true,5,remarci_4x,false,0,false,
+saru_shaker_round,8ae3f279e10c71290890b34a02b39dedc5e502d3,1eb2525f7b51627455969cfc83f44382b18bb51a,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,true,5,remarci_4x,false,0,false,
+saru_star01_alp,d54c58f96ef4cf692837e76824a4a14ba415be46,208f6aa7d15e1a015a07256e10abfc002b56fa25,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,false,true,5,remarci_4x,false,0,false,
 scope.bmp,c3a1d47ca73ce8a72ce8d82f5d6e5f5a6711c9b3,4d53215e0430ece466f37cd4d0f93bdc1ef3a919,true,ps2 textures\OPAQUE\same sha1,true,true,5,remarci_4x,false,0,false,false
 scope_lenz.bmp,9cc6502947e732614053559143c086ccb3850d5c,ad5371fd012b8d031fb3d93050908521c57f8022,true,ps2 textures\OPAQUE\same sha1,true,true,5,remarci_4x,false,0,false,false
 scp_def_base.bmp,07221c831956748a859fa57947c67a13eae14b73,06d3aee1a93a8a5b427feefba158d9829ab840c4,true,ps2 textures\OPAQUE\same sha1,true,true,5,remarci_4x,false,0,false,false
@@ -6754,6 +6790,7 @@ shago_chest.bmp_fcfbdb5e2a15170451a95cb3afe12a59,3a4586d05952a33e28fc768d75bb943
 shago_craft_struc.bmp,be54cb3261050a3a734b02e2fa58cff6b51d99b6,3c5776e30160d341b5ee8e9941373d28c1bb7b6b,true,ps2 textures\OPAQUE,true,true,5,remarci_4x,false,0,false,false
 shago_cylinder.bmp,4f2887953fa16e07b23e34413795fb6fa2014b58,9ac66191324751c0e8dcb2a29288eaa049a622aa,true,ps2 textures\OPAQUE\same sha1,true,true,5,remarci_4x,false,0,false,false
 shago_cylinder.bmp_684b2a03bf7439a4aa80dc49f3ce1382,f1beaadf0ebe620ec58e5209272c97849d12feec,095955b2ccad4115f9a6e79eb0cf6c30c44e576c,true,ps2 textures\OPAQUE\same sha1,true,true,5,remarci_4x,false,0,false,false
+shago_drill,74b8f71478e2b31f79019ede67b951386de14846,2956f3c14d46bbb2dfdf0bb514880830c4a67e47,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,true,5,remarci_4x,false,0,false,
 shago_drill.bmp,5e4c4deed2a7162a86f30de6e5a2ea513f685d06,48f05fb9daf8dad0cbba69f7d37a520289390a81,true,ps2 textures\OPAQUE\same sha1,true,true,5,remarci_4x,false,0,false,false
 shago_drill.bmp_28faebf0b34037be547ba7a3f2fb76d1,c2e05ae1af8071576ce9095173499e278c8b847b,de6690743411530331f7c1b6bc6f6e5d1df87ccb,true,mc textures\opaque\bp_remade,true,true,5,remarci_4x,false,0,false,false
 shago_guns.bmp,e403cd61ce8b6a45f4a2e5a4a30db966397442d3,714cf2657927b5bdd236d909fd1f57572c5e9476,true,ps2 textures\OPAQUE\same sha1,true,true,5,remarci_4x,false,0,false,false
@@ -6779,10 +6816,12 @@ shago_joint.bmp_e77f09d5a86f8f123fde4c72ebde7f70,a248827477e5efd67c65f124f81326a
 shago_leg.bmp,c4e6069749b6718b1dcec6c6edf4f5d32bc51113,5a4f08de326ab06c38a0fd98b49cc139b7d7cbfc,true,ps2 textures\OPAQUE\same sha1,true,true,5,remarci_4x,false,0,false,false
 shago_leg.bmp_e7c7a6f45bfa01e9e22b39dbbeedcfc7,255be6c40e7a1ad3a97100e31c68b7119c2be294,e38cd9c90e01e922778e528ee1b9bf8e01031288,true,mc textures\opaque\bp_remade,true,true,5,remarci_4x,false,0,false,false
 shago_leg.bmp_ffcd9685cca3e3385055bbec81781729,087391e87ed5a5339fe7233d8dd527af797333c9,bbdf0d1be842284ba9cfe04488e554ca5b4b7acb,true,ps2 textures\OPAQUE\same sha1,true,true,5,remarci_4x,false,0,false,false
+shago_leg_engine,6b414ef0838a4b1a7b1c4344897397c31acc4d2f,fda8936965c660e6e6a760d517ff2d05a3ea6a8f,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,true,5,remarci_4x,false,0,false,
 shago_leg_engine.bmp,25ef61cba255761298e3fdff1d860f50000e0d70,7dadb941d466e9c06885d0c9058246a1378becf9,true,ps2 textures\OPAQUE\same sha1,true,true,5,remarci_4x,false,0,false,false
 shago_leg_engine.bmp_858236ddedcd2a526714311b34088216,7ac0e0d3e4005e00779bd85613b0333adcc8946d,e34edf823ae82382b27ebfa9c1e0825645c85d60,true,mc textures\opaque\bp_remade,true,true,5,remarci_4x,false,0,false,false
 shago_leg_in.bmp,237548889ee6770239caeba0a1c22450b51d0f28,2719c689562ed1ff006789c34903b7e02b53d356,true,ps2 textures\OPAQUE\same sha1,true,true,5,remarci_4x,false,0,false,false
 shago_leg_in.bmp_edde70eeb4c7b7f14e8da3c73c49dc2f,f79e34aaf5a08a5deb1d53595dbb4e51d396e423,d8261e7775a37656450fe9b1dcd10e7786753d74,true,ps2 textures\OPAQUE\same sha1,true,true,5,remarci_4x,false,0,false,false
+shago_leg_struc,2c14207e7fd38f2a0b06f9586873b22b21771363,31ba69ec89702e43b02088b4b32a47921b86f61e,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,true,5,remarci_4x,false,0,false,
 shago_leg_struc.bmp,2d7ec830e6a6ea4a133c83f44a50cd35adc3382b,f8ce949d7009cdd3305f843abd66778e5807b81d,true,ps2 textures\OPAQUE\same sha1,true,true,5,remarci_4x,false,0,false,false
 shago_leg_struc.bmp_eb93df1be56a59bf594202eba9bbbd6c,ecae1ac8c4dd5cb7244bf4fbb9fb4087d3a62ed2,ae06f5591732a10a88f8bbcd89d4249c8e9fb1a5,true,mc textures\opaque\bp_remade,true,true,5,remarci_4x,false,0,false,false
 shago_lips.bmp,0b3221771cfffac7b4a6517c5638397a3a8a4025,dab13a5376a0848ec8ec01385317f883fe8b1717,true,ps2 textures\OPAQUE\same sha1,true,true,5,remarci_4x,false,0,false,false
@@ -6923,6 +6962,12 @@ sna_def_olive.bmp_d1074941f11b44c7bc252191a3af0061,c16eba98b7a02c46810d77e226283
 sna_def_olive.bmp_e4294d43ca30e584d679b3175ebea12f,5126d327bca1ec80ea3e331bb8d934142ed6710f,e6a3f5c0694a8c3cdf0e651e571ecbd2028f2963,true,mc textures\opaque\bp_remade,true,true,5,remarci_4x,false,0,false,false
 sna_def_olive.bmp_fb7533906ae772bfe0412dad5c8f1b2c,5b4754654f5da444a0a9da0d6f69779e75542d23,f46aa0438b4b92e1042d5b14772f10c5027d3405,true,mc textures\opaque\bp_remade,true,true,5,remarci_4x,false,0,false,false
 sna_def_olive.bmp_fddc17abd35f6bd4bcfe075aa87fcd3d,26bce004256f1b7f8fe42443763a4c5bacd941ca,5079341e9ebbab0f24442532e7443d2c666ea306,true,mc textures\opaque\bp_remade,true,true,5,remarci_4x,false,0,false,false
+sna_def_olive_dc_bonsai,67d8088c3f21a5c34622f0231ba5501c9efb6710,097080a416a50eb93f56db05c0c85da1b8e2eef7,true,Self Remade\Finalized\Dont demaster\DLC Camouflage,true,true,5,remarci_4x,false,0,false,
+sna_def_olive_dc_eden,e196ebfa756a42050f76c41291451ded11d197c8,5a35070c5f8319c0dc818088884fec18dc719b96,true,Self Remade\Finalized\Dont demaster\DLC Camouflage,true,true,5,remarci_4x,false,0,false,
+sna_def_olive_dc_goo,72aa7c99c9549d3bd34417711cf39677fc9a18d3,ed86c086e418a135b4b88333a399aa86a3d98b5a,true,Self Remade\Finalized\Dont demaster\DLC Camouflage,true,true,5,remarci_4x,false,0,false,
+sna_def_olive_dc_newyear,c5fb712fdd02916f7a9caef3abd68e598c3b423e,c089daae93e544211de4a93b36aa0a3720408862,true,Self Remade\Finalized\Dont demaster\DLC Camouflage,true,true,5,remarci_4x,false,0,false,
+sna_def_olive_dc_usmx,d5151b968b12c4136cbcb3cceea4706df844ea8b,a37a93fd211a601ae714d00e2a860a0fa3aad145,true,Self Remade\Finalized\Dont demaster\DLC Camouflage,true,true,5,remarci_4x,false,0,false,
+sna_def_olive_dc_yodo,f4d86c2f8f1f51ae2d132952f5e4fd871d91814f,4f9b2c9ee8f1c40365a944a96c4966cc8aad6174,true,Self Remade\Finalized\Dont demaster\DLC Camouflage,true,true,5,remarci_4x,false,0,false,
 sna_def_ovl_mod1120_alp_emap.bmp,328bc1abd0ddbf74013d49baa56121b06544f319,b77235de310b891159b250277aeb34dc98877c77,true,mc textures\opaque\bp_remade,true,true,5,remarci_4x,false,0,false,false
 sna_def_ovl_mod1120_alp_emap.bmp_81a13e00f656b3c35a2a49e91449c7f0,fe437fb2847d59ac1a66abad20ebc21fc32b81f6,a57df294a22ff854f1974a91fed3a58a29d5a4f9,true,ps2 textures\OPAQUE\same sha1,true,true,5,remarci_4x,false,0,false,false
 sna_def_sub_ovl_alp.bmp,41b93d0f5d7191a417ce6fe30a4664ed0f13a73a,4042f7ba5a730ad2e927bd2d6358a459d447a1fd,false,ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,true,5,remarci_4x,false,0,false,false
@@ -7296,6 +7341,16 @@ spy_knob_brk.bmp,80af2b62dabe5e9eb09e4eb3130e7b80035daf96,3dbe338a698aba41e47631
 spy_knob_brk_sub_ovl_alp.bmp,364a76ee2af2c276740abb63058e6631bc1df6b2,eb96c56a7b9a902a1f5550708309b53dc58edfb0,false,ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,true,5,remarci_4x,false,0,false,false
 spy_knob_sub_ovl_alp.bmp,7c3e6ef76bc4e0c1a4e53a1c58ea118e75aadade,0ec19c03b1fe05b6dfc3b013bac617a7f0f59fce,false,ps2 textures\HAS ALPHA\same sha1\no_mip_fixes,false,true,5,remarci_4x,false,0,false,false
 spyradio_ovl_mod1120_alp_emap.bmp,c153fac117a2b5b1b858cc1e35309293d8d745e6,073e3db77a9a7fd01aa97c8dfecd31a7589fa3f0,true,ps2 textures\OPAQUE\same sha1,true,true,5,remarci_4x,false,0,false,false
+sru_branch,0685b3ef4cf0a9bb697a54958b435224341263ea,887105c529e730888552ec8d43d539584cbd6d3e,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,true,5,remarci_4x,false,0,false,
+sru_met_def,58a83be3d3e288c810fad4532cd01679a384311d,ae2b46e7b24cd6875671b57478fc1c4d7747fe76,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,true,5,remarci_4x,false,0,false,
+sru_nabebuta,fec03b4f074a07755aafd2789105e63185129f98,e5a3ff167b8b1f89d15ff9a6e8bc56e7b1c8b781,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,true,5,remarci_4x,false,0,false,
+sru_pants_choco,9cd1b45d6148f0d2168e3bd195dd53e3720f3a15,0aa05335f0bd7b208cdd9fe5cbd804bad5c04937,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,true,5,remarci_4x,false,0,false,
+sru_pants_def,c2a74fb130285a0323ac5ffd26c12fb81c533633,0d286f1b57eb7be2dec0e08cd961a7318c025090,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,true,5,remarci_4x,false,0,false,
+sru_pants_fire,c38ca39dbc924b246277f959dc7b62f738bf23d0,029be8f95d36d58bed2339c139264e71805747da,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,true,5,remarci_4x,false,0,false,
+sru_pants_leaf,b66f9865ce429ccd683bac5983f16b55909bed13,b94461444317688f45daca20109dc1112ed9ec4d,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,true,5,remarci_4x,false,0,false,
+sru_pants_snow,257aa4d6e488a15ea800587d263b0c4f6de5ba02,38d7eb311f871322a3c0f6eee01193dc613dc2d1,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,true,5,remarci_4x,false,0,false,
+sru_pants_tiger,12fe111de46e162873b72fddded6f6d14bc94142,bfa8f574f2257f204dcd6d4cde24bfd8dbfde185,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,true,5,remarci_4x,false,0,false,
+sru_pants_water,226be05bd6dec73a0efa3aa696b59a9ffcc3adaa,fac0646020d752cfc5e92d60847c9068aaa368ef,true,Self Remade\Finalized\Dont demaster\Snake vs Monkey,true,true,5,remarci_4x,false,0,false,
 stage_vva_body.bmp,43bcdef0029528d652930eec2ccd85514f9424d7,9a2dd514a788f46fcae18b69bc969703d8308479,true,ps2 textures\OPAQUE,true,true,5,remarci_4x,false,0,false,false
 stage_vva_cock.bmp,1929b79f0479ddb682697c5adf92a852d6b368e9,6327d25e33a64981efa15da190cc376a72b8810a,true,ps2 textures\OPAQUE\same sha1,true,true,5,remarci_4x,false,0,false,false
 stage_vva_enjinp_a.bmp,6a35a611436bff26f3121ec3310febdb3ded6bba,e14931f962c013cfe44b98b93260b4029566d516,true,ps2 textures\OPAQUE,true,true,5,remarci_4x,false,0,false,false

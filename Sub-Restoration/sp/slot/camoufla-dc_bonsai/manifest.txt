@@ -1,0 +1,4 @@
+assets/tri/us/sna_def~slot_camoufla-dc_bonsai.tri,us/slot/camoufla-dc_bonsai/cache/00413aa8.tri,cache/00413aa8.tri
+assets/cvd/sp/sna_def_slot_camoufla-normal.cvd,sp/slot/camoufla-dc_bonsai/cache/00413aa8.cvd,cache/00413aa8.cvd
+assets/mdl/us/sna_def.mdl,us/slot/camoufla-dc_bonsai/cache/00413aa8.mdl,cache/00413aa8.mdl
+assets/mdl/us/sna_def_dmo.mdl,us/slot/camoufla-dc_bonsai/cache/00b531b9.mdl,cache/00b531b9.mdl
