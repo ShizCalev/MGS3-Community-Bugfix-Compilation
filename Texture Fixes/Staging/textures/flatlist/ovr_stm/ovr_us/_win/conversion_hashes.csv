@@ -1,10 +1,16 @@
 filename,before_hash,ctxr_hash,mipmaps,origin_folder,opacity_stripped,upscaled,upscaler_version,upscaler_type,non_upscaled_version,ctxr3_converted,npot_resized
-00040da5,be5d69c46afbb5919dbdd3d409b6c4223235f05e,ff165a5d014cb8a033de1d9fbf6756e3cbcf8171,false,Self Remade\Finalized\Dont demaster\UI\Shared,true,false,0,none,5,true,false
+0000021b,f46fbdd526ee788af39856431c753fa078b00eab,87a70a696074872df8b75053607310823d419b22,false,Self Remade\Finalized\Not Demaster Fixed\UI\Shared,false,false,0,none,5,true,false
+00031504,3f297a8e9a9492a9885e984b59a4bb7d825f4065,fc6809fafb0bb09a5d0b3c56ab686b8316c17f2f,false,Self Remade\Finalized\Not Demaster Fixed\UI\Shared,false,false,0,none,5,true,false
+00040da5,3197ac6cf3c8351fcae564f63c7f42ba29ef0c11,3fbaf70a59f0f4cd52f57cd13fa32e5b27f002b0,false,Self Remade\Finalized\Not Demaster Fixed\UI\Shared,true,false,0,none,5,true,false
+0033b530,2aea8844d9bbf6ba0b03701af72c3afb4fcd9448,6a31a0e5dbae02e21c117b981e23bb3a80a070de,false,Self Remade\Finalized\Not Demaster Fixed\UI\Shared,false,false,0,none,5,true,false
 0033d2b8,a49780fb654b2ee3222714eed314b058ab098b20,38f2f2cdb88fe09f2164c5e5e36143c26119adad,false,Self Remade\Finalized\Self Remastered,true,false,0,none,5,true,false
 00393ebb,024f8ebb22254eccd10089dff56477b8e60eca65,cd891326c5de5c36bd855e0f084cb1ee6ec7ea98,false,Self Remade\Finalized\Self Remastered\UI\Shared\Dont Demaster\1080p,false,false,0,none,5,true,false
+003a0253,eb5d24c49746ddde25c3fc0f8bdc938e974ec689,f5b2d01e6dabed03640a35e215910b5f02b0bc2b,false,Self Remade\Finalized\Not Demaster Fixed\UI\Shared,false,false,0,none,5,true,false
+003f1510,eb643d601030ea76967368c83539cc5f66266749,801c7dd405f94397bff277979ba7d36c44592980,false,Self Remade\Finalized\Not Demaster Fixed\UI\Shared,false,false,0,none,5,true,false
 00454202,0b0095770b4457e2b03422cfc49f026a276f9b0e,d4b81f2973fe49cb5bb3ba6fd37b7fcb28ae1b06,false,Self Remade\Finalized\Not Demaster Fixed\UI\Shared\1080p,false,false,0,none,5,true,false
 0049b9cb,aa384ac60ce0558d956ced2531035cb810093ba0,c1775364025e303f64f3a05d16c1cc59d38b4077,false,Self Remade\Finalized\Not Demaster Fixed\UI\ovr_US\1080p,false,false,0,none,5,true,false
-004f0fb2,ad70fcdd19f9934a49e3d4e7e79c04505f565106,2c8cc8578e455e64b80e56ff16697181d2810896,false,Self Remade\Finalized\Dont demaster\UI\Shared,true,false,0,none,5,true,false
+004ca501,4b4c243eb73b381151df5109d18108d3826e591a,70dd89e493befaba13deadb08aff0cb5b07d9846,false,Self Remade\Finalized\Not Demaster Fixed\UI\Shared,false,false,0,none,5,true,false
+004f0fb2,b0106f2c00bba1b857db630d6c386eb5629e90db,4ba2c64210ad69fac205e9a8d1d9b34c684bb1f3,false,Self Remade\Finalized\Not Demaster Fixed\UI\Shared,true,false,0,none,5,true,false
 004f81ad,2c5ac3715aaf95586aa9e9baad02d373e9d93cce,87930a828cc7c68608f44b4068f8087b0e47858f,false,Self Remade\Finalized\Hires Backports\UI,false,false,0,none,5,true,false
 004fa1ad,1e70ef704bf3c8db2afa6bb0157423c2cd355a2e,b1309607113f97c51516c8cd1cc4b8aa39751570,false,Self Remade\Finalized\Hires Backports\UI,false,false,0,none,5,true,false
 0056594d,79628cd32dfbeef53cfdd3a405ee89746a17cdaf,ad1a2700a3dd04c321f7515aa44bcf156b49e4f9,false,Self Remade\Finalized\Hires Backports\UI,false,false,0,none,5,true,false
@@ -27,30 +33,38 @@ filename,before_hash,ctxr_hash,mipmaps,origin_folder,opacity_stripped,upscaled,u
 006adf8b,10cd263ec8c5f680355a25f339f3698eca040303,9ff1c66200ac44dee28665d43b30341ff65ed40b,false,Self Remade\Finalized\Hires Backports\UI,false,false,0,none,5,true,false
 006aef8b,e509428362c36d49a75ac52ead18a275a0f8f376,df2b6d372a0bba061f25976edd88103b55351bc2,false,Self Remade\Finalized\Hires Backports\UI,false,false,0,none,5,true,false
 006aff8b,9bdbfbd71f209486f4e8bdbcd8c6ec037b279da9,e76fc2774e028126478c879919c13c83b4c73a99,false,Self Remade\Finalized\Hires Backports\UI,false,false,0,none,5,true,false
+00701506,1b5d92bcb8058feebf8a731c0198ee19cb9df1b1,94187c02fe5e65b3486c0b95af12710bd685b934,false,Self Remade\Finalized\Not Demaster Fixed\UI\Shared,false,false,0,none,5,true,false
 00746cd0,5c4180765e347a80aa02050b29910ab97cddbbda,60919acb02670db3aabceed0606eafdddaecb09b,false,Self Remade\Finalized\Not Demaster Fixed\UI\ovr_US\1080p,false,false,0,none,5,true,false
 0075a8e0,431fb97131c97c0d3cb2dc8e4a35de6adf93f5d2,25e63308f89decdcb818c9beeb8e3e3f8fefa646,false,Self Remade\Finalized\Not Demaster Fixed\UI\ovr_US\1080p,false,false,0,none,5,true,false
 0075dece,52f21daac17a5ec78ed284adc9bcf70f54c6008b,99275c4d1244edf3db2e0b62756d9b7e8333f6a6,false,Self Remade\Finalized\Hires Backports\UI,false,false,0,none,5,true,false
 0075eece,4487e65ee23bde7e42b752957917434c049428c5,2c74eb8b3f6fa4ac17818c8d6f8f0b0184cc3d6a,false,Self Remade\Finalized\Hires Backports\UI,false,false,0,none,5,true,false
 0075fece,f5d430db415475698c3ed8ba964fbcd4ecc2385c,33eddd0c6faac93143bdba88a637abae937b2e65,false,Self Remade\Finalized\Hires Backports\UI,false,false,0,none,5,true,false
 0076b17c,94cbc25199e39a52db1099c66d34c29a74b04d9f,271fa07c5cb08b402fc449252f5009cb015dbd19,false,Self Remade\Finalized\Not Demaster Fixed\UI\ovr_US\1080p,false,false,0,none,5,true,false
+0076c0b0,8be9214cee72a9cbb526648054a5d567c6c24b49,93164ca8195c903bb51a4c057decc7937fedb50b,false,Self Remade\Finalized\Dont demaster\UI\Shared,true,false,0,none,5,true,false
 007b8516,6fce541fcb84dde033db47eb3f4dc6a8dd4bc07f,57494e0767c0bcb61cc01e23fbb2d648f6e2d3b5,false,Self Remade\Finalized\Hires Backports\UI,false,false,0,none,5,true,false
 007b9516,49d13c0b85ce8b76de529ceb9527ddce6d8e97ff,5b826f83c1b1624bfa7b8ec07828b3f4f7460716,false,Self Remade\Finalized\Hires Backports\UI,false,false,0,none,5,true,false
 007ba516,c354375cdbb9bf85e38742cbfb41a8092442abd6,b07e8dd526e18a556f5bb3a0ec9c988f318d9690,false,Self Remade\Finalized\Hires Backports\UI,false,false,0,none,5,true,false
 007cab39,b91f6340c45bc302cf0e6109bf9e6b9fd008c1c4,8237f857126d7c1c749a08c9704aa30c6b3d06f3,false,Self Remade\Finalized\Not Demaster Fixed\UI\ovr_US\1080p,false,false,0,none,5,true,false
+007e021f,9c2c16afeb0c3cdcbd04d67800dbb8209f26155f,3bc61b40757903cfda7da36a74e095c5eaa843b9,false,Self Remade\Finalized\Not Demaster Fixed\UI\Shared,false,false,0,none,5,true,false
 00812743,b5516c99dc68e9b58f6aa65ae70f7f4333dd80b6,03128fa951e4090907537a4b3e79449f873854de,false,Self Remade\Finalized\Hires Backports\UI,false,false,0,none,5,true,false
 00813743,8ba83662355324fa10006306ff2332af36370962,68f25dd01323fc1feff13369ff2f58c7b4419340,false,Self Remade\Finalized\Hires Backports\UI,false,false,0,none,5,true,false
 00814743,6779c56fc842e517d8d77a3f9eb1ec8729b6c044,8d84a07053e7529c7931548eb20cc99180f8c133,false,Self Remade\Finalized\Hires Backports\UI,false,false,0,none,5,true,false
+008514ff,cb8d385304a4c8e06c5c6ae3eaacc42457307834,2465583407448eee565181ed2610fbc979f82a00,false,Self Remade\Finalized\Not Demaster Fixed\UI\Shared,false,false,0,none,5,true,false
 00896cd0,cf901a4ef97dadd981671414cf962dcacb3b5aea,a4c8381da8eef02abe3295442e3964cc3450fac3,false,Self Remade\Finalized\Not Demaster Fixed\UI\ovr_US\1080p,false,false,0,none,5,true,false
 008a85bb,a015e5ddf9a23b9aa34a640c5cd62cff5c327290,153d12c71c032d4eeef1c700ec5394ecc25ab9e3,false,Self Remade\Finalized\Hires Backports\UI,false,false,0,none,5,true,false
 008aa5bb,4dc6e9869982587d319a8873b455e75556869ce3,b8b11352c9984af2f84e930317155841b7f937dd,false,Self Remade\Finalized\Hires Backports\UI,false,false,0,none,5,true,false
 0091ab39,11e6d44261fc41255570820f175dbcd935b56637,a77828f44eed23e2ebecb94a066d9a3f4812b8ca,false,Self Remade\Finalized\Not Demaster Fixed\UI\ovr_US\1080p,false,false,0,none,5,true,false
-00bd89a1.img,e3e7d158b1fcdced39a56288e77905d5e7a3a0aa,4b250871dd81e4d49beaa4740698531e98e50478,false,Self Remade\Finalized\Dont demaster\UI\Shared,false,false,0,none,5,true,false
-00c8c0af,779ab38fc37dca84e81866d5f5125c805cd86e92,b76ea09b5903b2ca23666a0e783aedec3566d218,false,Self Remade\Finalized\Dont demaster\UI\Shared,true,false,0,none,5,true,false
+00b98532,503b732fce66abf0921becd4817624ae7fd2379a,ec21a36cd9d19141856ed32d7c7bb637da4bee9d,false,Self Remade\Finalized\Not Demaster Fixed\UI\Shared,false,false,0,none,5,true,false
+00ba022b,c8d81f428c385b62d6d791739a50203339d79bdf,f50baa20e64f9fdf0338f933956a74af23e819ae,false,Self Remade\Finalized\Not Demaster Fixed\UI\Shared,false,false,0,none,5,true,false
+00bd89a1.img,a2a47aab6fb3ac083a5b987ea3467b57ba6d12d9,7656d76043808bf4bbd9a8286886eaefd51c0505,false,Self Remade\Finalized\Not Demaster Fixed\UI\Shared,false,false,0,none,5,true,false
+00bf1537,1fa016c1583d5372393f2cd2abe8eaa186222a80,1f4a0656896f78020edff8404029dc285370c617,false,Self Remade\Finalized\Not Demaster Fixed\UI\Shared,false,false,0,none,5,true,false
+00c8c0af,cd4a6f3eb52b332caa3b22afa552e891175b2f2c,921b3bb096ba655572588b1a1061f2e0bbc9da72,false,Self Remade\Finalized\Not Demaster Fixed\UI\Shared,true,false,0,none,5,true,false
 00e11a3e,1c0cb80e263942d0676e9f8e2c0e3a2f4cba7ef6,7813c27116e8b055ad544bee38efb87233e74584,false,Self Remade\Finalized\Not Demaster Fixed\UI\Shared\1080p,false,false,0,none,5,true,false
+00eb0221,970d05eb12bca9a202ff14a8ead115a9e96dcb82,5ccb20cc964b92bc989e92bee611478aaadf1c1a,false,Self Remade\Finalized\Not Demaster Fixed\UI\Shared,false,false,0,none,5,true,false
 00ede1ab,9abccfbc50ab082ef4c9980ed712aeb4e5b231f7,d4a8204dd177eb2428bbb1709a30c7d7e9592b7b,false,Self Remade\Finalized\Hires Backports\UI,false,false,0,none,5,true,false
 00edf1ab,3451f4ef734a257349355c612d5645d2006380fe,b6b34e9add22c7345ad11412655ea19f0685abe4,false,Self Remade\Finalized\Hires Backports\UI,false,false,0,none,5,true,false
 00ee01ab,5c279a79376e6a5e565bf80a20545966c2371dc6,a1d1ae28e8f0f1592bd2e5f17b787a88943b3118,false,Self Remade\Finalized\Hires Backports\UI,false,false,0,none,5,true,false
-00f1c0b1,bf8d61c294db1017447065024c5d9509728a1d89,ee3e55ead406bde00c42e6d1b9112192dc678cbe,false,Self Remade\Finalized\Dont demaster\UI\Shared,true,false,0,none,5,true,false
+00f1c0b1,1d43cbbbb4eb4e31bc445f9b0c7834d7745ab5fa,b626ebd43472ee065237dfb6febad8762c9b2a2d,false,Self Remade\Finalized\Not Demaster Fixed\UI\Shared,true,false,0,none,5,true,false
 00fac680,f583c7c5684891df7778d7724b21c20fc66bc36c,8ca5e93c4732d0ba53f93d05ada4a596012e6204,false,Self Remade\Finalized\Dont demaster\UI\Shared,false,false,0,none,5,true,false
 00fb98ac,2dfcd9950be245e440220f358b68b1cf63b52b35,43bde229cd331fb36033a2b8165fa1d3b0263954,false,Self Remade\Finalized\Hires Backports\UI,false,false,0,none,5,true,false
 00fba8ac,13a852323342102be29d9af71917ea193d723d73,b4a2e8ed7f605be68e2f4f390c357765c7bf8267,false,Self Remade\Finalized\Hires Backports\UI,false,false,0,none,5,true,false
@@ -74,7 +88,7 @@ s171a_mogi_fence_alp_ovl_rep_01.bmp,1b5aa35dca27b0fb0e89545e9f18a71d69871b69,e05
 sga_cigar01_brake.bmp,0aa6eb324390eb9ef0760b8c068de5c724ab122e,ed5dd88a61eed9cbbe47c61840527a24fbc4d469,true,Self Remade\Finalized\Self Remastered,true,false,0,none,5,false,false
 sga_cigar_origin.bmp,912c8fd8d69cdf9f0338fa18f8ea4a27e54904ef,94b4bba0f075720ffa5c0265b899537c8733ce0b,true,Self Remade\Finalized\Self Remastered,true,false,0,none,5,false,false
 sna_def_hair_front_ovl_alp.bmp,78ff011a0b9505630ef0258b7316e99121a415f6,44463832ec600e61f8f322e78453a4af65f08ea4,true,Self Remade\Finalized\Dont demaster,false,false,0,none,5,false,false
-sna_def_olive.bmp_250c64d61d6d43eebe785ba570084310,2b1103fe94457be569cbb561277a30d0729b0fee,5b9c6e4be3c667762530c3728d11d92349777b17,true,Self Remade\Finalized\Dont demaster,true,false,0,none,5,false,false
+sna_def_olive.bmp_250c64d61d6d43eebe785ba570084310,63bffbc991312c334a1e886db3ab021e4d3a75cb,0775c47e72df37143d32dc65ed04e2c496b2dec7,true,Self Remade\Finalized\Not Demaster Fixed,true,false,0,none,5,false,false
 sna_face_cell_hi.bmp,7530ef8ce7c9df3f07f3a6d0bedbd210a411161c,9639dabc6c7f582de7fee12d1d223889fd2b405f,true,Self Remade\Finalized,true,false,0,none,5,false,false
 sna_face_dam_eye_ovl_alp.bmp,5f92318ff5553e2461499b67c9f132b49301bb8d,5b240c28b3b00c2439bd465d851d71cd7ccf56e5,true,Self Remade\Finalized,false,false,0,none,5,false,false
 sna_face_ed_def.bmp,a007c99a4e9573a1efa351153489b783c897cbec,ae058edc75a70a75fe3be8e7367ae5f19734bd84,true,Self Remade\Finalized,true,false,0,none,5,false,false

@@ -6,7 +6,11 @@ import time
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
+sys.path.insert(0, str(Path.home() / ".cache" / "mgs-textures" / sys.implementation.cache_tag / "pillow-11.3.0"))
 from PIL import Image
+sys.path.pop(0)
+if Image.__version__ != "11.3.0":
+    raise SystemExit(f"Found Pillow {Image.__version__}. Texture scripts require Pillow==11.3.0.")
 
 
 def pause_and_exit(code: int = 1) -> None:

@@ -14,7 +14,11 @@ from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from threading import Lock
 
+sys.path.insert(0, str(Path.home() / ".cache" / "mgs-textures" / sys.implementation.cache_tag / "pillow-11.3.0"))
 from PIL import Image
+sys.path.pop(0)
+if Image.__version__ != "11.3.0":
+    raise SystemExit(f"Found Pillow {Image.__version__}. Texture scripts require Pillow==11.3.0.")
 
 STAGING_FOLDER = Path.cwd()
 REQUIRED_SUBPATH = r"Afevis-MGS3-Bugfix-Compilation\Texture Fixes"

@@ -4,10 +4,15 @@ from __future__ import annotations
 import argparse
 import os
 from concurrent.futures import ThreadPoolExecutor, as_completed
+import sys
 from pathlib import Path
 from typing import List, Optional, Set, Tuple
 
+sys.path.insert(0, str(Path.home() / ".cache" / "mgs-textures" / sys.implementation.cache_tag / "pillow-11.3.0"))
 from PIL import Image
+sys.path.pop(0)
+if Image.__version__ != "11.3.0":
+    raise SystemExit(f"Found Pillow {Image.__version__}. Texture scripts require Pillow==11.3.0.")
 
 VERIFY_ALPHA_SCRIPT = Path(r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\Self Remade\Finalized\verify alpha levels.py")
 

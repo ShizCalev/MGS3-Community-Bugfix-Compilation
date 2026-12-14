@@ -6,13 +6,15 @@ import os
 import shutil
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from dataclasses import dataclass
+import sys
 from pathlib import Path
 from typing import Dict, List, Optional, Set, Tuple
 
-try:
-    from PIL import Image
-except Exception:
-    Image = None 
+sys.path.insert(0, str(Path.home() / ".cache" / "mgs-textures" / sys.implementation.cache_tag / "pillow-11.3.0"))
+from PIL import Image
+sys.path.pop(0)
+if Image.__version__ != "11.3.0":
+    raise SystemExit(f"Found Pillow {Image.__version__}. Texture scripts require Pillow==11.3.0.")
 
 
 # -----------------------------
@@ -289,10 +291,6 @@ def main() -> int:
     parser.add_argument("--convert-to-pc-colorspace", action="store_true")
     parser.add_argument("--workers", type=int, default=0, help="0 = auto")
     args = parser.parse_args()
-
-    if Image is None:
-        print("Error: Pillow required. Install with: pip install pillow")
-        return 2
 
     csv_path = Path(args.csv)
     ps2_dir = Path(args.ps2_dir)
